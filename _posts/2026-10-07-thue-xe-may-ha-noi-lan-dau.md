@@ -8,7 +8,7 @@ matrix_id: 1
 primary_keyword: "thuê xe máy hà nội lần đầu"
 hub_parent: thue-xe
 hub_category: bat-dau-thue
-seo_hub: kinh-nghiem
+seo_hub: dat-xe-ngan-ngay
 quick_answer: "Người thuê lần đầu nên xác định nhu cầu, đặt xe sớm, mang giấy tờ gốc, hỏi rõ giá trọn gói, tiền cọc và điều kiện hoàn, đọc hợp đồng trước khi ký, kiểm tra và chụp ảnh xe khi nhận, rồi giữ liên lạc với bên cho thuê suốt vòng thuê."
 qa:
   - q: "Thuê xe máy lần đầu ở Motoopen cần mang giấy tờ gì?"

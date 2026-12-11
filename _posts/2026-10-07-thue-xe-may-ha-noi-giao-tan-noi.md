@@ -8,7 +8,7 @@ matrix_id: 2
 primary_keyword: "thuê xe máy hà nội giao tận nơi"
 hub_parent: thue-xe
 hub_category: bat-dau-thue
-seo_hub: kinh-nghiem
+seo_hub: dat-xe-ngan-ngay
 quick_answer: "Khi nhận xe giao tận nơi, đừng ký ngay: dành năm phút kiểm tra quanh xe, đèn còi, hai phanh, lốp, mức xăng, khóa và cốp, chụp ảnh bốn góc cùng đồng hồ rồi gửi xác nhận qua tin nhắn; sau đó mới đọc kỹ hợp đồng, biên nhận cọc và ký."
 qa:
   - q: "Phí giao xe tận nơi của Motoopen là bao nhiêu?"

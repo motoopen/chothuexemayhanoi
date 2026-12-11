@@ -18,10 +18,10 @@ banggia:
     - { url: "/blog/tien-coc-thue-xe-may-ha-noi/", label: "Tiền cọc: nên hỏi gì trước khi chuyển tiền" }
 dichvu:
   title: "Chọn gói theo nhu cầu"
-  intro: "Mỗi nhóm khách có cách chọn gói thuê khác nhau; đây là ba tình huống hay gặp nhất."
+  intro: "Chuẩn bị lần đầu, chọn kỳ thuê cho chuyến công tác và kiểm tra giấy tờ trước khi nhận xe."
   links:
     - { url: "/blog/thue-xe-may-ha-noi-di-cong-tac/", label: "Đi công tác Hà Nội: chọn gói thuê nào tiết kiệm" }
-    - { url: "/blog/thue-xe-may-dai-han-ha-noi/", label: "Thuê dài hạn: 7 khoản nên tính ngoài giá thuê" }
+    - { url: "/blog/thue-xe-may-ha-noi-lan-dau/", label: "Thuê xe lần đầu: chuẩn bị trước khi nhận xe" }
     - { url: "/blog/thue-xe-may-ha-noi-cho-nguoi-nuoc-ngoai/", label: "Người nước ngoài thuê xe: giấy tờ và lưu ý" }
 loaixe:
   title: "So sánh trước khi chọn xe"

@@ -10,6 +10,8 @@
 | 5 | 2026-11-25 | PR #22 merged into main (`1ea03c0`); Pages deploy #1265 success | main | CI #75 PASS |
 | 6 | 2026-11-25 | Batches B08–B13 → 301/301 posts optimized (1,418 FAQ items); legal/safety notices (16 posts); factual body fixes; silo→pillar box on categories; QA-REPORT | PR #23 merged into main (`daa1314`) | CI #76 (PR) + #77 (main) PASS · Pages deploy #1266 success · schema lock 631/631 |
 
+| 7 | 2026-12-11 | Tách intent thuê chung (/dichvu.html) và thuê tháng (/), liên kết hub thuê ngắn ngày, làm rõ chi phí và nhận xe, bổ sung ba liên kết Google Sites, cập nhật sitemap và chỉ tải dữ liệu MotoAI khi mở chat | SEO campaign December 2026 | QA Jekyll, schema và crawl trước khi phát hành |
+
 ## Restore
 ```bash
 git checkout checkpoint-pre-seo-autopilot-2026-11-25 -- .   # restore all files to the pre-campaign state

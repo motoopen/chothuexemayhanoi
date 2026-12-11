@@ -15,7 +15,7 @@
     // Segmented control logic
     const map = {
       day:   {price:'150–200k/ngày',   cta:'theo ngày'},
-      week:  {price:'600–900k/tuần',   cta:'theo tuần'},
+      week:  {price:'600–1.000k/tuần',   cta:'theo tuần'},
       month: {price:'1–2 triệu/tháng', cta:'theo tháng'}
     };
     const priceEl = document.getElementById('hminiPrice');

@@ -8,7 +8,7 @@ matrix_id: 10
 primary_keyword: "thuê xe máy hà nội cuối tuần"
 hub_parent: thue-xe
 hub_category: bat-dau-thue
-seo_hub: kinh-nghiem
+seo_hub: dat-xe-ngan-ngay
 quick_answer: "Để nhận và trả xe nhanh cuối tuần, hãy đặt trước dòng xe thay vì đến chọn tại chỗ, tránh khung sáng thứ Bảy đông nhất, chuẩn bị sẵn giấy tờ gốc và tiền cọc, kiểm tra xe theo checklist ngắn rồi trả đúng hẹn với xe sạch."
 qa:
   - q: "Có nên đặt xe trước cho chuyến cuối tuần không?"
