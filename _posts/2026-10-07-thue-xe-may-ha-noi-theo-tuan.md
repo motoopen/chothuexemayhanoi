@@ -8,7 +8,8 @@ matrix_id: 26
 primary_keyword: "thuê xe máy hà nội theo tuần"
 hub_parent: thue-xe
 hub_category: gia-thoi-gian
-seo_hub: thue-xe-thang
+seo_hub: dat-xe-ngan-ngay
+sitemap_lastmod: "2026-12-11"
 quick_answer: "Gói tuần thường rẻ hơn giá ngày nhân bảy, nhưng chỉ thật sự có lợi khi bạn dùng xe đều cả bảy ngày, ngày trả khớp chu kỳ tuần và không định rời Hà Nội giữa chừng. Hãy so tổng chi phí theo lịch thật thay vì nhìn giá niêm yết."
 qa:
   - q: "Trả xe lệch vài ngày so với chu kỳ tuần thì tính thế nào?"

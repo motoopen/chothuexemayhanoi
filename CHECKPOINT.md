@@ -12,6 +12,8 @@
 
 | 7 | 2026-12-11 | Tách intent thuê chung (/dichvu.html) và thuê tháng (/), liên kết hub thuê ngắn ngày, làm rõ chi phí và nhận xe, bổ sung ba liên kết Google Sites, cập nhật sitemap và chỉ tải dữ liệu MotoAI khi mở chat | SEO campaign December 2026 | QA Jekyll, schema và crawl trước khi phát hành |
 
+| 8 | 2026-12-11 | Đối chiếu hai trang đích với kết quả tìm kiếm, thống nhất cọc và giá hiển thị, bổ sung ví dụ tính chi phí, kết nối cụm thuê theo tuần với trang dịch vụ và kiểm tra menu trên thiết bị di động | Nhánh `seo/verify-hanoi-rental-campaign` | Jekyll, 301 bài, 631 khối JSON-LD, 56 lượt kiểm tra trình duyệt PASS |
+
 ## Restore
 ```bash
 git checkout checkpoint-pre-seo-autopilot-2026-11-25 -- .   # restore all files to the pre-campaign state
