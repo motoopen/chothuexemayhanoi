@@ -34,8 +34,8 @@ layout: default
       <p>Các bài trong danh mục này bổ trợ cho những trang dịch vụ dưới đây.</p>
     </div>
     <ul class="page-guides-list">
-      {% assign shown = "" %}
-      {% for h in silo_hubs %}{% unless shown contains h.pillar_url %}{% assign shown = shown | append: h.pillar_url | append: "|" %}
+      {% assign shown = "|" %}
+      {% for h in silo_hubs %}{% assign marker = h.pillar_url | prepend: "|" | append: "|" %}{% unless shown contains marker %}{% assign shown = shown | append: h.pillar_url | append: "|" %}
       <li><a href="{{ h.pillar_url | relative_url }}"><span>{{ h.pillar_label }} <small class="silo-hub-label">· {{ h.label }}</small></span><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></li>
       {% endunless %}{% endfor %}
     </ul>

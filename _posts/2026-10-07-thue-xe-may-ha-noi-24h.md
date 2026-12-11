@@ -8,7 +8,7 @@ matrix_id: 19
 primary_keyword: "thuê xe máy hà nội 24h"
 hub_parent: thue-xe
 hub_category: bat-dau-thue
-seo_hub: kinh-nghiem
+seo_hub: dat-xe-ngan-ngay
 quick_answer: "Thuê xe máy 24h thường chỉ có nghĩa là thuê trọn một ngày, ví dụ nhận lúc tám giờ sáng nay và trả lúc tám giờ sáng mai, chứ không có nghĩa cửa hàng mở suốt đêm. Cần hỏi rõ thời hạn tính từ giờ nhận hay theo ngày lịch, phụ phí trả trễ và kênh hỗ trợ ngoài giờ."
 qa:
   - q: "Cửa hàng Motoopen có mở cửa suốt 24h không?"

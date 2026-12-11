@@ -8,7 +8,7 @@ matrix_id: 3
 primary_keyword: "thuê xe máy hà nội gần đây"
 hub_parent: thue-xe
 hub_category: bat-dau-thue
-seo_hub: kinh-nghiem
+seo_hub: dat-xe-ngan-ngay
 quick_answer: "Nên dùng khoảng cách làm điều kiện ban đầu nhưng quyết định theo chất lượng: tình trạng xe, thủ tục minh bạch, khả năng hỗ trợ khi sự cố và đánh giá thực tế. Cần xe gấp thì ưu tiên điểm gần; thuê tuần hoặc tháng thì điểm xa hơn nhưng đáng tin thường đáng giá hơn."
 qa:
   - q: "Motoopen ở đâu và nếu ở xa có cần tự đến lấy xe không?"

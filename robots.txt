@@ -3,10 +3,8 @@ layout: null
 permalink: /robots.txt
 ---
 # Motoopen — thuê xe máy Hà Nội
-# NOTE: this is a GitHub Pages *project* site. Crawlers only read robots.txt at the host
-# root (https://motoopen.github.io/robots.txt), which is served by the separate
-# motoopen.github.io repository. This file documents the intended policy and becomes
-# effective if the site moves to its own domain. Submit the sitemap in Search Console.
+# Vị trí robots.txt mà crawler đọc là {{ '/robots.txt' | prepend: site.url }}.
+# Tệp này công bố sitemap và chính sách dự kiến nếu project được triển khai ở gốc tên miền.
 
 # --- AI search / answer engines (fetch pages to cite them in answers): allowed ---
 User-agent: OAI-SearchBot

@@ -8,7 +8,7 @@ matrix_id: 6
 primary_keyword: "thuê xe máy hà nội cho khách du lịch"
 hub_parent: thue-xe
 hub_category: bat-dau-thue
-seo_hub: kinh-nghiem
+seo_hub: dat-xe-ngan-ngay
 quick_answer: "Khách du lịch nên chọn xe theo lịch trình: dòng nhỏ gọn cho phố cổ và quanh hồ, xe ga phổ thông êm hơn cho chặng ven xa, xe ga hoặc xe điện nếu chưa quen xe số; chuẩn bị giấy tờ gốc, giấy phép lái phù hợp và hỏi trước cọc, giờ nhận trả."
 qa:
   - q: "Khách nước ngoài thuê xe máy ở Motoopen cần giấy tờ gì?"

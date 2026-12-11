@@ -4,7 +4,6 @@ permalink: /du-lieu/motoopen-business.json
 ---
 {% assign c = site.data.site.contact %}{% assign s = site.data.site.social %}{
   "_note": "Plain business facts for AI/search agents, copied from the public pages of this website. Not structured-data markup. Prices are the reference figures published on banggia.html and may change; confirm by phone/Zalo.",
-  "updated": "{{ site.time | date: '%Y-%m-%d' }}",
   "name": {{ site.data.site.brand.name | jsonify }},
   "tagline": {{ site.data.site.brand.tagline | jsonify }},
   "website": {{ '/' | absolute_url | jsonify }},
@@ -41,6 +40,7 @@ permalink: /du-lieu/motoopen-business.json
     "summary": "CCCD hoặc hộ chiếu, giấy phép lái xe phù hợp loại xe (người nước ngoài: hộ chiếu và bằng lái quốc tế hợp lệ), tiền đặt cọc theo dòng xe và hợp đồng thuê."
   },
   "key_pages": {
+    "rental_service": {{ '/dichvu.html' | absolute_url | jsonify }},
     "monthly_rental": {{ '/' | absolute_url | jsonify }},
     "pricing": {{ '/banggia.html' | absolute_url | jsonify }},
     "procedures": {{ '/thutuc.html' | absolute_url | jsonify }},

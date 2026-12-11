@@ -14,6 +14,14 @@ monthly_pillar:
     - "Thuê xe máy dài hạn tại Hà Nội"
 
 hubs:
+  - key: dat-xe-ngan-ngay
+    label: "Đặt xe theo ngày và nhận xe ở Hà Nội"
+    icon: "fa-solid fa-motorcycle"
+    pillar_url: "/dichvu.html"
+    pillar_label: "Dịch vụ thuê xe máy Hà Nội"
+    silo_url: "/blog/danh-muc/thue-xe/bat-dau-thue/"
+    silo_label: "Bắt đầu thuê"
+    summary: "Chọn xe cho chuyến ngắn, xác nhận giờ nhận trả và đặt giao xe nội thành."
   - key: thue-xe-thang
     label: "Thuê xe máy theo tháng"
     icon: "fa-solid fa-calendar-days"

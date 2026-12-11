@@ -19,7 +19,7 @@ Thông tin dưới đây lấy từ các trang công khai của website. Giá l�
 ## Trang chính
 - [Thuê xe máy tháng Hà Nội (trang chủ)]({{ '/' | absolute_url }}): gói thuê tháng, loại xe, quy trình, FAQ.
 - [Bảng giá thuê xe máy]({{ '/banggia.html' | absolute_url }}): giá theo ngày, tuần, tháng và mức cọc theo dòng xe.
-- [Dịch vụ]({{ '/dichvu.html' | absolute_url }}): gói thuê ngày, tuần, tháng.
+- [Thuê xe máy Hà Nội]({{ '/dichvu.html' | absolute_url }}): chọn kỳ thuê, mẫu xe, nhận tại Long Biên hoặc hẹn giao nội thành và kiểm tra xe còn sẵn.
 - [Các loại xe]({{ '/loaixe.html' | absolute_url }}): xe số, xe ga, 50cc, xe điện, xe côn.
 - [Thủ tục thuê xe]({{ '/thutuc.html' | absolute_url }}): giấy tờ, đặt cọc, hợp đồng.
 - [Hướng dẫn]({{ '/huongdan.html' | absolute_url }}) · [Kinh nghiệm]({{ '/kinhnghiem.html' | absolute_url }}) · [FAQ]({{ '/faq.html' | absolute_url }})

@@ -969,7 +969,7 @@
 
   function ready(fn){ if(document.readyState==="complete"||document.readyState==="interactive") fn(); else document.addEventListener("DOMContentLoaded", fn); }
 
-  let kickLearn = null; // set at boot when autolearn is on; also triggered by the first chat open
+  let kickLearn = null; // initialized at boot and triggered when the chat first opens
   /* ====== BOOT ====== */
   ready(async ()=>{
     // dọn cache 7 ngày/lần
@@ -989,8 +989,7 @@
     // merge auto-prices (MODEL-first)
     mergeAutoPrices();
 
-    // AutoLearn nhiều site — chạy khi trình duyệt rảnh sau khi trang tải xong (hoặc ngay khi mở chat),
-    // để ~20 lượt tải nền không tranh băng thông với nội dung/ảnh lúc trang đang hiển thị.
+    // Chỉ tải dữ liệu bổ sung khi khách mở chat để tránh yêu cầu nền trên lượt xem trang.
     if(CFG.autolearn){
       let learnStarted = false;
       kickLearn = async ()=>{
@@ -1008,9 +1007,6 @@
           }
         }catch(e){ console.warn("MotoAI v38.1 autolearn error", e); }
       };
-      const whenIdle = (fn)=> (window.requestIdleCallback ? window.requestIdleCallback(fn, {timeout: 8000}) : setTimeout(fn, 3000));
-      if(document.readyState === "complete") whenIdle(kickLearn);
-      else window.addEventListener("load", ()=> whenIdle(kickLearn), {once: true});
     }
   });
 
