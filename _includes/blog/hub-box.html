@@ -21,7 +21,7 @@ category), so every post in a hub receives links from other posts. Data: _data/s
   <div class="hub-box-links">
     <a class="hub-box-pillar" href="{{ seo_hub.pillar_url | relative_url }}"><i class="fa-solid fa-star" aria-hidden="true"></i><span><small>Trang chính</small>{{ seo_hub.pillar_label }}</span></a>
     <a class="hub-box-silo" href="{{ seo_hub.silo_url | relative_url }}"><i class="fa-solid fa-layer-group" aria-hidden="true"></i><span><small>Danh mục</small>{{ seo_hub.silo_label }}</span></a>
-    {% if seo_hub.pillar_url != '/' %}
+    {% if seo_hub.pillar_url != '/' and seo_hub.key != 'dat-xe-ngan-ngay' %}
       {% assign mp = site.data.seo_hubs.monthly_pillar %}
       {% assign anchor_count = mp.anchors.size %}
       {% assign anchor_idx = page.matrix_id | default: hub_index | modulo: anchor_count %}

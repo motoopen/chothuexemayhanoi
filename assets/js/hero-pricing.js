@@ -20,23 +20,19 @@
       const map = {
         day: {
           price: '150–200k/ngày',
-          cta: 'theo ngày',
-          deposit: 'Cọc 1–5 triệu tuỳ xe'
+          cta: 'theo ngày'
         },
         week: {
           price: '600–1.000k/tuần',
-          cta: 'theo tuần',
-          deposit: 'Cọc 1–5 triệu tuỳ xe'
+          cta: 'theo tuần'
         },
         month: {
           price: '1–2 triệu/tháng',
-          cta: 'theo tháng',
-          deposit: 'Cọc 1–5 triệu tuỳ xe'
+          cta: 'theo tháng'
         }
       };
       const priceEl = document.getElementById('hminiPrice');
       const ctaEl = document.getElementById('hminiCtaLabel');
-      const depositEl = document.getElementById('hminiDeposit');
       const buttons = document.querySelectorAll('.hmini-toggle button');
 
       buttons.forEach(btn => {
@@ -50,7 +46,6 @@
           const plan = btn.getAttribute('data-plan');
           if (priceEl) priceEl.textContent = map[plan].price;
           if (ctaEl) ctaEl.textContent = map[plan].cta;
-          if (depositEl) depositEl.textContent = map[plan].deposit;
         });
       });
     })();

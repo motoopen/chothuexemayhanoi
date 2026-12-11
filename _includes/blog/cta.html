@@ -1,6 +1,8 @@
 {% assign cfg = site.data.site %}
 {% if cfg.features.post_cta %}
-  {% if page.hub_parent == 'huong-dan' or page.hub_parent == 'kinh-nghiem' %}
+  {% if page.seo_hub == 'dat-xe-ngan-ngay' %}
+    {% assign cta = cfg.cta.short_rental %}
+  {% elsif page.hub_parent == 'huong-dan' or page.hub_parent == 'kinh-nghiem' %}
     {% assign cta = cfg.cta.guide %}
   {% else %}
     {% assign cta = cfg.cta.rental %}
@@ -18,7 +20,7 @@
     <a class="mapp-btn pill-primary" href="tel:{{ cfg.contact.phone_raw }}"><i class="fa-solid fa-phone" aria-hidden="true"></i> {{ cta.primary_label }} {{ cfg.contact.phone_display }}</a>
     <a class="mapp-btn pill-zalo" href="{{ cfg.contact.zalo_url }}" target="_blank" rel="noopener"><i class="fa-solid fa-comment-dots" aria-hidden="true"></i> Nhắn Zalo</a>
     <a class="mapp-btn ghost" href="{{ cta.secondary_url | relative_url }}">{{ cta.secondary_label }}</a>
-    <a class="mapp-btn ghost" href="{{ cta.monthly_url | relative_url }}">{{ cta.monthly_label }}</a>
+    <a class="mapp-btn ghost" href="{{ cta.service_url | relative_url }}">{{ cta.service_label }}</a>
   </div>
 </section>
 {% endif %}

@@ -26,7 +26,7 @@
           cta: 'theo ngày'
         },
         week: {
-          price: '600–900k/tuần',
+          price: '600–1.000k/tuần',
           cta: 'theo tuần'
         },
         month: {

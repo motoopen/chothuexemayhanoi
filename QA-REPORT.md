@@ -60,3 +60,16 @@ FAQ uses the `qa` key, so no FAQPage JSON-LD is generated.
 8. Typo "hai mứ tư giờ" inside one post's meta description. Kept, because it feeds Article JSON-LD (schema lock).
 9. robots.txt and llms.txt only take effect at the host root (`motoopen.github.io` repo); submit the sitemap in GSC/Bing.
 10. Live production check is blocked by the network policy (see §4).
+
+
+## QA bổ sung cho chiến dịch Hà Nội ngày 2026-12-11
+
+Mẫu tìm kiếm công khai từ Tavily được lấy ngày 11/12, ưu tiên Việt Nam. Mẫu dùng để đối chiếu intent và đối thủ. Thứ hạng Google theo vị trí Hà Nội, volume, traffic và chuyển đổi chưa được xác minh.
+
+- **Thuê xe máy Hà Nội → `/dichvu.html`.** Mẫu kết quả có trang dịch vụ, bảng giá nhiều kỳ và danh sách địa chỉ. Nhóm mở rộng gồm thuê theo ngày, theo tuần, giao tận nơi, gần điểm đến và lần đầu thuê. Trang dịch vụ giải đáp chọn kỳ, mẫu xe, điểm giao nhận, phí, giấy tờ và kiểm tra xe còn sẵn. [MOTOGO](https://motogo.vn/bang-gia-thue-xe-may) · [Nguyễn Tú](https://thuexemaynguyentu.com/bo-suu-tap/bang-gia) · [MotorTrip](https://motortrip.vn/dich-vu/thue-xe-may-ha-noi)
+- **Thuê xe máy tháng Hà Nội → `/`.** Mẫu kết quả có trang thuê dài hạn và bài so sánh giá tháng. Nhóm mở rộng gồm thuê một tháng, xe ga hoặc xe số đi làm, tiền cọc, gia hạn, trả sớm và bảo dưỡng. Trang chủ dùng đơn giá Motoopen để so hai tuần với một tháng cho Wave và Vision. Nội dung ghi rõ khi nào cần hỏi báo giá theo lịch. [Nguyễn Hà](https://thuha.rentbikehanoi.com/thue-xe-may/ha-noi/theo-thang) · [HanoiBiker](https://hanoibiker.com/thue-xe-may-theo-thang-dai-han)
+- **Các trang hỗ trợ.** `/banggia.html` phục vụ tra giá theo mẫu và tiền cọc. `/thutuc.html` phục vụ tra giấy tờ và điều kiện. `/lienhe.html` phục vụ tìm địa chỉ, giờ mở cửa và liên hệ. Cụm thuê ngắn ngày dẫn về trang dịch vụ. Các bài so chi phí, chọn xe và điều khoản thuê dài hạn tiếp tục dẫn về trang chủ theo ngữ cảnh.
+- **QA Jekyll.** 332 trang HTML, 46.088 lượt tham chiếu nội bộ, 301 bài và 631 khối JSON-LD trên 330 trang qua kiểm tra. Playwright qua 56 lượt kiểm tra của 7 URL ở 4 chiều rộng, sáng và tối. Kiểm tra thêm nút giá, CTA, FAQ và menu.
+- **Lighthouse 13.8 chạy trên bản dựng Jekyll.** Trang chủ và trang dịch vụ đạt điểm hiệu năng di động lần lượt 95 và 94, LCP 2,3 s và 1,6 s, CLS 0 trên cả hai. Điểm Accessibility và SEO đều 100. PageSpeed Insights trả HTTP 429. Chưa xác nhận được Core Web Vitals thực địa hoặc INP.
+- **Kiểm tra phát hiện URL trên bản đã triển khai của PR #26.** Cả 331 URL sitemap trả HTTP 200, mỗi URL có một H1, canonical tự trỏ và có thể lập chỉ mục theo tín hiệu kỹ thuật quan sát được. Tệp `/chothuexemayhanoi/robots.txt` hoạt động, còn `https://motoopen.github.io/robots.txt` trả 404. Search Console đã kết nối chưa hiển thị property đích. Vì vậy chưa gửi được sitemap hoặc đọc trạng thái lập chỉ mục từ Google. [GitHub Pages deploy](https://github.com/motoopen/chothuexemayhanoi/actions/runs/48831701134)
+- **Thông tin cần đối chiếu.** JSON-LD theo cơ chế khóa của kho vẫn chứa đánh giá và một số mô tả cọc, hỗ trợ cần xác minh nguồn. Nội dung về tiếp nhận và hoàn trả giấy tờ tùy thân cần xác nhận với phía vận hành. Trang thủ tục dẫn văn bản chính thức cho yêu cầu giấy phép và tuổi. [Luật số 36/2024/QH15](https://vanban.chinhphu.vn/?pageid=27160&docid=211194)
