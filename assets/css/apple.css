@@ -675,7 +675,9 @@ a.lb-more {color:inherit}
 #mapp .mapp-table td,#mapp .mapp-table th {padding:15px 12px}
 #mapp .mapp-table tbody tr:hover {background:var(--accent-soft)}
 @media (max-width:740px) {
-  #mapp #lb-ledger {background:none; border:0; overflow:visible}
+  /* Keep the full table scrollable until the script stacks the columns. */
+  #mapp #lb-ledger {background:none; border:0}
+  #mapp #lb-ledger:has(.lb-stacked) {overflow:visible}
   #mapp .lb-stacked, #mapp .lb-stacked :is(caption,tbody,tr,th,td) {display:block; min-width:0; width:100%; max-width:none; text-align:left}
   #mapp .lb-stacked thead {position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%)}
   #mapp .lb-stacked caption {white-space:normal; padding:0 0 18px}
