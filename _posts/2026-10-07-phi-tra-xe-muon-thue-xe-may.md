@@ -40,6 +40,8 @@ Nguyên nhân gốc của trả trễ là đặt khung sát nút. Khi ký, hãy 
 
 Khi thấy lịch có nguy cơ trễ, gọi ngay cho cửa hàng thay vì im lặng. Báo sớm giúp bạn thương lượng gia hạn theo giá ưu đãi, giữ được xe cho khách sau, và tránh bị tính phụ phí trễ bị động. Lưu số hotline từ lúc nhận xe. Nếu trễ do bất khả kháng, hỏi phương án trả thay thế như để xe tại bãi có người trông gần điểm nhận và chốt công sáng hôm sau, chốt rõ ai chịu trách nhiệm giữ xe trong khung đó.
 
+Nếu cần giữ xe đến sáng hôm sau, hãy [xin gia hạn hợp đồng]({{ '/blog/gia-han-hop-dong-thue-xe-may/' | relative_url }}) và so số tiền được báo với phí trả muộn trước khi quyết định.
+
 ## Lên lịch cuối ngày để không trễ
 
 Thói quen đơn giản nhất: xếp việc xa nhất trước, để các việc gần điểm trả vào cuối, và chừa khung dư cho việc rửa xe nhẹ hoặc đổ xăng về đúng mức trước khi trình diện. Đặt nhắc trước một tiếng khung trả để kịp hành động. Với khách đi nhóm, thống nhất điểm tập kết cuối cùng gần nơi trả xe. Kinh nghiệm chuẩn bị đầy đủ cho lần đầu thuê nằm trong bài [thuê xe máy Hà Nội lần đầu]({{ '/blog/thue-xe-may-ha-noi-lan-dau/' | relative_url }}).

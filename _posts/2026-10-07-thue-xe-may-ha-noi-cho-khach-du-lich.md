@@ -34,6 +34,8 @@ Ví dụ, bốn người đến Hà Nội sáng thứ Sáu, hai người khác n
 
 Đi một mình, bạn chỉ cần chốt xe và lịch của mình. Với đoàn, hãy [lập danh sách xe theo nhóm]({{ '/thue-xe-theo-nhom.html' | relative_url }}) kèm người nhận từng chiếc và thời điểm trả. Nếu một người về sớm, xác nhận trước xe nào trả trước và ai sẽ có mặt để đối chiếu khoản cọc của chiếc đó.
 
+Với nhóm có người chỉ quen xe ga, nên [phân xe theo kinh nghiệm từng người]({{ '/blog/phan-xe-may-cho-doan-nhieu-trinh-do/' | relative_url }}) trước khi chốt số lượng xe số và xe ga.
+
 ## Xe số hay xe điện cho khách lần đầu
 
 Khách chưa quen xe số của Việt Nam nên cân nhắc dòng xe ga hoặc xe máy điện, vì vận hành đơn giản và nhẹ hơn trên phố đông. Nhóm câu hỏi về xe điện, pin và sạc nằm trong bài [cho thuê xe máy điện Hà Nội]({{ '/blog/cho-thue-xe-may-dien-ha-noi/' | relative_url }}). Với khách quốc tế, hỏi trước về loại xe có dễ làm quen không, vì cấu tạo một số dòng khác với mẫu ở nước ngoài. Chạy thử vòng ngắn quanh điểm nhận trước khi nhận chính thức để chắc tay lái đã hợp với xe.

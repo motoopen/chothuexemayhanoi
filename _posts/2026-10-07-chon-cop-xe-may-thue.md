@@ -34,6 +34,8 @@ Một túi máy ảnh đáy vuông có thể vừa miệng cốp nhưng vướng
 
 Lúc [lọc mẫu xe theo hành lý]({{ '/chon-xe.html' | relative_url }}), nhớ tính cả món sẽ mua dọc đường. Nếu bạn muốn cất mũ khi vào quán, thử xem mũ có vừa sau khi lấy túi ra không. Hai món dùng cốp ở hai thời điểm khác nhau đôi khi chỉ cần một khoang vừa phải.
 
+Khi thử cất túi, hãy nhờ người giao chỉ [cách mở cốp bằng khóa cơ hoặc khóa thông minh]({{ '/blog/chon-xe-thue-khoa-smartkey-hay-khoa-co/' | relative_url }}) rồi tự thao tác lại một lần.
+
 ## Mức hai: mũ thêm túi xách hoặc đồ mua
 
 Túi xách, máy ảnh, vài vật mua sắm mỗi ngày: cần cốp tầm 18 lít trở lên, đựng được mũ cùng túi cùng lúc. Vision và Air Blade ở mức vừa, so hai dòng trong bài [thuê Air Blade hay Vision]({{ '/blog/air-blade-va-vision-khi-thue/' | relative_url }}). Mức này là phổ biến nhất với khách du lịch, và cách xếp cốp an toàn đã tóm trong bài xe 50cc mang hành lý. Nhớ thử mũ và túi của bạn vào cốp thật tại quầy, không ước lượng.

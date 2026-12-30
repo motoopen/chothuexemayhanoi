@@ -34,6 +34,8 @@ Chỗ trả khách của taxi có thể nằm ngay trước sảnh, còn nơi g�
 
 Khi [chọn lối vào để nhận xe]({{ '/giao-xe-khach-san.html' | relative_url }}), hãy ghi tên đường của lối đó, kể cả khi khác địa chỉ trên phiếu đặt phòng. Ví dụ “Tôi ở khách sạn có sảnh chính nhìn ra phố lớn. Tôi sẽ đi bộ ra cửa phụ cạnh bãi xe. Mình gặp ở đó được không?”
 
+Ở khách sạn có cửa chính và lối xe máy trên hai phố khác nhau, hãy [ghim đúng phía đường khi nhận xe ở Hoàn Kiếm]({{ '/blog/giao-nhan-xe-may-thue-hoan-kiem-ha-noi/' | relative_url }}) rồi gửi ảnh biển hiệu nhìn từ chỗ đứng.
+
 ## Chọn điểm nhận xe theo lịch trình của bạn
 
 Ba tình huống phổ biến ở Hoàn Kiếm. Khách du lịch ở phố cổ, cần xe đi ngoại thành hoặc điểm xa: nên nhận xe vào sáng sớm khi đường còn thông, và hỏi trước bên cho thuê về giao xe tại khách sạn với phụ phí, kèm khu vực họ hỗ trợ giao nhận; chính sách khu vực cần xác nhận trước khi đặt. Người ở dài hạn ở quận: chọn điểm thuê gần nhà hoặc gần chỗ làm để dễ nhận trả và xử lý sự cố; quy trình thuê chuẩn xem tại [thủ tục]({{ '/thutuc.html' | relative_url }}). Người cần xe cho công việc trong ngày quanh khu trung tâm: ưu tiên điểm cho phép gửi xe tại điểm thuê sau khi trả, tận dụng bãi gửi thay vì tìm chỗ đỗ từng chặng.

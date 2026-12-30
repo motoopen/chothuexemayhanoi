@@ -37,6 +37,8 @@ Nếu lịch công tác chỉ chắc chắn trong bảy ngày nhưng bạn có t
 
 Hãy [so lịch thuê một tuần và hai tuần]({{ '/thue-xe-14-ngay.html' | relative_url }}) trước khi quyết định. Nếu việc đổi xe giữa kỳ khiến bạn mất một buổi làm việc, hãy hỏi thêm liệu có thể giữ đúng biển số sang tuần thứ hai và cần xác nhận từ lúc nào.
 
+Nếu chỉ cần xe vào ngày làm việc, hãy [so lịch đi thực tập 10 ngày với thuê liền hai tuần]({{ '/blog/thue-xe-may-di-thuc-tap-10-ngay-lam-viec/' | relative_url }}) và tính thêm thời gian đi lấy xe lần thứ hai.
+
 ## Khi nào gói tuần thực sự có lợi
 
 Gói tuần có lợi khi ba điều kiện cùng đúng. Một, bạn dùng xe đủ mật độ trong bảy ngày: đi làm, đi học hàng ngày hoặc lịch trình dày các điểm. Hai, thời điểm trả của bạn rơi vào đúng chu kỳ tuần, không lệch nhiều ngày lẻ, vì ba đến bốn ngày lẻ cộng thêm có khi xấp xỉ một gói tuần mà bạn không được ưu đãi. Ba, bạn không có kế hoạch rời Hà Nội giữa tuần; nếu có, hãy hỏi trước về hoàn trả sớm, vì một số gói tuần không hoàn phần còn lại. Quy trình và các loại gói được mô tả tại [thủ tục]({{ '/thutuc.html' | relative_url }}).

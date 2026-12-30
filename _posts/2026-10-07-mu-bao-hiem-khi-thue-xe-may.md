@@ -32,7 +32,7 @@ Kéo dây quai mạnh vài lần, cài then khóa và giật thử: khóa lỏng
 
 ## Cách chia mũ khi nhận nhiều xe cùng lúc
 
-Trước ngày đi, nhờ từng thành viên ghi cỡ trên chiếc mũ mình thường dùng nếu biết. Trong danh sách nhóm, ghi riêng từng người theo xe. Chẳng hạn, xe thứ nhất cần một mũ cỡ M và một cỡ L, xe thứ hai có một người mang mũ riêng. Gửi số lượng từng cỡ cho cửa hàng để hỏi khả năng chuẩn bị.
+Trước ngày đi, nhờ từng thành viên ghi cỡ trên chiếc mũ mình thường dùng nếu biết. Khi [lập danh sách xe và số mũ cho nhóm]({{ '/thue-xe-theo-nhom.html' | relative_url }}), ghi riêng từng người theo xe. Chẳng hạn, xe thứ nhất cần một mũ cỡ M và một cỡ L, xe thứ hai có một người mang mũ riêng. Gửi số lượng từng cỡ cho cửa hàng để hỏi khả năng chuẩn bị.
 
 Khi nhận xe, mỗi người thử đúng chiếc mũ mình sẽ đội và báo ngay nếu cần đổi cỡ. Nếu có đổi giữa hai xe, cập nhật danh sách theo dấu hiệu dễ nhận như màu hoặc mã mũ. Cách này đặc biệt hữu ích khi hai xe trả ở hai thời điểm khác nhau.
 
@@ -54,7 +54,7 @@ Chụp mũ hai bên kèm sáu góc ảnh xe theo trình tự trong bài chụp �
 
 ## Trên đường và lúc trả
 
-Mất mũ kèm xe thường bị tính theo giá niêm yết của nơi thuê, nên xiết chặt mũ khi đỗ và không treo trên gương, tình huống mất chìa và đồ kèm đã nêu trong bài [mất chìa khóa xe thuê]({{ '/blog/mat-chia-khoa-xe-thue/' | relative_url }}). Trả xe với mũ đủ và nguyên trạng giúp khép hợp đồng sạch, nguyên tắc đối chiếu cọc nằm trong bài tiền cọc thuê xe máy Hà Nội, còn trễ giờ thì khung tính trong bài phí trả xe muộn thuê xe máy.
+Mất mũ kèm xe thường bị tính theo giá niêm yết của nơi thuê, nên xiết chặt mũ khi đỗ và không treo trên gương, tình huống mất chìa và đồ kèm đã nêu trong bài mất chìa khóa xe thuê. Trả xe với mũ đủ và nguyên trạng giúp khép hợp đồng sạch, nguyên tắc đối chiếu cọc nằm trong bài tiền cọc thuê xe máy Hà Nội, còn trễ giờ thì khung tính trong bài phí trả xe muộn thuê xe máy.
 
 Trường hợp nơi thuê không có mũ đạt chuẩn thay thế, cân nhắc mua một mũ rẻ đạt chuẩn cho chuyến, vì giá mũ luôn thấp hơn mọi rủi ro và khoản phạt có thể có, phần các khoản nên hỏi trước nằm trong bài [giá thuê xe máy đã bao gồm gì]({{ '/blog/gia-thue-xe-may-da-bao-gom-gi/' | relative_url }}).
 

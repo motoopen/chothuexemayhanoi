@@ -34,6 +34,8 @@ Giả sử bạn nhận lúc 10 giờ ngày 3 và trả lúc 10 giờ ngày 10 c
 
 Để [dự tính tiền xe trong 14 ngày]({{ '/thue-xe-14-ngay.html' | relative_url }}), ghi riêng tiền của kỳ mới, phí giao lúc đầu và phí lấy xe ngày cuối. Cộng tiền gửi qua đêm cho đúng số đêm tăng thêm. Nếu tiền tuần đầu đã thanh toán, yêu cầu ghi số còn phải trả sau khi trừ khoản đó.
 
+Nếu chưa chắc có ở lại tuần thứ hai hay không, hãy [hỏi cách gia hạn trước khi hết tuần đầu]({{ '/blog/gia-han-hop-dong-thue-xe-may/' | relative_url }}) để biết giá mới áp dụng từ thời điểm nào.
+
 ## Các khoản ngoài giá gói
 
 Tổng chi phí một tuần gồm nhiều phần ngoài giá thuê: tiền xăng cho bảy ngày di chuyển, phí gửi xe có phí quanh khu ở và nơi làm việc nếu không có chỗ an toàn, phí giao xe tận nơi nếu dùng, và các phụ phí phát sinh như trễ trả hoặc vượt phạm vi. Ước từng khoản theo lịch trình thật thay vì lấy mức chung chung. Kinh nghiệm chi tiết các khoản ngoài giá thuê nằm trong bài [thuê xe máy dài hạn Hà Nội]({{ '/blog/thue-xe-may-dai-han-ha-noi/' | relative_url }}).

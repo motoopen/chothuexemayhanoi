@@ -36,6 +36,8 @@ Khi tìm trên điện thoại, hãy mở phần địa chỉ của kết quả 
 
 Mở [bản đồ điểm nhận của Motoopen]({{ '/chi-duong-nhan-xe.html' | relative_url }}) rồi kiểm tra điểm xuất phát có đang là vị trí hiện tại hay vẫn là địa chỉ khách sạn đã tìm hôm qua. Nếu ghim nhận qua tin nhắn khác với địa chỉ cửa hàng, hãy gọi 0857 255 868 để hỏi đó là điểm giao riêng hay cần sửa lại nơi hẹn.
 
+Nếu số điện thoại trên bản đồ khác số trong tin đăng, hãy [xác minh nơi cho thuê trước khi đặt xe]({{ '/blog/kiem-tra-noi-dat-xe-may-online/' | relative_url }}) rồi mới quyết định đi đến địa chỉ đó.
+
 ## Bốn tiêu chí quan trọng hơn khoảng cách
 
 Trước khi quyết định theo vị trí, hãy đánh giá điểm thuê theo bốn tiêu chí:

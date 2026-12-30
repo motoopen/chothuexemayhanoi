@@ -32,6 +32,8 @@ Bạn hỏi một chiếc xe số và được trả lời có thể thuê khôn
 
 Có thể nhắn “Nếu đổi sang mẫu này, mình cần thanh toán trước bao nhiêu, lúc nhận có phải để lại khoản nào và lúc trả được nhận lại khoản nào?” Dùng [phiếu kiểm tra cọc theo xe]({{ '/coc-va-hoan-coc.html' | relative_url }}) để lưu câu trả lời cùng tên mẫu và ngày nhận. Nếu vẫn phải đặt cọc, hãy so lại khoản cần chuẩn bị trước khi chốt đổi.
 
+Khi cửa hàng đề nghị giao xe khác, hãy [đối chiếu mẫu thay thế với xe đã đặt]({{ '/blog/doi-mau-xe-da-dat-truoc-khi-nhan/' | relative_url }}) và xác nhận lại điều kiện không cọc cho đúng chiếc sẽ nhận.
+
 ## Có thể bị yêu cầu giữ giấy tờ
 
 Hình thức thay thế phổ biến nhất là giữ bản photo hoặc bản ghi số giấy tờ tùy thân: nơi thuê ghi lại thông tin căn cước hoặc hộ chiếu để đối chiếu khi trả xe. Bản gốc theo thông lệ nên quay về tay bạn ngay sau khi xác minh, xem phần giấy tờ nào bị giữ trong bài [thuê xe máy dùng căn cước hay hộ chiếu]({{ '/blog/thue-xe-may-dung-can-cuoc-hay-ho-chieu/' | relative_url }}). Nếu nơi thuê yêu cầu giữ bản gốc suốt kỳ thuê, hỏi rõ thời gian trả lại và ghi vào hợp đồng.

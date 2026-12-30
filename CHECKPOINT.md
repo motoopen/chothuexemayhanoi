@@ -28,6 +28,7 @@
 | 21 | 2026-12-30 | M016, M041, M104 | seo/moto-111-3012 | Dự trù phí qua đêm, thử khoảng đầu gối, xin video xe. 111/120, còn 9 mục HOLD. |
 | 22 | 2026-12-30 | 20 cẩm nang • 8 Hub | seo/hub-20-3012 | 20 liên kết về Hub có sẵn. Thêm 17 đường dẫn trực tiếp và 3 qua bài cùng nhóm. Giữ 111/120. |
 | 23 | 2026-12-30 | Lô 03 • 30 bài cũ | seo/30-bai-lo-03 | 24 liên kết mới, thay hai liên kết trùng ở bài vali. 30/30 bài về Hub. 111/120. |
+| 24 | 2026-12-30 | Lô 04 • 30 bài cũ | seo/30-bai-lo-04 | 22 liên kết mới, thay 3 ở M045, M087 và M076. 30/30 bài về Hub. 111/120. |
 
 ## Restore
 ```bash

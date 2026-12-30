@@ -32,11 +32,11 @@ Nhiều nơi cho giá theo tuần hoặc theo tháng rẻ hơn giá theo ngày, 
 
 Giả sử hợp đồng kết thúc lúc 15 giờ thứ Tư, còn bạn muốn giữ xe tới 10 giờ thứ Năm. Trước mốc 15 giờ, hãy yêu cầu xác nhận chiếc xe đang đi có thể tiếp tục cho thuê trong 19 giờ đó hay đã có người đặt. Báo rõ biển số nếu trong hợp đồng có nhiều xe.
 
-Một lời nhắn “đã nhận yêu cầu” vẫn để ngỏ giờ trả mới. Hãy chờ câu trả lời ghi rõ thời điểm kết thúc, số tiền tăng thêm và cách cập nhật hợp đồng. Nếu chưa thống nhất được trước hạn, chủ động gọi để bố trí trả đúng hẹn hoặc bàn giao sang xe khác nếu hai bên cùng đồng ý.
+Khi bạn cần [xác nhận thay đổi lịch trả xe]({{ '/doi-lich-huy-xe.html' | relative_url }}), một lời nhắn “đã nhận yêu cầu” vẫn để ngỏ giờ trả mới. Hãy chờ câu trả lời ghi rõ thời điểm kết thúc, số tiền tăng thêm và cách cập nhật hợp đồng. Nếu chưa thống nhất được trước hạn, chủ động gọi để bố trí trả đúng hẹn hoặc bàn giao sang xe khác nếu hai bên cùng đồng ý.
 
 ## Hỏi rõ phụ phí nếu đổi loại xe
 
-Gia hạn đúng xe thì đơn giản, nhưng nếu xe cũ có vấn đề và bạn muốn đổi loại khác, phần chênh giá cần được ghi lại thành điều khoản mới. Câu hỏi nên đặt: giá ngày mới tính từ ngày nào, cọc cũ chuyển sang hay cọc thêm, và xe thay thế thuộc loại nào. Với nhu cầu cụ thể, bạn tham khảo thêm bài [thuê xe ga Hà Nội]({{ '/blog/thue-xe-ga-ha-noi/' | relative_url }}) nếu muốn chuyển sang xe ga.
+Gia hạn đúng xe thì đơn giản, nhưng nếu xe cũ có vấn đề và bạn muốn đổi loại khác, phần chênh giá cần được ghi lại thành điều khoản mới. Câu hỏi nên đặt: giá ngày mới tính từ ngày nào, cọc cũ chuyển sang hay cọc thêm, và xe thay thế thuộc loại nào. Với nhu cầu cụ thể, bạn tham khảo thêm bài thuê xe ga Hà Nội nếu muốn chuyển sang xe ga.
 
 ## Kiểm tra lại tình trạng xe trước khi ký tiếp
 

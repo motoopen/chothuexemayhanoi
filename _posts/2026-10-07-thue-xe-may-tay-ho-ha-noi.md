@@ -30,6 +30,8 @@ Một căn hộ nhìn ra Hồ Tây có thể chỉ có chỗ để xe của cư 
 
 Chẳng hạn, bạn muốn rời chỗ ở lúc 6 giờ nhưng bãi mở lúc 7 giờ. Khi đó, hãy tìm chỗ gửi khác trước khi chốt thuê hoặc lùi chuyến đi. Lúc [hẹn giao xe tại nơi lưu trú]({{ '/giao-xe-khach-san.html' | relative_url }}), có thể đề nghị gặp gần lối vào bãi để tiện hỏi cách lấy vé và đường dắt xe.
 
+Với căn hộ ven hồ nằm sâu trong ngõ, hãy [chọn lối ra để gặp người giao xe ở Tây Hồ]({{ '/blog/giao-nhan-xe-may-thue-tay-ho-ha-noi/' | relative_url }}) trước khi gửi ghim, nhất là khi ngõ thông sang phố khác.
+
 ## Khung giờ đáng lưu ý quanh khu vực
 
 Tây Hồ thoáng hơn các quận nội thành, nhưng có hai khung giờ cần tránh khi nhận xe: cuối chiều trên các tuyến ven hồ đổ về trung tâm, và trưa cuối tuần quanh các cụm nhà hàng ven đường, khi dòng xe về khu vực tăng đột biến. Nếu kế hoạch của bạn là nhận xe sáng sớm để chạy vòng hồ, khung này lý tưởng vì đường vắng và mát. Điểm nhận nằm trong hẻm vẫn tiện hơn điểm nằm sát mép đường ven hồ, vì mép hồ cuối tuần thường có xe đỗ dày. Hỏi cửa hàng khung giờ khuyên nhận xe quanh khu vực để chủ động xếp lịch.

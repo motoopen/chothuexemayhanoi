@@ -34,6 +34,8 @@ Nếu bạn thường đi Wave nhưng cửa hàng còn Sirius đúng ngày, hãy
 
 Sau đó kiểm tra chỗ để áo mưa và thao tác dắt xe khi mang balô. Nếu cả hai xe đều sẵn, chọn xe số trong [bảng lọc theo thói quen người lái]({{ '/chon-xe.html' | relative_url }}) rồi thử lại hai mẫu với cùng đôi giày. Cảm giác quen tay của bạn quan trọng hơn ý kiến của người đi cùng về kiểu dáng.
 
+Nếu cửa hàng chỉ còn Sirius trong ngày đã hẹn, hãy [kiểm tra lại điều kiện đổi mẫu xe]({{ '/blog/doi-mau-xe-da-dat-truoc-khi-nhan/' | relative_url }}) trước khi đồng ý chuyển từ Wave sang Sirius.
+
 ## Yên, tư thế và chiều cao
 
 Wave yên thấp và tư thế ngồi gọn, hợp người thấp, xem nhóm yên thấp trong bài [thuê xe máy yên thấp Hà Nội]({{ '/blog/thue-xe-may-yen-thap-ha-noi/' | relative_url }}). Sirius yên nhỉnh hơn chút và ghi đông rộng, người cao thoáng hơn. Chở hai người thì Sirius dài hơn nhịp, cân tải theo bài xe 50cc cho 2 người. Ngồi thử cả hai với tư thế thật của bạn, kể cả mũ đội, trước khi quyết.
