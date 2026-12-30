@@ -41,9 +41,8 @@ css_in_head: true
   <meta name="twitter:description" content="Giải đáp các câu hỏi thường gặp về dịch vụ thuê xe máy Hà Nội của Motoopen.">
   <meta name="twitter:image" content="https://i.postimg.cc/brsmsj5N/IMG-5215.jpg">
   
-  <link rel="stylesheet" href="/chothuexemayhanoi/assets/css/pages/gioithieu.css">
-  <link rel="stylesheet" href="/chothuexemayhanoi/assets/css/shared-shell.css">
-  <link rel="stylesheet" href="/chothuexemayhanoi/assets/css/apple.css">
+  {% include theme-styles.html %}
+
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -251,13 +250,12 @@ css_in_head: true
   ]
 }
 </script>
-  
-  
+
 </head>
-<body>
+<body class="lb-page lb-commercial">
   {% include header.html %}
   
-  <button class="toc-fab" id="tocFab" type="button" title="Mục lục (H2)" aria-label="Mở mục lục" aria-controls="tocDrawer">≡</button>
+  <button class="toc-fab" id="tocFab" data-toc="body" type="button" title="Mục lục (H2)" aria-label="Mở mục lục" aria-controls="tocDrawer" aria-expanded="false">≡</button>
   <nav class="toc-drawer" id="tocDrawer" aria-label="Mục lục (H2)">
     <h4>📚 Mục lục</h4>
     <div id="tocList"></div>
@@ -265,74 +263,7 @@ css_in_head: true
 
   <main id="main" class="container" role="main">
 
-    <section class="hero-mini" aria-label="Thuê xe máy nhanh">
-      <div class="wrap">
-        <div class="card reveal">
-          <div class="hmini-grid">
-
-            <div>
-              <h1 class="hmini-title">Câu Hỏi Thường Gặp Khi Thuê Xe Máy Hà Nội</h1>
-              <p class="hmini-sub">Xe số • Xe ga • 50cc/điện · Thuê ngày/tuần/tháng · Giao theo lịch hẹn, cọc nhẹ, xe bảo dưỡng kỹ.</p>
-              <div class="hmini-toggle" role="tablist" aria-label="Chọn gói thuê">
-                <button type="button" class="active" data-plan="day" role="tab" aria-selected="true">Ngày</button>
-                <button type="button" data-plan="week" role="tab" aria-selected="false">Tuần</button>
-                <button type="button" data-plan="month" role="tab" aria-selected="false">Tháng</button>
-              </div>
-
-              <p class="hmini-price">Giá dự kiến: <span id="hminiPrice">150–200k/ngày</span> • <span id="hminiDeposit">Cọc nhẹ</span></p>
-
-              <div class="hmini-badges">
-                <span class="hmini-badge"><i class="fa-solid fa-shield-halved"></i> Hợp đồng rõ ràng</span>
-                <span class="hmini-badge"><i class="fa-solid fa-clock"></i> Giao theo lịch hẹn</span>
-                <span class="hmini-badge"><i class="fa-solid fa-screwdriver-wrench"></i> Xe bảo dưỡng kỹ</span>
-              </div>
-
-              <div class="hmini-cta">
-                <a class="hmini-btn primary" href="tel:0857255868">
-                  <i class="fa-solid fa-phone"></i> Gọi thuê <span id="hminiCtaLabel">theo ngày</span>
-                </a>
-                <a class="hmini-btn ghost" href="/chothuexemayhanoi/banggia.html">
-                  <i class="fa-solid fa-tags"></i> Xem bảng giá
-                </a>
-                <a class="hmini-btn ghost" href="https://maps.app.goo.gl/2icTBTxAToyvKTE78" target="_blank" rel="noopener">
-                  <i class="fa-solid fa-location-dot"></i> Bản đồ
-                </a>
-              </div>
-            </div>
-
-            <div>
-              <div class="hmini-tiles" aria-label="Mini app thao tác nhanh">
-                <div class="grid">
-                  <a class="hmini-tile" href="tel:0857255868">
-                    <span class="hmini-icon"><i class="fa-solid fa-phone-volume"></i></span>
-                    <span>Gọi ngay</span>
-                  </a>
-                  <a class="hmini-tile" href="https://zalo.me/0857255868" target="_blank" rel="noopener">
-                    <span class="hmini-icon"><i class="fa-solid fa-comment-dots"></i></span>
-                    <span>Chat Zalo</span>
-                  </a>
-                  <a class="hmini-tile" href="/chothuexemayhanoi/huongdan.html">
-                    <span class="hmini-icon"><i class="fa-solid fa-book"></i></span>
-                    <span>Hướng dẫn</span>
-                  </a>
-                  <a class="hmini-tile" href="/chothuexemayhanoi/thutuc.html">
-                    <span class="hmini-icon"><i class="fa-solid fa-id-card"></i></span>
-                    <span>Thủ tục</span>
-                  </a>
-                </div>
-
-                <div class="hmini-soft"></div>
-
-                <div class="hmini-stats" aria-label="Thông tin nhanh">
-                  <div class="hmini-stat"><i class="fa-solid fa-map"></i>Giao nội thành</div>
-                  <div class="hmini-stat"><i class="fa-solid fa-battery-full"></i>Full điện</div>
-                  <div class="hmini-stat"><i class="fa-solid fa-helmet-safety"></i>Kèm mũ </div>
-                </div>
-              </div>
-            </div>
-
-          </div></div></div>
-    </section>
+    {% include rental-cover.html heading="Câu Hỏi Thường Gặp Khi Thuê Xe Máy Hà Nội" %}
     
     <nav class="breadcrumb-nav" aria-label="breadcrumb">
       <a href="/chothuexemayhanoi/">Trang chủ</a> › FAQ
@@ -494,27 +425,9 @@ css_in_head: true
     </div>
   </div>
 
-  {% include footer.html %}
-
-  <div class="bottom-appbar" role="navigation" aria-label="Bottom app bar">
-    <nav>
-      <a href="https://motoopen.github.io/chothuexemayhanoi/" id="bab-home"><i class="fa-solid fa-house"></i><span>Trang chủ</span></a>
-      <a href="tel:0857255868"><i class="fa-solid fa-phone"></i><span>Gọi</span></a>
-      <a href="https://zalo.me/0857255868" target="_blank" rel="noopener"><i class="fa-solid fa-comment-dots"></i><span>Zalo</span></a>
-      <a href="https://maps.app.goo.gl/2icTBTxAToyvKTE78" target="_blank" rel="noopener"><i class="fa-solid fa-location-dot"></i><span>Bản đồ</span></a>
-    </nav>
-  </div>
-  
-  <script src="/chothuexemayhanoi/assets/js/pages/gioithieu-ux-polish.js"></script>
-
-  <script src="/chothuexemayhanoi/assets/js/pages/faq-page-ui.js"></script>
-
-
-  <script src="/chothuexemayhanoi/assets/js/pages/gioithieu-hero-pricing.js"></script>
-  
+  {% include theme-footer.html rental=true %}
 
   <!-- SCRIPT FALLBACK CHO FONT AWESOME (GIỮ NGUYÊN) -->
 <!-- Nạp bản v38.1 (semantic) từ link bạn cung cấp -->
-    <script defer src="https://motoopen.github.io/chothuexemayhanoi/motoai_v39_modelfirst_nomarkdown_nolink.js"></script>
 </body>
 </html>

@@ -1,16 +1,16 @@
 // v3.1: activate no longer calls client.navigate(); that deadlocked navigations (fetch events
 // wait for activation while activation waited for the navigation) on first visit.
-const CACHE_NAME = 'motoopen-v3.4';
+const CACHE_NAME = 'motoopen-v3.5';
 const SITE_PREFIX = '/chothuexemayhanoi/';
 const STATIC_ASSETS = [
-  '/chothuexemayhanoi/assets/css/apple.css',
+  '/chothuexemayhanoi/assets/css/apple.css?v=35',
   '/chothuexemayhanoi/assets/js/header-nav.js',
   '/chothuexemayhanoi/assets/js/hero-pricing.js',
   '/chothuexemayhanoi/assets/css/home.css',
   '/chothuexemayhanoi/assets/css/style.css',
   '/chothuexemayhanoi/assets/js/site.js',
-  '/chothuexemayhanoi/assets/js/home-ui.js',
-  '/chothuexemayhanoi/motoai_v39_modelfirst_nomarkdown_nolink.js'
+  '/chothuexemayhanoi/assets/js/rental-ui.js',
+  '/chothuexemayhanoi/assets/js/chat-entry.js'
 ];
 
 self.addEventListener('install', event => {
