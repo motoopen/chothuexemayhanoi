@@ -83,6 +83,12 @@ const site=fs.readdirSync('_site',{recursive:true}).filter(x=>x.endsWith('.html'
         if(['dichvu.html','banggia.html','index.html'].includes(path))await snap(w+'-'+path.split('.')[0]);
       }
     }
+    for(const w of [390,1366]){
+      await viewport(w,844);await go('banggia.html');
+      await page.locator('.lb-more').click({timeout:3000});await wait(1150);
+      check('priceJump-'+w,await page.evaluate(()=>[location.hash, document.querySelector('#mapp-banggia').getBoundingClientRect().top,document.querySelector('#topbar').getBoundingClientRect().bottom,document.querySelectorAll('a[href="#mapp-banggia"]').length]));
+      await snap(w+'-priceJump');
+    }
   }catch(e){check('error',e.message)}
   fs.writeFileSync('screens/results.json',JSON.stringify(report));
   console.log('summary',site.length,JSON.stringify(report));

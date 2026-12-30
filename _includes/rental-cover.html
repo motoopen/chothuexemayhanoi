@@ -19,7 +19,7 @@
     </div>
     <div class="lb-actions">
       <a class="lb-call" href="tel:{{ shop.phone_raw }}"><i class="fa-solid fa-phone" aria-hidden="true"></i><span>Gọi thuê <span id="hminiCtaLabel">{% if include.heading %}theo ngày{% else %}theo tháng{% endif %}</span></span></a>
-      <a class="lb-more" href="{% if include.heading %}{{ '/banggia.html' | relative_url }}{% else %}#bang-gia-thue-xe{% endif %}">Xem bảng giá <span aria-hidden="true">{% if include.heading %}↗{% else %}↓{% endif %}</span></a>
+      <a class="lb-more" href="{% if include.prices %}#mapp-banggia{% elsif include.heading %}{{ '/banggia.html' | relative_url }}{% else %}#bang-gia-thue-xe{% endif %}">Xem bảng giá <span aria-hidden="true">{% if include.heading and include.prices != true %}↗{% else %}↓{% endif %}</span></a>
     </div>
   </div>
   <div class="lb-fares">
