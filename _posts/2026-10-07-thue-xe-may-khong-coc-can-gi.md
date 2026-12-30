@@ -26,6 +26,12 @@ Nhiều nơi quảng cáo thuê xe không cần đặt cọc, nhưng không cọ
 
 Cước phí cọc tồn tại để bên cho thuê giảm rủi ro khi xe hỏng, mất hoặc trả trễ. Nơi không lấy cọc thường bù lại bằng cách khác: giữ bản xác minh giấy tờ, yêu cầu trả trước toàn bộ tiền thuê, hoặc giao xe có chip theo dõi hành trình. Vì vậy, khi thấy quảng cáo không cọc, hãy hỏi cụ thể điều kiện đi kèm qua trang [liên hệ]({{ '/lienhe.html' | relative_url }}) trước khi đặt.
 
+## Đổi mẫu xe có giữ nguyên điều kiện miễn cọc?
+
+Bạn hỏi một chiếc xe số và được trả lời có thể thuê không cọc. Đến nơi, bạn muốn đổi sang xe ga vì cần thêm chỗ để đồ. Hãy dừng ở bước chọn xe để hỏi lại điều kiện cho chiếc xe ga cụ thể, kể cả khi hai mẫu được báo cùng giá thuê trong ngày.
+
+Có thể nhắn “Nếu đổi sang mẫu này, mình cần thanh toán trước bao nhiêu, lúc nhận có phải để lại khoản nào và lúc trả được nhận lại khoản nào?” Dùng [phiếu kiểm tra cọc theo xe]({{ '/coc-va-hoan-coc.html' | relative_url }}) để lưu câu trả lời cùng tên mẫu và ngày nhận. Nếu vẫn phải đặt cọc, hãy so lại khoản cần chuẩn bị trước khi chốt đổi.
+
 ## Có thể bị yêu cầu giữ giấy tờ
 
 Hình thức thay thế phổ biến nhất là giữ bản photo hoặc bản ghi số giấy tờ tùy thân: nơi thuê ghi lại thông tin căn cước hoặc hộ chiếu để đối chiếu khi trả xe. Bản gốc theo thông lệ nên quay về tay bạn ngay sau khi xác minh, xem phần giấy tờ nào bị giữ trong bài [thuê xe máy dùng căn cước hay hộ chiếu]({{ '/blog/thue-xe-may-dung-can-cuoc-hay-ho-chieu/' | relative_url }}). Nếu nơi thuê yêu cầu giữ bản gốc suốt kỳ thuê, hỏi rõ thời gian trả lại và ghi vào hợp đồng.

@@ -28,6 +28,12 @@ Phố cổ Hoàn Kiếm có lưới đường hẹp như Hàng Bạc, Hàng Gai,
 
 Về giờ cao điểm sáng và chiều, các trục quanh hồ như Đinh Tiên Hoàng, Lê Thái Tổ rất đông; nếu chỉ cần di chuyển ngắn trong khu, đi bộ đôi khi nhanh hơn chạy xe vòng qua đường một chiều.
 
+## Phân biệt cửa đón khách và lối đưa xe ra phố
+
+Chỗ trả khách của taxi có thể nằm ngay trước sảnh, còn nơi gửi xe của khách lưu trú lại ở mặt sau. Nếu bạn vừa tới Hoàn Kiếm và định nhận xe để gửi lại ngay, hãy hỏi lễ tân xem có cần thẻ phòng mới đưa xe vào bãi được không. Nhận xe sau khi làm thủ tục đôi khi tiết kiệm được một lượt di chuyển.
+
+Khi [chọn lối vào để nhận xe]({{ '/giao-xe-khach-san.html' | relative_url }}), hãy ghi tên đường của lối đó, kể cả khi khác địa chỉ trên phiếu đặt phòng. Ví dụ “Tôi ở khách sạn có sảnh chính nhìn ra phố lớn. Tôi sẽ đi bộ ra cửa phụ cạnh bãi xe. Mình gặp ở đó được không?”
+
 ## Chọn điểm nhận xe theo lịch trình của bạn
 
 Ba tình huống phổ biến ở Hoàn Kiếm. Khách du lịch ở phố cổ, cần xe đi ngoại thành hoặc điểm xa: nên nhận xe vào sáng sớm khi đường còn thông, và hỏi trước bên cho thuê về giao xe tại khách sạn với phụ phí, kèm khu vực họ hỗ trợ giao nhận; chính sách khu vực cần xác nhận trước khi đặt. Người ở dài hạn ở quận: chọn điểm thuê gần nhà hoặc gần chỗ làm để dễ nhận trả và xử lý sự cố; quy trình thuê chuẩn xem tại [thủ tục]({{ '/thutuc.html' | relative_url }}). Người cần xe cho công việc trong ngày quanh khu trung tâm: ưu tiên điểm cho phép gửi xe tại điểm thuê sau khi trả, tận dụng bãi gửi thay vì tìm chỗ đỗ từng chặng.

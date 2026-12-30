@@ -26,6 +26,12 @@ Chuyển tiền cọc là bước khiến nhiều người băn khoăn nhất kh
 
 Cọc có thể được giữ bằng tiền mặt, giữ trên tài khoản, hoặc hình thức xác minh khác tùy cửa hàng. Mỗi hình thức có cách hoàn trả khác nhau: tiền mặt hoàn ngay khi trả xe, còn giữ trên tài khoản có thời gian xử lý. Hỏi rõ hình thức và thời gian hoàn trả trước khi chuyển, kể cả trường hợp trả xe buổi tối hôm cuối tuần thì cọc về khi nào. Điều khoản cọc nằm ở trang [thủ tục thuê xe]({{ '/thutuc.html' | relative_url }}).
 
+## Đối chiếu khoản thực nhận khi hoàn cọc
+
+Hãy đặt biên nhận cọc cạnh biên bản trả xe. Ghi lại ba số riêng gồm tiền đã cọc, khoản hai bên đồng ý khấu trừ và số đã nhận lại. Nếu bạn đã thanh toán phí giao xe bằng tiền mặt, hãy kiểm tra xem khoản này có xuất hiện lần nữa trong phần trừ cọc hay không.
+
+Khi số tiền chưa khớp, dùng [mẫu đề nghị kiểm tra khoản hoàn]({{ '/coc-va-hoan-coc.html' | relative_url }}) để ghi ngày trả, mã đơn và phần chênh lệch. Ví dụ “Biên bản có ghi tôi đã trả phí giao xe tại sảnh. Nhờ cửa hàng kiểm tra giúp dòng phí cùng tên trong bảng hoàn cọc.” Giữ bản gốc để đối chiếu nếu cần.
+
 ## Hỏi mức cọc theo dòng xe
 
 Mức cọc thường tỷ lệ với giá trị xe, nên dòng số phổ thông có mức thấp, xe ga và xe máy điện cao hơn tùy dòng. Lấy mức cụ thể theo dòng xe định thuê tại trang [bảng giá]({{ '/banggia.html' | relative_url }}) và hỏi thêm qua trang liên hệ. Với khách định thuê nhiều ngày, hỏi mức cọc có khác theo thời gian thuê không, vì một số nơi giữ cao hơn cho gói dài.

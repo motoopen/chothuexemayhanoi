@@ -28,6 +28,12 @@ Thuê theo ngày mà cần dùng thêm vài ngày là tình huống rất phổ 
 
 Nhiều nơi cho giá theo tuần hoặc theo tháng rẻ hơn giá theo ngày, nên khi thuê thêm ba ngày trở lên, hỏi trước liệu gói dài hơn có lợi không. Cách đọc bảng giá đã có trong bài [cách đọc bảng giá thuê xe máy Hà Nội]({{ '/blog/cach-doc-bang-gia-thue-xe-may-ha-noi/' | relative_url }}), và nếu dự định dùng thật dài, so thêm với gói trong bài thuê xe máy Hà Nội theo tháng. Gia hạn từng ngày rời rạc thường đắt hơn một lần chuyển sang gói dài, nên hỏi cả hai phương án rồi mới chọn.
 
+## Cần câu trả lời nào trước khi dùng xe thêm một ngày?
+
+Giả sử hợp đồng kết thúc lúc 15 giờ thứ Tư, còn bạn muốn giữ xe tới 10 giờ thứ Năm. Trước mốc 15 giờ, hãy yêu cầu xác nhận chiếc xe đang đi có thể tiếp tục cho thuê trong 19 giờ đó hay đã có người đặt. Báo rõ biển số nếu trong hợp đồng có nhiều xe.
+
+Một lời nhắn “đã nhận yêu cầu” vẫn để ngỏ giờ trả mới. Hãy chờ câu trả lời ghi rõ thời điểm kết thúc, số tiền tăng thêm và cách cập nhật hợp đồng. Nếu chưa thống nhất được trước hạn, chủ động gọi để bố trí trả đúng hẹn hoặc bàn giao sang xe khác nếu hai bên cùng đồng ý.
+
 ## Hỏi rõ phụ phí nếu đổi loại xe
 
 Gia hạn đúng xe thì đơn giản, nhưng nếu xe cũ có vấn đề và bạn muốn đổi loại khác, phần chênh giá cần được ghi lại thành điều khoản mới. Câu hỏi nên đặt: giá ngày mới tính từ ngày nào, cọc cũ chuyển sang hay cọc thêm, và xe thay thế thuộc loại nào. Với nhu cầu cụ thể, bạn tham khảo thêm bài [thuê xe ga Hà Nội]({{ '/blog/thue-xe-ga-ha-noi/' | relative_url }}) nếu muốn chuyển sang xe ga.

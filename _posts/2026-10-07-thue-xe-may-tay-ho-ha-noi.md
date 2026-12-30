@@ -24,6 +24,12 @@ Tây Hồ là quận có vị trí dễ chịu, đường ven hồ thoáng đẹ
 
 Với địa bàn kéo dài theo bờ hồ, nguyên tắc chọn điểm nhận càng quan trọng: nhận ở đầu hướng định đi. Nếu bạn ở gần đầu đường Nhật Tân và buổi sáng cần vào trung tâm, chọn điểm nhận phía nam của tuyến ven hồ, để khỏi phải chạy ngược quãng dài giữa gió sáng. Nếu lịch trình của bạn là vòng quanh hồ ngắm cảnh, chọn điểm nhận ở giữa tuyến dự kiến để cân hai đầu. Với khách ở khu chung cư quanh khu vực và đi làm vào nội thành mỗi ngày, gói giao xe tận nơi đáng cân nhắc vì quãng đi bộ ra điểm nhận dọc hồ khá xa. Gọi qua trang [liên hệ]({{ '/lienhe.html' | relative_url }}) và đọc rõ vị trí chỗ ở dọc bờ phía nào để nhận tư vấn chuẩn.
 
+## Ngủ ven hồ, gửi xe qua đêm ở đâu?
+
+Một căn hộ nhìn ra Hồ Tây có thể chỉ có chỗ để xe của cư dân. Trước khi thuê qua đêm, hãy hỏi chủ nhà còn chỗ cho xe thuê không, có phải báo biển số trước và ai mở cửa nếu bạn về muộn. Nếu gửi ở bãi ngoài, hãy hỏi cả giờ lấy xe sáng hôm sau.
+
+Chẳng hạn, bạn muốn rời chỗ ở lúc 6 giờ nhưng bãi mở lúc 7 giờ. Khi đó, hãy tìm chỗ gửi khác trước khi chốt thuê hoặc lùi chuyến đi. Lúc [hẹn giao xe tại nơi lưu trú]({{ '/giao-xe-khach-san.html' | relative_url }}), có thể đề nghị gặp gần lối vào bãi để tiện hỏi cách lấy vé và đường dắt xe.
+
 ## Khung giờ đáng lưu ý quanh khu vực
 
 Tây Hồ thoáng hơn các quận nội thành, nhưng có hai khung giờ cần tránh khi nhận xe: cuối chiều trên các tuyến ven hồ đổ về trung tâm, và trưa cuối tuần quanh các cụm nhà hàng ven đường, khi dòng xe về khu vực tăng đột biến. Nếu kế hoạch của bạn là nhận xe sáng sớm để chạy vòng hồ, khung này lý tưởng vì đường vắng và mát. Điểm nhận nằm trong hẻm vẫn tiện hơn điểm nằm sát mép đường ven hồ, vì mép hồ cuối tuần thường có xe đỗ dày. Hỏi cửa hàng khung giờ khuyên nhận xe quanh khu vực để chủ động xếp lịch.

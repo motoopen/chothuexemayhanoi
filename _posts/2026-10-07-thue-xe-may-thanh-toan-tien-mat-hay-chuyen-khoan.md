@@ -26,6 +26,12 @@ Cả tiền mặt và chuyển khoản đều phổ biến khi thuê xe máy, v�
 
 Tiền mặt nhanh và được nhận khắp nơi, kể cả cửa hàng nhỏ chưa có tài khoản quét: bạn giao tiền, nhận hóa đơn hoặc biên nhận, là xong trong một phút. Nhược điểm là nếu không lấy phiếu, sau này không có gì để đối chiếu khi tranh chấp về tiền cọc hay tiền thuê. Vì vậy, nếu thanh toán tiền mặt, yêu cầu biên nhận ghi rõ số tiền, ngày và nội dung, kèm chữ ký của người nhận.
 
+## Tìm đúng giao dịch khi tiền thuê và cọc chuyển riêng
+
+Bạn chuyển tiền thuê lúc 9 giờ 10 rồi chuyển tiền cọc lúc 9 giờ 12 cho cùng một người nhận. Hai thông báo gần nhau rất dễ bị nhầm khi mở lại sau vài tuần. Hãy vào lịch sử giao dịch, mở từng khoản và lưu mã tham chiếu kèm mục đích thanh toán vào ghi chú của chuyến đi.
+
+Nếu bên nhận chưa tìm thấy tiền, gửi mã của đúng khoản cọc cùng thời gian và số tiền qua kênh đã dùng để đặt xe. Khi [đối chiếu biên nhận cọc]({{ '/coc-va-hoan-coc.html' | relative_url }}), phân biệt mã giao dịch ngân hàng với số hợp đồng. Che số dư và các giao dịch khác trước khi chia sẻ ảnh.
+
 ## Ưu và nhược của chuyển khoản
 
 Chuyển khoản cho bạn sẵn một dòng lịch sử giao dịch mang tên và thời gian, đó là bằng chứng khó tranh cãi nhất khi cần đối chiếu sau này. Nhược điểm là một số nơi nhỏ chưa nhận chuyển khoản, và lệnh chuyển sai số tài khoản thì rắc rối hơn cầm tay tiền. Khi chuyển, ghi rõ nội dung tên bạn và kỳ thuê vào ô tin nhắn chuyển khoản để đối chiếu nhanh.

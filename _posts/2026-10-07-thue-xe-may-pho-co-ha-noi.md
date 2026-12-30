@@ -24,6 +24,12 @@ Phố cổ Hà Nội là khu vực đông nhất thành phố về người đi 
 
 Nguyên tắc đầu tiên: nhận xe ở đầu tuyến định đi, không nhận ở giữa hoặc ở cuối. Ví dụ bạn ở khách sạn gần Hồ Gươm và lịch trình buổi sáng đi Văn Miếu, chiều về phố cổ: nên chọn điểm nhận xe trên hướng di chuyển ra khỏi khu phố cổ buổi sáng, để không phải vòng lại. Ngược lại, nếu bạn định dành cả ngày trong khu phố cổ và chỉ cần xe về khách sạn buổi tối, chọn điểm gần chỗ ở, nhận vào khung giờ thấp điểm buổi trưa. Vẽ lại tuyến dự kiến trên giấy trước khi gọi đặt xe, rồi chọn điểm nhận nằm thuận trên tuyến ấy.
 
+## Giờ nhận phòng có trùng giờ xe vào được phố không?
+
+Giả sử bạn nhận phòng lúc 14 giờ nhưng phải đến 19 giờ mới cần xe. Trước khi chọn giao lúc 19 giờ, hãy hỏi lễ tân xem lúc đó xe máy có tới được cửa khách sạn không. Hỏi thêm chiều ngược lại, vì lúc đem xe về sau bữa tối bạn có thể phải vào bằng một lối khác.
+
+Nếu chỉ thuận tiện giao từ buổi chiều, hãy so tiền thuê tính từ giờ nhận sớm với phương án đi bộ ra đầu phố lúc 19 giờ. Trong [lịch hẹn giao tại khách sạn]({{ '/giao-xe-khach-san.html' | relative_url }}), ghi cả giờ bạn có mặt và khoảng giờ có thể tiếp cận sảnh. Nhờ cửa hàng xác nhận điểm cuối trước khi xuống đợi.
+
 ## Chú ý giờ nhận và khung giờ phố đông
 
 Khu phố cổ có nhịp đông đúc riêng: sáng sớm tương đối thoáng, cuối chiều và tối rất đông, cuối tuần có các tuyến đi bộ cấm xe trong khung giờ nhất định. Nếu lịch của bạn chỉ cần xe từ sáng, hãy nhận sớm khi các tuyến còn thoáng và đỗ xe dễ. Nếu buộc phải nhận xe buổi tối cuối tuần, hỏi trước cửa hàng khung giờ nào giao xe được, vì một số tuyến quanh hồ không cho xe chạy vào giờ nhất định. Đây là điểm mà nhiều khách không tính, dẫn đến việc đứng chờ ở đầu phố vì đường bị cấm tạm thời. Thông tin khu vực hoạt động và quy định giao xe thường được hướng dẫn tại trang [thủ tục thuê xe]({{ '/thutuc.html' | relative_url }}).

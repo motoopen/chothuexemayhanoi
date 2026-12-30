@@ -28,6 +28,12 @@ Kế hoạch đổi bất ngờ và bạn muốn trả xe sớm hơn ngày đã 
 
 Điều đầu tiên là hỏi trước chính sách với ngày chưa dùng: hoàn toàn bộ, giữ một phần, hay không hoàn. Rất ít nơi ghi rõ điều này trong bảng giá, nên gọi qua trang liên hệ trước khi mang xe đến, mang theo hợp đồng để đọc đúng điều khoản. Nếu hợp đồng ban đầu ghi giá gói trọn, xem lại cách các khoản được gộp trong bài [giá thuê xe máy đã bao gồm gì]({{ '/blog/gia-thue-xe-may-da-bao-gom-gi/' | relative_url }}) để biết khoản nào có thể hoàn, khoản nào đã chi là hết.
 
+## Đã lấy xe hay mới chỉ giữ lịch?
+
+Cùng là rút ngắn một chuyến đi ba ngày xuống còn hai ngày, cách xử lý phụ thuộc vào lúc bạn báo. Nếu xe chưa được bàn giao, hãy hỏi đổi lịch đặt và cách tính khoản đã chuyển trước. Nếu đã nhận và đi xe, hãy xin báo lại tiền thuê cho thời gian sử dụng thực tế cùng giờ có người nhận lại xe.
+
+Khi điền [mẫu báo thay đổi lịch thuê]({{ '/doi-lich-huy-xe.html' | relative_url }}), ghi rõ thời điểm nhận thực tế nếu đã lấy xe. Hỏi số tiền còn phải thanh toán, phần tiền thuê được hoàn nếu có và tiền cọc riêng từng khoản. Như vậy bạn có thể quyết định trả ngay hay giữ xe đến giờ cũ.
+
 ## Đề nghị chuyển sang gói ngắn hơn
 
 Nếu hoàn cả gói khó, đề nghị phương án khác: quy lại theo giá ngày thực dùng, với phần chênh giữ làm tín dụng lần sau hoặc chuyển thành trừ cọc. Cách tính giá theo ngày đã có trong bài thuê xe máy Hà Nội 1 ngày tính như thế nào. Nếu nơi thuê chỉ tính lại theo giá ngày lẻ, hãy đối chiếu với bảng giá công bố, phần so sánh giá giữa các nơi nằm trong bài [so sánh giá thuê xe máy Hà Nội]({{ '/blog/so-sanh-gia-thue-xe-may-ha-noi/' | relative_url }}).
