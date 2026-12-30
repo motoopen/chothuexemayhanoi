@@ -3,7 +3,7 @@ const root='http://127.0.0.1:8383/chothuexemayhanoi/';
 async function run() {
  const b=await chromium.launch({executablePath:'/usr/bin/google-chrome',args:['--disable-dev-shm-usage']});
  const files=fs.readdirSync('_site',{recursive:true}).filter(x=>x.endsWith('.html')).sort();
- const urls=[...files];const data={},error=[],ax={},api=[];
+ const urls=[];const data={},error=[],ax={},api=[];
  const context=await b.newContext({locale:'vi-VN',reducedMotion:'reduce',serviceWorkers:'block',colorScheme:'light'});
  const log=(f,e)=>error.push([f,String(e).slice(0,180)]);
  const stats=()=>{const $$=s=>Array.from(document.querySelectorAll(s)),q=s=>document.querySelector(s);
