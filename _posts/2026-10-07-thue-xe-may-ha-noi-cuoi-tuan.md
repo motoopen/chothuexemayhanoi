@@ -28,6 +28,12 @@ Cuối tuần là lúc nhu cầu thuê xe máy ở Hà Nội tăng vọt, khung 
 
 Mùa cuối tuần, các dòng phổ thông và xe ga hay hết trước sáng thứ Bảy. Đặt trước qua trang liên hệ với thông tin cụ thể: dòng xe, ngày nhận, ngày trả, và địa điểm nếu cần giao tận nơi. Giao xe tận nhà hoặc khách sạn sáng thứ Bảy giúp bạn không phải xếp hàng tại điểm nhận, kinh nghiệm quy trình này nằm trong bài [thuê xe máy Hà Nội giao tận nơi]({{ '/blog/thue-xe-may-ha-noi-giao-tan-noi/' | relative_url }}). Mức giá theo ngày nằm ở trang bảng giá.
 
+## Nhận tối thứ Sáu, trả chiều Chủ nhật
+
+Từ 19 giờ thứ Sáu đến 16 giờ Chủ nhật là 45 giờ. Hãy hỏi giá cho đúng 45 giờ này. Nếu sáng thứ Bảy bạn mới bắt đầu đi, thử hỏi thêm phương án nhận lúc 9 giờ sáng hôm đó. Thời gian giữ xe còn 31 giờ và bạn cũng bớt một đêm phải tìm chỗ gửi.
+
+Để chọn giữa hai lịch, hãy [soạn giờ nhận và trả cuối tuần]({{ '/dat-xe.html' | relative_url }}) rồi ghi thêm phương án thứ hai vào cuối tin nhắn. Nếu cả hai cùng giá, cân nhắc buổi sáng thứ Bảy bạn có cần đi trước giờ cửa hàng mở cửa hay không. Nhớ dành thời gian kiểm xe trước khi ra ga chiều Chủ nhật.
+
 ## Chọn khung giờ nhận ít đông
 
 Nếu tự đến điểm nhận, tránh khung sáng thứ Bảy vì đây là lúc đông nhất trong tuần. Khung giữa trưa thứ Bảy hoặc tối thứ Sáu ít đông hơn hẳn, bạn kiểm tra xe thoải mái không bị giục. Với lịch trả xe chiều Chủ nhật, hỏi trước giờ đóng cửa để không bị tính thêm ngày. Khách chọn xe điện nên hỏi pin và điểm sạc khi nhận, chi tiết nằm trong bài [cho thuê xe máy điện Hà Nội]({{ '/blog/cho-thue-xe-may-dien-ha-noi/' | relative_url }}).

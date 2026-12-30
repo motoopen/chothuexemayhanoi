@@ -28,6 +28,12 @@ Có lịch cần xe từ sáng sớm, chẳng hạn đón chuyến đi, đi làm
 
 Đừng chờ sáng hôm đó mới gọi, vì khung sớm cần cửa hàng sắp người giao xe hoặc mở điểm sớm hơn. Đặt trước từ hôm trước qua trang liên hệ, chốt rõ dòng xe, giờ nhận, địa điểm và số điện thoại liên hệ lúc đó. Xác nhận lại một lần vào buổi tối trước hôm đi để không có thay đổi bất ngờ. Mức giá theo ngày nằm ở trang [bảng giá]({{ '/banggia.html' | relative_url }}), dòng xe hiện có nằm ở trang các loại xe cho thuê.
 
+## Đến Hà Nội lúc 6 giờ sáng thì hẹn thế nào?
+
+Motoopen mở cửa từ 9 giờ đến 21 giờ. Nếu tàu đến lúc 6 giờ, hãy hỏi trước giờ sớm nhất có thể làm thủ tục. Chẳng hạn, bạn có thể gửi hành lý ở nơi lưu trú, ăn sáng rồi tới cửa hàng vào giờ đã hẹn. Kiểm tra với nơi lưu trú xem họ có nhận giữ đồ sớm không.
+
+Trong [lời nhắn hẹn nhận xe]({{ '/dat-xe.html' | relative_url }}), ghi riêng giờ tàu đến và giờ bạn có thể có mặt. Nếu phải dự họp lúc 8 giờ và chưa được xác nhận giao sớm, hãy thu xếp phương tiện cho chặng đầu rồi nhận xe sau buổi họp.
+
 ## Ưu tiên giao xe tận nơi cho khung sớm
 
 Với lịch trước bảy giờ sáng, gói giao xe tận nhà hoặc tận khách sạn thường là phương án nhanh nhất, vì bạn không tốn thời gian di chuyển tới điểm nhận lúc đường còn vắng. Kinh nghiệm quy trình giao tận nơi nằm trong bài [thuê xe máy Hà Nội giao tận nơi]({{ '/blog/thue-xe-may-ha-noi-giao-tan-noi/' | relative_url }}). Hỏi phụ phí giao khung sớm trước khi chốt, và chuẩn bị sẵn giấy tờ cùng cọc để ký ngay tại chỗ khi xe tới.

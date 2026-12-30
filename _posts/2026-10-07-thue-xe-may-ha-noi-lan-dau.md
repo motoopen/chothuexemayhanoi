@@ -28,6 +28,12 @@ Nếu bạn chưa từng thuê xe máy ở Hà Nội, vòng đầu tiên thườ
 
 Một, xác định rõ nhu cầu: thời gian thuê tính theo giờ, ngày hay tuần; lộ trình chủ yếu trong nội đô hay có đường trường; bạn đi một mình hay chở thêm người và hành lý. Câu trả lời quyết định loại xe phù hợp thay vì chọn theo cảm tính. Hai, đặt lịch nhận xe sớm, nhất là dịp cuối tuần và ngày lễ khi xe tốt dễ bị đặt hết. Ba, chuẩn bị giấy tờ tùy thân bản gốc vì hầu hết bên cho thuê yêu cầu ghi thông tin vào hợp đồng. Bốn, đọc trước phần [thủ tục thuê]({{ '/thutuc.html' | relative_url }}) để nắm các bước chuẩn của một vòng thuê.
 
+## Một tin nhắn đủ để hỏi xe lần đầu
+
+“Mình cần một xe tay ga cho hai người, nhận lúc 10 giờ ngày 12/4 tại 114 Nguyễn Văn Cừ, trả ở đó lúc 16 giờ ngày 13/4. Mình cần hai mũ. Cửa hàng còn mẫu nào, tổng tiền thuê là bao nhiêu và lúc nhận cần mang gì?” Thay các chi tiết trong ví dụ bằng lịch thật, kể cả khi bạn chỉ định thuê một ngày.
+
+Nếu chưa biết chọn xe, hãy nói rõ bạn thường đi xe số hay tay ga và có cần chỗ để đồ dưới yên hay không. Dùng [mẫu hỏi xe theo ngày giờ]({{ '/dat-xe.html' | relative_url }}) để soạn lời nhắn rồi gửi qua Zalo. Khi nhận được câu trả lời, kiểm tra xem giờ trả đã được tính vào báo giá chưa.
+
 ## Chốt giá, cọc và hợp đồng
 
 Năm, hỏi giá trọn gói cho đúng thời gian bạn thuê, kèm các phụ phí có thể phát sinh như giao xe tận nơi, trả trễ hay đổi xe giữa chừng. Sáu, làm rõ tiền cọc: số tiền, hình thức giữ, thời gian hoàn và điều kiện trừ. Bảy, đọc hợp đồng trước khi ký: thời gian thuê, điều khoản trách nhiệm khi hư hỏng, mức xăng giao và trả, và kênh hỗ trợ khi xe gặp sự cố. Tám, yêu cầu ghi rõ các vết xước sẵn có của xe vào biên bản bàn giao. Mọi thắc mắc về chính sách, kênh trả lời chính thức nằm ở trang [liên hệ]({{ '/lienhe.html' | relative_url }}).

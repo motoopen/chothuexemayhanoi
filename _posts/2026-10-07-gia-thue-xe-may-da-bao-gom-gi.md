@@ -26,6 +26,18 @@ Mức giá niêm yết chỉ là một phần của tổng chi phí thuê xe. Bi
 
 Với hầu hết các nơi cho thuê ở Hà Nội, mức giá niêm yết theo ngày bao gồm tiền thuê xe, bảo dưỡng định kỳ và bảo hiểm trách nhiệm dân sự bắt buộc của chiếc xe. Nghĩa là bạn trả mức đó là dùng được xe hợp pháp lưu thông, không phải lo phần giấy tờ của xe. Mức giá theo từng dòng xe nằm ở trang [bảng giá]({{ '/banggia.html' | relative_url }}), và đây là nhóm khoản duy nhất gần như luôn nằm trọn trong giá.
 
+## Ghi lại những gì đã nằm trong báo giá
+
+Ví dụ, bạn đi hai người, muốn nhận xe ở khách sạn và tự mang trả. Khi bên cho thuê nhắn “đã gồm giao xe”, hãy ghi rõ từng dòng như sau.
+
+| Khoản cần kiểm tra | Câu hỏi nên gửi |
+| --- | --- |
+| Giao xe | Đã gồm lượt đến đúng khách sạn của mình chưa? |
+| Mũ bảo hiểm | Giá này đã gồm đủ hai mũ đúng cỡ chưa? |
+| Trả tại cửa hàng | Có khoản nào cần trả thêm khi bàn giao đúng giờ không? |
+
+Với khoản đã gồm trong tiền thuê, ghi 0 vào ô phí riêng trong [bảng cộng chi phí]({{ '/du-toan-chi-phi.html' | relative_url }}). Khoản nào chưa được xác nhận thì để riêng trong ghi chú và hỏi lại trước khi chốt.
+
 ## Các khoản thường nằm ngoài giá niêm yết
 
 Nhóm hay gặp nhất gồm ba khoản. Thứ nhất là tiền xăng: nhiều gói yêu cầu trả xe với mức xăng nhận ban đầu, nếu thiếu tính theo giá đổ tại điểm trả. Thứ hai là phí giao xe tận nơi và nhận lại tại địa chỉ, tính theo khoảng cách. Thứ ba là phụ phí nhận hoặc trả ngoài giờ mở cửa. Ba khoản này hoàn toàn hợp lý, nhưng nếu không hỏi trước, tổng cuối sẽ vượt mốc niêm yết mà bạn đã tính. Hỏi cụ thể từng khoản qua trang [liên hệ]({{ '/lienhe.html' | relative_url }}) với đúng lịch dự kiến của mình.

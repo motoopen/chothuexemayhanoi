@@ -14,6 +14,7 @@
 
 | 8 | 2026-12-11 | Đối chiếu hai trang đích với kết quả tìm kiếm, thống nhất cọc và giá hiển thị, bổ sung ví dụ tính chi phí, kết nối cụm thuê theo tuần với trang dịch vụ và kiểm tra menu trên thiết bị di động | Nhánh `seo/verify-hanoi-rental-campaign` | Jekyll, 301 bài, 631 khối JSON-LD, 56 lượt kiểm tra trình duyệt PASS |
 | 9 | 2026-12-30 | MO01–MO16. Thêm 15 trang tiếng Việt và 1 trang tiếng Anh, công cụ dự toán, chọn xe, tra điểm giao, soạn tin và in phiếu A4. Ảnh là mẫu tham khảo. Giá 14 ngày cần xác nhận riêng. | seo/16-rental-guides-20261230 | 347 URL trong sitemap, 301 bài, 47.873 tham chiếu, 631 khối JSON-LD giữ nguyên. Kiểm tra 16 trang ở 375 và 1280 px. |
+| 10 | 2026-12-30 | Đặt xe và tính chi phí. 12 bài giữ URL. M001, M002, M003, M004, M005, M009, M010, M011, M012, M013, M014, M015 | seo/moto-12-3012 | Kiểm tra nguồn, tối đa một link mỗi đoạn và tám link mỗi bài. Xem Jekyll Build Check trên PR. |
 
 ## Restore
 ```bash
