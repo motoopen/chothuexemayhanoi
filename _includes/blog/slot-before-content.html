@@ -5,3 +5,9 @@ added once here without editing individual posts.
 {% if page.blog_notice %}
 <aside class="blog-component blog-notice">{{ page.blog_notice }}</aside>
 {% endif %}
+{% assign article_cover = site.data.article_covers[page.url] %}
+{% if article_cover %}
+<img src="{{ article_cover.src | relative_url }}" alt="{{ article_cover.alt | escape }}"
+     width="1200" height="600" decoding="async" loading="lazy"
+     style="display:block;width:100%;height:auto;border-radius:16px;margin:0 0 1.5rem">
+{% endif %}
