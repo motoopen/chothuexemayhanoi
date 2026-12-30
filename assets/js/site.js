@@ -90,7 +90,15 @@
     });
 
     setTopOffset();
-    window.addEventListener('resize', setTopOffset, { passive: true });
+    window.addEventListener('resize', function () {
+      setTopOffset();
+      // Switching to the desktop layout removes the trigger, so release the modal too.
+      if (drawer?.classList.contains('open') && hamburger && !hamburger.getClientRects().length) {
+        const restore = drawer.contains(document.activeElement);
+        openDrawer(false);
+        if (restore) topbar?.querySelector('.nav-links a')?.focus({preventScroll:true});
+      }
+    }, { passive: true });
     window.addEventListener('scroll', function () {
       topbar?.classList.toggle('scrolled', window.scrollY > 8);
     }, { passive: true });
@@ -105,6 +113,7 @@
     function applyDark(on) {
       document.body.classList.toggle('dark', !!on);
       try { localStorage.setItem(DARK_KEY, on ? 'true' : 'false'); } catch (e) {}
+      darkButtons.forEach(button => button?.setAttribute('aria-pressed', String(!!on)));
       const icon = on ? '<i class="fa-solid fa-sun"></i>' : '<i class="fa-solid fa-moon"></i>';
       darkButtons.slice(0, 2).forEach(function (button) { if (button) button.innerHTML = icon; });
       const drawerButton = darkButtons[2];
