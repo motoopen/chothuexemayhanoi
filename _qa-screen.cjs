@@ -5,6 +5,11 @@ const fs=require('fs');
   const page=await browser.newPage({viewport:{width:1440,height:940},serviceWorkers:'block',locale:'vi-VN'});
   const url='http://127.0.0.1:8383/chothuexemayhanoi/';
   const report=[];
+  const axe = async path=>{
+    await page.addScriptTag({path:require.resolve('axe-core/axe.min.js')});
+    const issues=await page.evaluate(async ()=>(await axe.run({runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21aa']}})).violations.map(v=>[v.id,v.nodes.length,v.nodes.slice(0,4).map(n=>n.target.join(' '))]));
+    check('axe'+path,issues);
+  };
   const check=(name,result)=>report.push([name,result]);
   page.on('pageerror', e =>check('pageerror',e.message));
   page.on('response',r=>{if(r.status()>=400&&r.url().startsWith(url))check('http',r.url())});
@@ -24,7 +29,11 @@ const fs=require('fs');
   try {
     await go();
     await inspect('desk'); await snap('desk');
+    await axe('desktop');
     if(await page.locator('.lb-picker').count()){
+      check('shortcuts',await page.locator('.footer-rental-grid a').count());
+      check('planDay',await page.locator('[data-plan=day]').evaluate(e=>{e.click();return document.querySelector('#hminiPrice').innerText}));
+      check('footerHome',await page.locator('#main').evaluate(e=>e.querySelectorAll('p a[href^="/"]').length));
       await page.locator('[data-plan=week]').click({timeout:3500});
       check('week',await page.locator('#hminiPrice').textContent());
       await page.locator('[data-plan=week]').press('ArrowRight');
@@ -41,6 +50,17 @@ const fs=require('fs');
         await viewport(w,h);await inspect('home'+w);await snap('home'+w);
       }
       await viewport(390);
+      await axe('phone');
+      await page.locator('#mta-bubble').click({timeout:2200});
+      await wait(350);
+      check('chat',await page.locator('#mta-card').getAttribute('class'));
+      await page.keyboard.press('Escape');
+      await go();
+      await jump('#bang-gia-thue-xe');
+      await page.locator('.lb-compare button').last().click({timeout:2800});
+      check('priceSwitch',await page.locator('#lb-ledger').isVisible());
+      await snap('priceMobile');
+      await go();
       await page.locator('#hamburger').click({timeout:3000});await wait(440);
       check('menu',await page.locator('#drawer').getAttribute('aria-hidden')); await snap('menu');
       await page.keyboard.press('Escape');await wait(400);
@@ -57,10 +77,36 @@ const fs=require('fs');
       await page.emulateMedia({reducedMotion:'no-preference'});
     }
     for (const [name,path] of [['guide','dat-xe.html'],['prices','banggia.html'],['article','blog/xe-ga-hay-xe-so/'],['list','blog/']]) {
-      await viewport(390); await go(path); await inspect(name); await snap(name);
+      await viewport(390); await go(path); await inspect(name); await snap(name); if(name==="guide")await axe("guide");
       await viewport(1366,880); await inspect('wide'+name); await snap('wide'+name);
     }
   } catch (e){check('exception',e.message)}
+  try {
+// Build an offline review copy from the same Jekyll output, without registering the production worker.
+const read = p => fs.readFileSync('_site/'+p,'utf8');
+const asset = (p,mime) => 'data:'+mime+';base64,'+fs.readFileSync('_site/'+p).toString('base64');
+for (let [source,output] of [['index.html','Motoopen-Long-Bien.html']]) {
+ let html=read(source).replace(/<link\b[^>]*>/gi,t=>{
+   if(!t.includes('rel="stylesheet"'))return t.includes('rel="canonical"')?t:'';
+   const path=t.match(/href="\/chothuexemayhanoi\/([^"]+)/)[1];
+   let css=read(path).replace(/url\(["']?[^()]*?([\w-]+\.woff2)["']?\)/g,(m,file)=>{
+     const filename='assets/vendor/fontawesome/'+file;
+     return fs.existsSync('_site/'+filename)?'url('+asset(filename,'font/woff2')+')':m;
+   });
+   return '<style>'+css+'</style>';
+ }).replace(/<script\b[^>]*?src="\/chothuexemayhanoi\/([^"]+)"[^>]*><\/script>/g,(tag,p)=>{
+   if (p.endsWith('pwa.js')||p.includes('motoai'))return '';
+   return '<script>'+read(p).replace(/<\/script/gi,'<\\/script')+'</script>';
+ }).replace(/(?:https:\/\/i.postimg.cc\/brsmsj5N\/IMG_5215.jpg|\/chothuexemayhanoi\/assets\/images\/brand\/motoopen-logo-128.jpg)/g,()=>asset('assets/images/brand/motoopen-logo-128.jpg','image/jpeg'))
+ .replace(/\/chothuexemayhanoi\/(assets\/images\/[\w\-./]+\.webp)/g,(t,p)=>asset(p,'image/webp'))
+ .replace(/src="\/chothuexemayhanoi\/assets\/images\/vehicles\/(IMG_\d+).jpeg"/g,(t,p)=>'src="'+asset('assets/images/vehicles/'+p+'-320.webp','image/webp')+'"')
+ .replace(/href="\/chothuexemayhanoi\//g,'href="https://motoopen.github.io/chothuexemayhanoi/')
+ .replace('<head>', '<head><style>body.long-bien .bottom-appbar nav{padding-right:0!important}</style>')
+ .replace('index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1','noindex,nofollow');
+ fs.writeFileSync('screens/'+output,html);
+}
+
+  } catch(e) {check('portable',e.message)}
   fs.writeFileSync('screens/results.json',JSON.stringify(report,null,2));
   console.log(JSON.stringify(report));
   await browser.close();

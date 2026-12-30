@@ -30,6 +30,22 @@
     });
   });
 
+  // Both views are readable if scripting is unavailable. On narrow screens
+  // start with the vertical list, retaining an explicit path to all vehicles.
+  const compare = document.querySelector('.lb-compare');
+  if (compare) {
+    const buttons = [...compare.querySelectorAll('button')];
+    function showPrices(selected) {
+      buttons.forEach(button => {
+        button.setAttribute('aria-pressed', String(button === selected));
+        document.getElementById(button.getAttribute('aria-controls')).hidden = button !== selected;
+      });
+    }
+    buttons.forEach(button => button.addEventListener('click', () => showPrices(button)));
+    showPrices(buttons[matchMedia('(max-width:700px)').matches ? 0 : 1]);
+    compare.hidden = false;
+  }
+
   const rail = document.getElementById('lb-fleet');
   const controls = document.querySelector('.lb-switch');
   if (!rail || !controls) return;

@@ -83,6 +83,14 @@
     });
   }
 
+  // Keep the original brand URL; use the matching local copy on network errors.
+  const fallback = new URL('/chothuexemayhanoi/assets/images/brand/motoopen-logo-128.jpg', location.href);
+  document.querySelectorAll('img[src*="postimg.cc/"][alt*="Motoopen"]').forEach(function (image) {
+    function recover() { image.src = fallback.href; }
+    if (image.complete && !image.naturalWidth) recover();
+    else image.addEventListener('error', recover, {once:true});
+  });
+
   // Close the focused dropdown without moving a keyboard user back to the top.
   document.querySelectorAll('.topbar .nav-dropdown').forEach(function (group) {
     var trigger = group.querySelector('.dropdown-toggle');

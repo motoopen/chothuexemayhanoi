@@ -24,7 +24,7 @@ jobs:
           mkdir -p "$RUNNER_TEMP/preview/chothuexemayhanoi" screens
           ln -s "$PWD"/_site/* "$RUNNER_TEMP/preview/chothuexemayhanoi/"
           python3 -m http.server 8383 --bind 127.0.0.1 --directory "$RUNNER_TEMP/preview" > /dev/null 2>&1 &
-          npm install --prefix "$RUNNER_TEMP/visual" --ignore-scripts --no-audit --no-fund playwright-core@1.55.0
+          npm install --prefix "$RUNNER_TEMP/visual" --ignore-scripts --no-audit --no-fund playwright-core@1.55.0 axe-core@4.10.3
           NODE_PATH="$RUNNER_TEMP/visual/node_modules" node _qa-screen.cjs
       - uses: actions/upload-artifact@v4
         if: always()

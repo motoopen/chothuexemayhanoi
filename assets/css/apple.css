@@ -446,6 +446,7 @@ body .bottom-appbar {
 body .bottom-appbar a {font-size:.78rem; line-height:1.25; min-height:58px; justify-content:center; padding:8px 3px; border-radius:0}
 body .bottom-appbar a i {font-size:1.06rem}
 body .bottom-appbar a[href^="tel:"] {color:var(--accent)}
+body .bottom-appbar a.active {color:var(--text)}
 body .bottom-appbar a:focus-visible {outline-offset:-4px}
 body #mta-root #mta-bubble {width:46px; height:46px; background:#262522; box-shadow:0 2px 12px #0002; font-size:0}
 body #mta-root #mta-bubble::before {content:""; width:21px; height:21px; background:center / contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' fill='none' stroke='white' stroke-width='1.8' stroke-linejoin='round'%3E%3Cpath d='M21 11a9 9 0 0 1-12 8.5L3 21l1.5-5A9 9 0 1 1 21 11Z'/%3E%3Cpath d='M8 11h1m2 0h1m2 0h1'/%3E%3C/svg%3E")}
@@ -498,12 +499,18 @@ a.lb-more {color:inherit}
 .lb-fares :focus-visible {outline-color:#ffac90}
 .lb-quote, .lb-location {min-width:0; border-left:1px solid #ffffff38; padding-left:3vw}
 .lb-quote strong {display:block; font-size:clamp(1.24rem,1.84vw,2.2rem); letter-spacing:-.04em; line-height:1.12; font-weight:650}
-#hminiDeposit, .lb-map {display:block; margin-top:5px; font-size:.85rem; color:#d1ccc3; letter-spacing:0; font-weight:400}
+.lb-quote #hminiDeposit, .lb-map {display:block; margin-top:5px; font-size:.85rem; color:#d1ccc3; letter-spacing:0; font-weight:400}
 .lb-location a {display:block; color:inherit; font-size:clamp(1rem,1.35vw,1.6rem); letter-spacing:-.025em; font-weight:600}
 .lb-location a:hover .lb-map {text-decoration:underline}
 .lb-zalo {padding:0 1.3em; color:inherit; border:1px solid #ffffff80; border-radius:5px}
 .lb-zalo:hover {background:#fff; color:#191917}
 .lb-zalo span {font-size:1.3em}
+@media (min-width:1121px) and (max-width:1300px) {
+  #topbar .nav-links {gap:2px; font-size:.89rem}
+  #topbar .nav-links > a, #topbar .nav-links .dropdown-toggle {padding:8px; white-space:nowrap}
+  #topbar .nav-links .dropdown-toggle {gap:2px}
+  #topbar .nav-links .cta {padding-inline:11px!important}
+}
 @media (max-width:1120px) {
   :root {--lb-height:64px; --lb-gutter:4.5vw}
   #topbar #toggle-dark-mobile {margin-left:auto}
@@ -511,6 +518,7 @@ a.lb-more {color:inherit}
   #topbar {gap:2px}
   .lb-fares {gap:2vw; grid-template-columns:1.1fr 1fr 1fr auto}
   .lb-quote,.lb-location {padding-left:1.8vw}
+  .lb-location .lb-caption {letter-spacing:.055em; font-size:.6rem}
   .lb-zalo {padding:0 12px}
   .lb-actions {gap:14px}
   .lb-title small {font-size:.96rem}
@@ -539,12 +547,12 @@ a.lb-more {color:inherit}
   .lb-picker button {font-size:.84rem; padding:0 3px}
   .lb-quote,.lb-location {padding:0; border:0}
   .lb-quote strong {font-size:clamp(1.06rem,4.8vw,1.45rem)}
-  #hminiDeposit,.lb-map {font-size:.76rem}
+  .lb-quote #hminiDeposit,.lb-map {font-size:.76rem}
   .lb-zalo {justify-self:end; min-height:44px; font-size:.92rem}
   .lb-location a {font-size:.94rem}
 }
 @media (min-width:560px) and (max-width:800px) {
-  .lb-photo img {max-height:405px; object-fit:contain; background:#e7d3bf}
+  .lb-photo img {height:52vw; aspect-ratio:auto; object-fit:cover; object-position:right center}
   .lb-cover .lb-title {font-size:9vw}
   .lb-actions {justify-content:flex-start; gap:32px}
 }
@@ -560,18 +568,20 @@ a.lb-more {color:inherit}
 @media (max-width:349px) {
   .lb-actions {flex-wrap:wrap}
   .lb-actions a i {display:none}
-  .lb-fares {grid-template-columns:1fr}
-  .lb-zalo {justify-self:stretch}
+  .lb-fares {grid-template-columns:1.1fr 1fr}
+  .lb-picker button {font-size:.71rem; padding:0}
+  .lb-quote strong {font-size:.94rem}
+  .lb-location a {font-size:.84rem}
 }
 @media (max-width:780px) {
   html {scroll-padding-bottom:calc(78px + env(safe-area-inset-bottom))}
-  body.long-bien .bottom-appbar nav {padding-right:20%}
-  body.long-bien #mta-root {right:0; width:20%; bottom:env(safe-area-inset-bottom,0px); z-index:1510}
-  body.long-bien #mta-root #mta-bubble {width:100%; height:59px; border-radius:0; box-shadow:none; background:none; color:var(--text); flex-direction:column; gap:3px}
-  body.long-bien #mta-root #mta-bubble::before {width:18px; height:18px; filter:brightness(.1)}
-  body.dark.long-bien #mta-root #mta-bubble::before {filter:none}
-  body.long-bien #mta-root #mta-bubble::after {content:"Chat"; font-size:.78rem; font-weight:600}
-  body.long-bien #mta-root:has(#mta-card.show) {z-index:3000}
+  body:has(#mta-bubble) .bottom-appbar nav {padding-right:20%}
+  body:has(.bottom-appbar) #mta-root {right:0; width:20%; bottom:env(safe-area-inset-bottom,0px)!important; z-index:1510}
+  body:has(.bottom-appbar) #mta-root #mta-bubble {width:100%; height:58px; border-radius:0; box-shadow:none; background:none; color:var(--text); flex-direction:column; gap:3px}
+  body:has(.bottom-appbar) #mta-root #mta-bubble::before {width:18px; height:18px; filter:brightness(.1)}
+  body.dark:has(.bottom-appbar) #mta-root #mta-bubble::before {filter:none}
+  body:has(.bottom-appbar) #mta-root #mta-bubble::after {content:"Chat"; font-size:.78rem; font-weight:600}
+  body:has(.bottom-appbar) #mta-root:has(#mta-card.open) {z-index:3000}
   body .bottom-appbar nav a {font-size:.75rem}
   body .bottom-appbar nav a.active {background:none}
 }
@@ -607,6 +617,7 @@ a.lb-more {color:inherit}
 #lb-fleet .sx-thumb {aspect-ratio:1.34; background:#edebe4; margin:0; padding:0; overflow:hidden}
 #lb-fleet .sx-thumb picture {height:100%; width:100%; display:block}
 #lb-fleet .sx-thumb img {object-fit:contain; padding:4% 4% 6%; mix-blend-mode:multiply; transition:transform .5s var(--lb-time)}
+#lb-fleet .sx-card:first-child img {filter:brightness(1.13)}
 #lb-fleet .sx-badge {display:none}
 #lb-fleet .sx-body {padding:18px 0 6px}
 #lb-fleet .sx-title {font-size:clamp(1.24rem,1.7vw,2rem); letter-spacing:-.03em; font-weight:700}
@@ -631,7 +642,12 @@ a.lb-more {color:inherit}
 
 /* Price ledger, handover and extended reading. */
 #mapp #bang-gia-thue-xe, #mapp #faq {background:var(--surface)}
-#bang-gia-thue-xe .seoo-grid {gap:16px; margin:0 0 24px}
+#bang-gia-thue-xe .seoo-grid {gap:2.4vw; margin:0 0 24px}
+#bang-gia-thue-xe [hidden] {display:none!important}
+.lb-compare {display:flex; flex-wrap:wrap; gap:clamp(12px,3vw,42px); margin-bottom:20px; border-bottom:1px solid var(--hairline)}
+.lb-compare button {color:var(--muted); background:none; border:0; border-bottom:3px solid transparent; padding:10px 0; font-size:clamp(.87rem,1.3vw,1.17rem); font-weight:600; min-height:48px}
+.lb-compare [aria-pressed=true] {border-color:var(--accent); color:var(--text)}
+@media (min-width:770px) and (max-width:1100px) {#bang-gia-thue-xe .seoo-grid {grid-template-columns:repeat(2,minmax(0,1fr))}}
 #bang-gia-thue-xe .seoo-price-card {border:0!important; border-top:2px solid var(--text)!important; border-radius:0!important; background:none; padding:18px 0}
 #bang-gia-thue-xe .seoo-price-head {min-height:40px; flex-wrap:wrap}
 #bang-gia-thue-xe .seoo-price-rows {padding-top:14px; gap:11px; border-top-style:solid; font-variant-numeric:tabular-nums}
@@ -707,6 +723,7 @@ body .article-body {font-size:clamp(1.02rem,1.25vw,1.14rem); line-height:1.76}
 body .article-body h2 {letter-spacing:-.035em; font-size:clamp(1.47rem,2.4vw,2.05rem); margin:1.65em 0 .65em}
 body .article-body a:not(.mapp-btn) {text-underline-offset:4px}
 body .quick-answer {padding:6px 0 6px 20px; margin-block:24px 12px; background:none!important; border-radius:0; border:0; border-left:3px solid var(--accent)}
+body .quick-answer::before {display:none}
 body .quick-answer p {color:var(--text); margin:0; font-size:1.06rem; line-height:1.68}
 body .monthly-cta {background:#242421!important; padding:clamp(22px,3vw,38px)}
 body .monthly-cta .mapp-btn.pill-primary {background:var(--lb-red)!important; color:white!important}
@@ -716,7 +733,44 @@ body .rental-tool :is(input,select,textarea) {border-radius:5px; padding:13px; c
 body .rental-tool :is(input,select,textarea):focus {outline:2px solid var(--accent); outline-offset:2px}
 body .page-guides-list a {border-radius:4px; min-height:44px}
 .long-bien .page-guides {max-width:none; margin:0 var(--lb-gutter) 56px!important}
-body .hero-mini .card {background:var(--surface)!important; border-radius:6px!important; opacity:1; transform:none}
+body .hero-mini .card {background:transparent!important; border:0!important; border-radius:0!important; opacity:1; transform:none; padding:clamp(18px,3vw,44px) 0; overflow:visible}
+body .hero-mini .wrap {padding:0}
+body .hero-mini .hmini-grid {align-items:center; gap:4vw}
+body .hero-mini .hmini-title::before {
+  content:""; display:block; width:28px; height:16px; margin:0 0 20px 4px; transform:skew(-29deg);
+  background:linear-gradient(90deg,var(--accent) 0 24%,transparent 24% 37%,var(--accent) 37% 61%,transparent 61% 74%,var(--accent) 74%);
+}
+body .hero-mini .hmini-toggle {box-shadow:none; border-radius:6px; margin:12px 0 0}
+body .hero-mini .hmini-toggle button {min-height:44px; box-shadow:none; border-radius:4px}
+body .hero-mini .hmini-sub {font-weight:400; margin-top:14px}
+body .hero-mini .hmini-badge {font-size:.9rem; padding:0 6px 0 0; background:none; border:none; font-weight:500}
+body .hero-mini .hmini-cta {margin-top:18px}
+body .hero-mini .hmini-tiles {border:0; box-shadow:none; padding:0; background:none}
+body .hero-mini .hmini-tiles .grid {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 14px}
+body .hero-mini .hmini-tile {border:0; border-top:1px solid var(--hairline); flex-direction:row; text-align:left; color:var(--text); background:none; box-shadow:none; border-radius:0; padding:15px 0; gap:8px; font-weight:600}
+body .hero-mini .hmini-tile:hover {color:var(--accent); box-shadow:none!important; transform:none!important}
+body .hero-mini .hmini-tile .hmini-icon {width:36px; height:36px; border-radius:50%; font-size:1rem; flex:none}
+body .hero-mini .hmini-soft {display:none}
+body .hero-mini .hmini-stats {display:flex; flex-wrap:wrap; gap:8px 16px}
+body .hero-mini .hmini-stat {display:flex; flex-direction:row; text-align:left; padding:0; font-size:.88rem; font-weight:500; border:none; background:none}
+body .hero-mini .hmini-stat i {color:var(--accent)}
+body .hero-mini .hmini-price {font-size:1.08rem}
+body .hero-mini #hminiDeposit {color:var(--muted)}
+body .hero-mini .hmini-price #hminiPrice {color:var(--accent)}
+body:not(.long-bien) .toc-fab {height:44px; width:44px; font-size:1.35rem; box-shadow:none; z-index:1601}
+@media (max-width:1120px) {
+  body:not(.long-bien) .toc-fab {top:calc((var(--lb-height) - 44px)/2); bottom:auto; left:auto; right:calc(var(--lb-gutter) + 92px); transform:none!important; background:none!important; color:var(--text)!important; border:0}
+  body:not(.long-bien) .toc-drawer {left:auto; right:var(--lb-gutter); top:var(--lb-height); transform:none}
+  body:not(.long-bien):has(.drawer.open) .toc-fab {visibility:hidden}
+}
+@media (max-width:780px) {
+  body .hero-mini .hmini-grid {grid-template-columns:1fr}
+  body .hero-mini .hmini-cta {display:flex; gap:8px; flex-wrap:wrap}
+  body .hero-mini .hmini-cta a {font-size:.93rem; padding:11px}
+  body .hero-mini .hmini-cta a.primary {width:100%}
+  body .hero-mini .hmini-cta a.ghost {flex:1 1 auto}
+  body .hero-mini .hmini-tile {font-size:.93rem}
+}
 body .hero-mini .hmini-title {font-size:clamp(2rem,3.6vw,3.55rem); line-height:1.12; color:var(--text); letter-spacing:-.04em}
 body .hero-mini .hmini-icon {background:var(--accent-soft); color:var(--accent)}
 body .hero-mini .hmini-toggle button.active {background:var(--lb-red); color:white}
@@ -726,7 +780,7 @@ body footer.premium.app-footer {
   --footer-line:#ffffff30; --footer-surface:#ffffff06; background:#201f1d!important;
   border-top:4px solid var(--lb-red); color:var(--footer-fg);
 }
-body footer.premium.app-footer .footer-inner {max-width:1440px}
+body footer.premium.app-footer .footer-inner {max-width:none; padding-inline:var(--lb-gutter)}
 body footer.premium.app-footer .footer-taxonomy-group {background:transparent; border:0; border-top:1px solid var(--footer-line); padding-left:0; border-radius:0}
 body footer.premium.app-footer .footer-service-cta {background:var(--lb-red); border-radius:5px; color:white}
 body footer.premium.app-footer .footer-brand-name {font-size:1.8rem}
