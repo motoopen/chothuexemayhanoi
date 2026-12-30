@@ -2,7 +2,7 @@
 css_in_head: true
 ---
 <!doctype html>
-<html lang="{{ site.lang | default: 'vi' }}">
+<html lang="{{ page.lang | default: site.lang | default: 'vi' }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -12,7 +12,7 @@ css_in_head: true
   <meta name="description" content="{% if page.description %}{{ page.description | strip_html | strip_newlines }}{% elsif page.excerpt %}{{ page.excerpt | strip_html | strip_newlines | truncate: 160 }}{% else %}{{ site.description | strip_html | strip_newlines }}{% endif %}">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
 
-  <meta property="og:locale" content="vi_VN">
+  <meta property="og:locale" content="{% if page.lang == 'en' %}en_US{% else %}vi_VN{% endif %}">
   <meta property="og:site_name" content="{{ site.title }}">
   <meta property="og:title" content="{{ page.title | default: site.title }}">
   <meta property="og:description" content="{% if page.description %}{{ page.description | strip_html | strip_newlines }}{% elsif page.excerpt %}{{ page.excerpt | strip_html | strip_newlines | truncate: 160 }}{% else %}{{ site.description | strip_html | strip_newlines }}{% endif %}">

@@ -2,7 +2,7 @@
 ---
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  {% assign landing_urls = "/,/gioithieu.html,/dichvu.html,/banggia.html,/thutuc.html,/loaixe.html,/huongdan.html,/kinhnghiem.html,/faq.html,/lienhe.html,/mangxahoi.html,/chinhsachbaomat.html,/dieukhoansudung.html,/blog/,/blog/danh-muc/" | split: "," %}
+  {% assign landing_urls = "/,/gioithieu.html,/dichvu.html,/banggia.html,/thutuc.html,/loaixe.html,/huongdan.html,/kinhnghiem.html,/faq.html,/lienhe.html,/mangxahoi.html,/chinhsachbaomat.html,/dieukhoansudung.html,/dat-xe.html,/du-toan-chi-phi.html,/khu-vuc-phuc-vu.html,/chon-xe.html,/thue-xe-theo-nhom.html,/thue-xe-doanh-nghiep.html,/thue-xe-14-ngay.html,/giao-xe-khach-san.html,/chi-duong-nhan-xe.html,/coc-va-hoan-coc.html,/doi-lich-huy-xe.html,/ho-tro-dang-thue.html,/bien-ban-giao-nhan.html,/anh-xe-thuc-te.html,/bao-duong-xe-thue.html,/en/hanoi-motorbike-rental.html,/blog/,/blog/danh-muc/" | split: "," %}
   {% for landing_url in landing_urls %}
   {% assign landing = site.pages | where: "url", landing_url | first %}
   <url>
