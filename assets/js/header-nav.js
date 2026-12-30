@@ -107,15 +107,26 @@
   document.querySelectorAll('.topbar .nav-dropdown').forEach(function (group) {
     var trigger = group.querySelector('.dropdown-toggle');
     if (!trigger) return;
-    function sync() {
-      trigger.setAttribute('aria-expanded', String(group.classList.contains('open')));
+    // Escape also dismisses a hover menu without taking focus from the article.
+    function syncMenu() {
+      var hovered = group.matches(':hover') && !group.hasAttribute('data-dismissed');
+      trigger.setAttribute('aria-expanded', String(group.classList.contains('open') || hovered));
     }
-    new MutationObserver(sync).observe(group, { attributes:true, attributeFilter:['class'] });
-    group.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape') {
-        group.classList.remove('open');
-        trigger.focus();
-      }
+    new MutationObserver(function () {
+      group.toggleAttribute('data-dismissed', !group.classList.contains('open') && group.matches(':hover'));
+      syncMenu();
+    }).observe(group, { attributes:true, attributeFilter:['class'] });
+    group.addEventListener('mouseenter', syncMenu);
+    group.addEventListener('mouseleave', function () {
+      group.removeAttribute('data-dismissed');
+      syncMenu();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key !== 'Escape' || (!group.matches(':hover') && !group.classList.contains('open'))) return;
+      if (group.contains(document.activeElement)) trigger.focus({preventScroll:true});
+      group.toggleAttribute('data-dismissed', group.matches(':hover'));
+      group.classList.remove('open');
+      syncMenu();
     });
     group.addEventListener('focusout', function (e) {
       if (e.relatedTarget && !group.contains(e.relatedTarget)) group.classList.remove('open');
