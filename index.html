@@ -54,51 +54,84 @@ css_in_head: true
   
 </head>
 
-<body>
+<body class="long-bien">
   {% include header.html %}
 
-  <button class="toc-fab" id="tocFab" type="button" title="Mục lục (H2)" aria-label="Mở mục lục" aria-controls="tocDrawer" aria-expanded="false">≡</button>
-  <nav class="toc-drawer" id="tocDrawer" aria-label="Mục lục (H2)">
-    <h4>📚 Mục lục</h4>
-    <div id="tocList"></div>
-  </nav>
-
   <main id="main" class="container" role="main">
-
     {% include home/hero.html %}
-
     <section id="mapp" class="mapp-wrap" aria-label="Thuê xe máy tháng Hà Nội">
       <div class="mapp-card">
-    {% include home/service-intro.html %}
-
-    {% include home/reasons.html %}
-
-    {% include home/vehicles.html %}
-
-    {% include home/pricing.html %}
-
-    {% include home/rental-process.html %}
-
-    {% include home/main-site.html %}
-
-    {% include home/monthly-overview.html %}
-
-    {% include home/vehicle-guides.html %}
-
-    {% include home/audiences.html %}
-
-    {% include home/delivery-terms.html %}
-
-    {% include home/rental-tips.html %}
-
-    {% include home/faq.html %}
-
-    {% include home/reviews.html %}
-
+        {% include home/vehicles.html %}
+        {% include home/pricing.html %}
+        {% include home/rental-process.html %}
+        <div class="lb-book">
+          <div class="lb-book-head">
+            <div class="lb-kicker">Cẩm nang thuê xe</div>
+            <button class="lb-toc" id="tocFab" type="button" title="Mục lục" aria-label="Mở mục lục" aria-controls="tocDrawer" aria-expanded="false">Mục lục <span aria-hidden="true">☰</span></button>
+            <nav class="toc-drawer" id="tocDrawer" aria-label="Mục lục">
+              <h4>Mục lục</h4>
+              <div id="tocList"></div>
+            </nav>
+          </div>
+        <details class="lb-chapter">
+          <summary>Thông tin nhận xe</summary>
+          <div class="lb-reading">
+            <div class="lb-info">
+              <p>Thuê xe số hoặc xe ga theo tháng từ 1–2 triệu đồng tùy mẫu. Nhận xe tại {{ site.data.site.contact.address }} hoặc hẹn giao nội thành. Gọi để xác nhận xe còn sẵn, tiền cọc và lịch nhận trả.</p>
+              <div class="lb-perks">
+                <span><i class="fa-solid fa-shield-halved"></i> Hợp đồng rõ ràng</span>
+                <span><i class="fa-solid fa-truck-fast"></i> Giao tận nơi nội thành</span>
+                <span><i class="fa-solid fa-screwdriver-wrench"></i> Xe bảo dưỡng kỹ</span>
+                <span><i class="fa-solid fa-map"></i>Giao nội thành</span>
+                <span><i class="fa-solid fa-battery-full"></i>Full điện</span>
+                <span><i class="fa-solid fa-helmet-safety"></i>Kèm mũ</span>
+              </div>
+              <nav aria-label="Chuẩn bị nhận xe">
+                <a href="tel:0857255868">Gọi ngay</a>
+                <a href="/chothuexemayhanoi/huongdan.html">Hướng dẫn</a>
+                <a href="/chothuexemayhanoi/thutuc.html">Thủ tục</a>
+              </nav>
+            </div>
+            {% include home/service-intro.html %}
+            {% include home/reasons.html %}
+            {% include home/main-site.html %}
+          </div>
+        </details>
+        <details class="lb-chapter">
+          <summary>Thuê xe theo tháng</summary>
+          <div class="lb-reading">
+            {% include home/monthly-overview.html %}
+          </div>
+        </details>
+        <details class="lb-chapter">
+          <summary>So sánh các dòng xe</summary>
+          <div class="lb-reading">
+            {% include home/vehicle-guides.html %}
+          </div>
+        </details>
+        <details class="lb-chapter">
+          <summary>Đi làm, đi học và du lịch</summary>
+          <div class="lb-reading">
+            {% include home/audiences.html %}
+          </div>
+        </details>
+        <details class="lb-chapter">
+          <summary>Giao xe và hợp đồng</summary>
+          <div class="lb-reading">
+            {% include home/delivery-terms.html %}
+          </div>
+        </details>
+        <details class="lb-chapter">
+          <summary>Kiểm tra xe và chi phí</summary>
+          <div class="lb-reading">
+            {% include home/rental-tips.html %}
+          </div>
+        </details>
+        </div>
+        {% include home/faq.html %}
+        {% include home/reviews.html %}
       </div>
     </section>
-
-
     {% include page-guides.html key="home" %}
   </main>
 
@@ -115,7 +148,7 @@ css_in_head: true
 
   {% include footer.html %}
 
-  <div class="bottom-appbar" role="navigation" aria-label="Bottom app bar">
+  <div class="bottom-appbar" role="navigation" aria-label="Liên hệ nhanh">
     <nav>
       <a href="https://motoopen.github.io/chothuexemayhanoi/" id="bab-home"><i class="fa-solid fa-house"></i><span>Trang
           chủ</span></a>
@@ -124,8 +157,6 @@ css_in_head: true
       <a href="https://maps.app.goo.gl/2icTBTxAToyvKTE78" target="_blank" rel="noopener"><i class="fa-solid fa-location-dot"></i><span>Bản đồ</span></a>
     </nav>
   </div>
-
-  <script src="/chothuexemayhanoi/assets/js/ux-polish.js"></script>
 
   <script src="/chothuexemayhanoi/assets/js/home-ui.js"></script>
 
