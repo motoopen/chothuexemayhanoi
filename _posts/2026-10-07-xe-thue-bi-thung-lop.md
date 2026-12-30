@@ -30,6 +30,12 @@ Thủng lốp là sự cố nhỏ nhưng xử sai thì thành to: tự vá ở h
 
 Dấu hiệu sớm là xe đuôi lệch về một bên và tay lái lệch nhẹ, kèm tiếng phập phồng ở lốp sau. Với lốp không săm, xe rung rõ ở tốc độ thấp. Khi thấy hai dấu hiệu này, giảm tốc từ từ, không phanh gấp để tránh trợt bánh xe non hơi, và tìm chỗ lề phẳng để dừng.
 
+## Khi tiệm đề nghị thay lốp thay vì vá
+
+Nếu thợ đề xuất thay cả lốp, hãy đề nghị họ ghi lý do, quy cách lốp dự kiến dùng, tiền vật tư và tiền công. Gửi các mục này cho bên cho thuê để người quản lý xe có thể trao đổi trực tiếp với tiệm nếu cần. Đừng xem câu trả lời đồng ý kiểm tra là đồng ý thay mới.
+
+Trong [tin báo hỗ trợ xe thuê]({{ '/ho-tro-dang-thue.html' | relative_url }}), ghi tên tiệm và vị trí hiện tại. Trước khi cho làm, cần thống nhất ai duyệt khoản chi, ai thanh toán và giấy tờ cần giữ. Nếu chưa liên lạc được và xe chưa đủ điều kiện đi tiếp, hãy hỏi phương án trông xe trong lúc chờ.
+
 ## Dừng đúng cách
 
 Ra hiệu bằng xi nhan, tấp vào lề ở chỗ có chỗ đứng an toàn, tránh miệng cống và khúc cong góc khuất. Đứng xe phía rào chắn phía ngoài, không đứng phía dòng xe. Kéo xe vào chỗ bơm gần nhất nếu chỉ non nhẹ, không chạy tiếp trên lốp đã xẹp hẳn, vì vành sẽ va sườn lốp và hư hỏng lan sang cả mâm.

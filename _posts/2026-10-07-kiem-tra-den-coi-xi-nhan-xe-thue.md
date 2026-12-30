@@ -30,6 +30,12 @@ qa:
 
 Bật chế độ pha rồi ngó đèn trước có sáng đều hai bên không, và nhờ người hoặc tường soi đèn sau. Đèn một bên là lỗi thường gặp, và đèn yếu kiểu vàng đục là dấu chai bóng. Ban đêm đèn là an toàn chính, phần lên lịch đêm đã nêu trong bài [thuê xe máy Hà Nội ban đêm]({{ '/blog/thue-xe-may-ha-noi-ban-dem/' | relative_url }}).
 
+## Nhờ người giao cùng quan sát phía sau
+
+Một người ngồi ở vị trí điều khiển khó quan sát trọn cụm đèn sau. Khi xe đứng yên tại nơi bàn giao, hãy đề nghị nhân viên phối hợp kiểm tra từng bên rồi báo cụ thể đèn nào sáng, đèn nào chập chờn. Nếu nghe một tiếng báo trên bảng đồng hồ, vẫn cần nhìn tín hiệu bên ngoài.
+
+Bạn có thể ghi trên phiếu “Đã kiểm hai xi nhan trước, phía sau bên phải cần kiểm tra lại”. Yêu cầu xử lý phần còn nghi ngờ rồi kiểm tra lại trước khi nhận. Nếu đổi xe, ghi biển số mới và thực hiện lại trên chiếc thay thế.
+
 ## Xi-nhan trước sau
 
 Gạt xi nhan trái, nhìn trước và sau nháy đều, rồi đổi bên phải. Xi nhan sau yếu hoặc chết là lỗi hay bị bỏ qua nhất, mà lại nguy hiểm nhất khi rẽ trong phố. Thiếu xi nhan hoạt động khi chuyển hướng là vi phạm bị xử phạt theo quy định hiện hành, phần trách nhiệm khi đi xe thuê đã nêu trong bài [thuê xe máy bị phạt giao thông]({{ '/blog/thue-xe-may-bi-phat-giao-thong/' | relative_url }}).

@@ -30,6 +30,12 @@ Lốp là bộ phận giữ bạn dính mặt đường, và trên xe thuê nó 
 
 Nhìn gai ở chính giữa, hai vai lốp, và phần sát mép: gai mòn chính đều là mòn bình thường, gai mòn một vai là dấu xe chạy lệch hoặc giảm xóc yếu, và gai mòn thành vệt loang là dấu từng chạy non hơi lâu. Mòn tới chỉ tiêu nổi trên rãnh là lốp tới hạn, yêu cầu đổi xe, tiêu chí đổi đã nêu trong bài [thuê xe máy Hà Nội uy tín]({{ '/blog/thue-xe-may-ha-noi-uy-tin/' | relative_url }}).
 
+## Khi nào cần nhờ kỹ thuật viên kiểm tra thay vì tự đoán?
+
+Nếu thấy vết phồng, vật cắm trên bề mặt hoặc lốp có vẻ xuống hơi, hãy chỉ đúng bánh và vị trí cho người giao. Một bức ảnh giúp mô tả dấu hiệu, còn áp suất cần được đo bằng dụng cụ và đối chiếu với thông số phù hợp cho chiếc xe. Dùng tay ấn không cho bạn số đo đáng tin cậy.
+
+Hãy hỏi “Bên mình có thể cho người kiểm tra bánh sau và báo kết quả trước khi giao không?” Nếu chưa thể xác định xe đủ điều kiện sử dụng, hãy hoãn nhận hoặc xin xem chiếc khác. Ghi lại tình trạng còn chờ kiểm tra trên phiếu để người giao sau biết việc nào chưa xong.
+
 ## Bóp và ngó áp suất
 
 Bóp mạnh hai bên thành lốp: thành cứng là đủ hơi, mềm lún là non, và non hơi làm xe đầm vặt và hao xăng, phần hao xăng đã ước tính trong bài [chi phí xăng khi thuê xe máy Hà Nội]({{ '/blog/chi-phi-xang-khi-thue-xe-may-ha-noi/' | relative_url }}). Nhìn gờ xi nhan mòn trên thành lốp nếu xe có, và hỏi nơi thuê về áp suất chuẩn khi nghi non.

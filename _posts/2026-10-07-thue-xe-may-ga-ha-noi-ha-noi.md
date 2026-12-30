@@ -24,6 +24,12 @@ Ga Hà Nội là đầu mối giao thông đông đúc nhất nội thành, nên
 
 Nhận xe tại khách sạn hoặc nhà nghỉ quanh các phố Trần Quý Cáp, Nguyễn Khuyến hoặc khu Bà Triệu giúp bạn bắt đầu ngày bằng một vòng chạy thử quen đường ngay quanh khối nhà. Ưu điểm là khỏi vác giấy tờ đi xa, và gặp trục trặc thì gọi cửa hàng tới xử lý gần. Phù hợp khách du lịch và khách công tác ở lại nhiều ngày. Với xe điện, nhận tại chỗ ở còn giúp cắm sạc ngay tối đầu tiên, các câu hỏi cần hỏi trong bài [sạc xe máy điện khi thuê]({{ '/blog/sac-xe-may-dien-khi-thue/' | relative_url }}).
 
+## Xuống tàu rồi tới thẳng cửa hàng có thuận đường không?
+
+Hãy thử nhập hành trình từ cửa ga mà bạn dự kiến đi ra đến 114 Nguyễn Văn Cừ, rồi từ đó đến điểm đầu tiên trong ngày. Nếu buổi sáng bạn đã có hẹn ở Long Biên, đến cửa hàng lấy xe có thể giúp bạn bớt một lần chờ giao. Nếu bạn còn phải gửi vali tại khách sạn gần ga, hãy tính cả chặng quay lại lấy đồ.
+
+Mở [chỉ đường từ ga đến điểm nhận xe]({{ '/chi-duong-nhan-xe.html' | relative_url }}) sau khi ra đúng cổng. Nếu tàu đến trước 9 giờ, hãy hỏi giờ có thể làm thủ tục trước khi đi. Giờ tàu cập ga và giờ bạn có mặt ở cửa hàng nên được ghi riêng khi đặt xe.
+
 ## Nhận tại điểm hẹn trên tuyến di chuyển
 
 Nếu lịch trình của bạn đã bắt đầu từ sáng sớm, hẹn nhận xe tại một điểm giữa tuyến như gần đầu phố lớn hay cạnh một quán quen sẽ đỡ vòng đi lại. Ưu điểm là gọn giờ, nhược điểm là bàn giao gấp, nên kiểm nhanh theo checklist trong bài checklist nhận xe máy điện hoặc bản dành cho nhóm xăng trong bài [checklist nhận xe 50cc]({{ '/blog/checklist-nhan-xe-50cc/' | relative_url }}). Gặp hôm mưa thì cân phần giao xe ướt trong bài thuê xe máy điện mùa mưa.

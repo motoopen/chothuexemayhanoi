@@ -26,6 +26,12 @@ Gia Lâm nằm bên bờ bắc sông Hồng, là cửa ngõ phía đông bắc c
 
 Câu hỏi định hình kế hoạch: bạn cần qua cầu vào trung tâm mỗi ngày hay chỉ di chuyển quanh khu vực. Nếu cần qua cầu, chọn điểm nhận gần đầu cầu thuận hướng đi buổi sáng, giúp rời vị trí nhanh trong dòng xe giờ cao điểm. Nếu lịch trình chỉ quanh khu, đi chợ, công việc gần, nhận tại điểm gần chỗ ở vào khung giữa trưa là hợp lý. Với khách ở khu dân cư mới xa trục chính, gói giao xe tận nơi tiết kiệm thời gian đáng kể. Khi gọi qua trang [liên hệ]({{ '/lienhe.html' | relative_url }}), nói rõ vị trí chỗ ở để nhận gợi ý điểm nhận chuẩn.
 
+## Đang ở Gia Lâm, có nên đi lấy xe ở Long Biên?
+
+Khi bạn đang ở Gia Lâm nhưng sẽ đi vào trung tâm Hà Nội, hãy thử đặt điểm dừng ở cửa hàng vào bản đồ hành trình. So phần đường tăng thêm với phương án chờ giao tại nhà. Làm lại phép so sánh cho chiều trả nếu ngày cuối bạn xuất phát từ một nơi khác.
+
+Bạn có thể [xem lối tới 114 Nguyễn Văn Cừ]({{ '/chi-duong-nhan-xe.html' | relative_url }}) và gửi ghim cho người đưa mình đi. Nếu định tự đến xem hai dòng xe rồi mới chọn, hãy hỏi trước mẫu nào còn đúng khung giờ và báo rõ bạn sẽ đến lấy để cửa hàng không sắp xếp giao trùng.
+
 ## Né khung giờ dòng xe chở hàng
 
 Khu vực phía bắc cầu có nhịp riêng: từ rất sớm đến giữa sáng, dòng xe chở hàng qua các tuyến cầu tạo mật độ cao, và cuối chiều dòng xe từ trung tâm về đông đúc. Nếu định nhận xe buổi sáng sớm gần đầu cầu, hỏi trước điểm nhận có thuận ra vào không, vì quanh khu vực này giờ sớm tấp nập xe hàng. Nếu buộc nhận cuối chiều, ưu tiên điểm nằm đường nhỏ nhiều lối ra. Khung giữa trưa là lúc đường thoáng nhất trong ngày, phù hợp kế hoạch nhận xe nhẹ nhàng. Kinh nghiệm của cửa hàng về khung giờ địa phương là nguồn tin đáng tin nhất.

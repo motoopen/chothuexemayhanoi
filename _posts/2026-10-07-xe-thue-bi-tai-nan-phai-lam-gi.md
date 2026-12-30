@@ -32,6 +32,12 @@ Việc đầu tiên luôn là an toàn: di chuyển người ra khỏi làn đư
 
 Nếu không ai bị thương và xe vẫn đi được, chụp ngay hiện trường: vị trí hai xe, vết lốp, hư hỏng, biển số, và cảnh quanh khúc đường. Ảnh hiện trường là bằng chứng quan trọng khi phân định lỗi, tương tự cách bạn lưu ảnh tình trạng xe trong bài [chụp ảnh xe trước khi thuê]({{ '/blog/chup-anh-xe-truoc-khi-thue/' | relative_url }}). Nếu xe hỏng nặng không đi tiếp được, đẩy xe vào lề an toàn và giữ nguyên hiện trạng các chi tiết để đối chiếu sau.
 
+## Nhờ người đi cùng báo cửa hàng sau khi đã gọi trợ giúp
+
+Nếu có người cần cấp cứu y tế, ưu tiên liên hệ 115 và làm theo hướng dẫn của nhân viên tiếp nhận. Khi có người đi cùng và đã ở vị trí an toàn, bạn có thể nhờ họ thực hiện cuộc gọi riêng cho bên cho thuê. Không trì hoãn việc gọi cứu trợ để tìm hợp đồng, chụp ảnh hay kiểm tra xe.
+
+Người gọi có thể mở [thông tin hỗ trợ của Motoopen]({{ '/ho-tro-dang-thue.html' | relative_url }}) rồi báo biển số nếu nhớ, điểm xảy ra sự việc, số điện thoại gọi lại và việc đã liên hệ cơ quan nào. Nếu chưa rõ tình trạng xe, hãy nói rõ điều đó và hẹn cập nhật sau.
+
 ## Thông báo cho nơi cho thuê
 
 Gọi ngay cho nơi thuê qua trang liên hệ để báo tình huống: nơi thuê cần biết xe nằm ở đâu, hư hỏng tới đâu, và bạn có an toàn không. Hỏi hướng dẫn cụ thể, vì một số nơi có thợ cứu hộ quen hoặc muốn đưa xe về cửa hàng riêng. Phần trách nhiệm bồi thường nên đối chiếu theo hợp đồng đã ký, xem các mục nên có trong bài [hợp đồng thuê xe máy cần có gì]({{ '/blog/hop-dong-thue-xe-may-can-co-gi/' | relative_url }}).

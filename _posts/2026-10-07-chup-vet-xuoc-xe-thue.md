@@ -30,6 +30,12 @@ Bộ ảnh sáu góc là bằng chứng mạnh nhất khi tranh chấp vết xư
 
 Đứng cách xe hai bước, chụp cả chiều xe từ mỗi bên, đủ từ đầu tới đuôi. Đây là hai ảnh khung tổng, dùng định vị mọi vết về sau, thói quen chung đã trình bày trong bài [chụp ảnh xe trước khi thuê]({{ '/blog/chup-anh-xe-truoc-khi-thue/' | relative_url }}).
 
+## Đặt mã ảnh để tìm lại đúng vết xước
+
+Khi có hai vệt xước sát nhau, hãy chụp một ảnh rộng cho thấy vị trí trên thân xe rồi chụp riêng từng vệt. Ví dụ, đặt tên ảnh rộng là T01, ảnh gần là T01a và T01b. Nếu điện thoại không cho đổi tên ngay, bạn có thể dùng bốn số cuối của tên tệp gốc.
+
+Ghi các mã này cạnh dòng mô tả trong [biên bản giao nhận xe]({{ '/bien-ban-giao-nhan.html' | relative_url }}). Thêm chữ trái hoặc phải theo hướng người ngồi lái để cả hai cùng hiểu. Khi trả, mở ảnh rộng trước, tìm đúng vị trí rồi mới so hai ảnh gần với xe.
+
 ## Góc ba: mốp trước và đầu xe
 
 Mốp trước là vùng hay xước nhất vì mỗi lần đổ là một lần cấn, chụp thẳng và chụp nghiêng cho nổi vết. Kèm cả tay ga và gương, vì hai chi tiết này dễ lệch khi đổ. Nếu xe thuê có sẵn vết, chụp cận riêng từng vết, cách đối chiếu vết cũ mới đã trình bày trong bài [chụp ảnh xe trước khi thuê]({{ '/blog/chup-anh-xe-truoc-khi-thue/' | relative_url }}).

@@ -32,6 +32,12 @@ Giấy phép lái quốc tế là bản dịch chuẩn hóa của giấy phép l
 
 Mở giấy phép ra và đọc kỹ phần hạng: hạng dành cho xe hai bánh mới là căn cứ để lái xe máy. Xe dưới 50cc có quy định riêng, xem trong bài [xe 50cc có cần bằng lái không]({{ '/blog/xe-50cc-co-can-bang-lai-khong/' | relative_url }}), còn xe trên 50cc cần hạng hai bánh đúng dung tích. Nếu bạn không chắc hạng của mình hợp lệ, hỏi bên cho thuê qua trang liên hệ trước khi đặt xe, kèm ảnh giấy phép để họ báo trước chính xác.
 
+## Đối chiếu lại nếu cửa hàng đề xuất một mẫu khác
+
+Khi đã kiểm tra giấy phép cho một mẫu cụ thể, hãy lưu lại tên phiên bản và thông số dùng để đối chiếu. Nếu đến nơi được đề nghị một chiếc khác, hỏi lại dung tích hoặc công suất phù hợp với loại xe đó. Không dùng giá thuê, hình dáng hay tên gọi chung để suy đoán hạng xe.
+
+Bạn có thể gửi [bản hướng dẫn tiếng Anh của Motoopen]({{ '/en/hanoi-motorbike-rental.html' | relative_url }}) cho người lái và nhờ họ tự kiểm tra lại thông tin với nguồn chính thức. Câu hỏi hữu ích là “Which exact model will I receive, and can you confirm its specifications before I agree to a replacement?” Nếu chưa rõ giấy phép có phù hợp, hãy hoãn việc tự lái.
+
 ## Các lựa chọn khi giấy phép không hợp lệ
 
 Nếu giấy phép quốc tế của bạn không có hạng hai bánh, bạn vẫn có ba lựa chọn: một là thuê dòng xe không yêu cầu bằng lái, tham khảo bài [thuê xe điện không cần bằng lái]({{ '/blog/thue-xe-dien-khong-can-bang-lai/' | relative_url }}); hai là chuyển sang thuê xe có tài xế để khỏi tự lái; ba là làm thủ tục đổi giấy phép lái Việt Nam nếu bạn ở lâu, và đọc thêm phần thủ tục chung trong bài thủ tục thuê xe máy. Tự lái khi bằng không hợp lệ vừa rủi ro tai nạn, vừa mất bảo hiểm khi có sự cố.
