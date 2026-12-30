@@ -1,0 +1,34 @@
+name: Long Bien screen check
+on:
+  push:
+    branches: [qa/long-bien-screen-check]
+permissions:
+  contents: read
+  pages: read
+jobs:
+  screen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ./_site
+      - name: Check schema and capture layouts
+        run: |
+          set -eu
+          python3 scripts/schema_snapshot.py compare _site qa/schema-baseline.json
+          mkdir -p "$RUNNER_TEMP/preview/chothuexemayhanoi" screens
+          ln -s "$PWD"/_site/* "$RUNNER_TEMP/preview/chothuexemayhanoi/"
+          python3 -m http.server 8383 --bind 127.0.0.1 --directory "$RUNNER_TEMP/preview" > /dev/null 2>&1 &
+          npm install --prefix "$RUNNER_TEMP/visual" --ignore-scripts --no-audit --no-fund playwright-core@1.55.0
+          NODE_PATH="$RUNNER_TEMP/visual/node_modules" node _qa-screen.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: long-bien
+          path: screens/
+          retention-days: 2
