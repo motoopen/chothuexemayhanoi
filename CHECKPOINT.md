@@ -30,6 +30,7 @@
 | 23 | 2026-12-30 | Lô 03 • 30 bài cũ | seo/30-bai-lo-03 | 24 liên kết mới, thay hai liên kết trùng ở bài vali. 30/30 bài về Hub. 111/120. |
 | 24 | 2026-12-30 | Lô 04 • 30 bài cũ | seo/30-bai-lo-04 | 22 liên kết mới, thay 3 ở M045, M087 và M076. 30/30 bài về Hub. 111/120. |
 | 25 | 2026-12-30 | Lô 05 • 21 bài cũ | seo/21-bai-lo-05 | 12 liên kết mới, thay 5 liên kết. Đã rà 81/81 bài cũ. 111/120. |
+| 26 | 2026-12-30 | Lô 06 • 9 mục HOLD | seo/lot-06-117 | Bổ sung M017, M018, M096, M115, M116, M117 trên 3 Hub. 117/120. M065 chờ giá, M080 chờ khảo sát, M118 chờ thống nhất cọc. |
 
 ## Restore
 ```bash
