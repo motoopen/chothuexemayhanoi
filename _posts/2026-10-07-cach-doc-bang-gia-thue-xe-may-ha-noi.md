@@ -28,6 +28,12 @@ Bảng giá thuê xe máy ở Hà Nội nhìn qua tưởng đơn giản, nhưng 
 
 Một ngày thuê thường tính theo khung hai mươi tư giờ, không phải theo lịch thiên nhiên, nên nhận chiều hôm trước và trả sáng hôm sau có khi vẫn tính trọn một ngày. Giá giờ chỉ áp dụng khi cửa hàng niêm yết riêng, thường đắt hơn nhiều nếu quy đổi. Gói tuần và tháng có mức riêng rẻ hơn tính trên mỗi ngày, chỉ đáng lấy khi thời gian thuê đủ dài. Xem kỹ các mức này tại trang [bảng giá]({{ '/banggia.html' | relative_url }}), và so sánh theo quy đổi ra một ngày trước khi chốt.
 
+## Đọc báo giá cho kỳ thuê kéo dài qua hai đêm
+
+Bạn nhận xe lúc 17 giờ thứ Hai và trả lúc 10 giờ thứ Tư. Khoảng thời gian thực tế là 41 giờ, trải qua ba ngày trên lịch. Chỉ nhìn dòng giá một ngày, bạn chưa biết cửa hàng tính phần 17 giờ sau ngày đầu như thế nào.
+
+Hãy hỏi “Nếu trả đúng 10 giờ thứ Tư thì riêng tiền xe là bao nhiêu? Nếu trả lúc 17 giờ cùng ngày thì giá có thay đổi không?” Khi đã có giá cho cả kỳ, chọn mục trọn gói trong [bảng dự toán tiền thuê]({{ '/du-toan-chi-phi.html' | relative_url }}). Nhập tổng đã báo một lần, tránh nhân tiếp với số ngày.
+
 ## Các dòng xe khác nhau khác giá
 
 Bảng giá thường chia theo dòng: xe số phổ thông rẻ nhất, xe ga cao hơn, xe máy điện có mức riêng tùy dòng xe. Đừng chỉ nhìn dòng rẻ nhất, vì chặng đi dài hoặc chở thêm người có khi đáng chọn dòng êm hơn. Danh sách dòng xe hiện có nằm ở trang [các loại xe cho thuê]({{ '/loaixe.html' | relative_url }}), mô tả từng dòng để bạn đối chiếu với mức giá.

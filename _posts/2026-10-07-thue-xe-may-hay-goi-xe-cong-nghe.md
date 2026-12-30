@@ -30,6 +30,12 @@ Gọi xe công nghệ tính tiền theo từng chuyến, đã bao gồm chờ đ
 
 Thuê xe máy trọn ngày cho bạn đi không giới hạn chuyến: năm hay mười đoạn di chuyển trong ngày đều đã nằm trong giá thuê. Từ điểm hòa vốn trở đi, thuê xe rẻ hơn rõ rệt: nếu lịch trình của bạn gồm trên ba chuyến rời rạc mỗi ngày, ví dụ chợ buổi sáng, bảo tàng buổi trưa, hồ buổi chiều, phố cổ buổi tối, thuê xe gần như luôn thắng. Ngược lại, nếu bạn chỉ đi sân bay và về, hai chuyến công nghệ gọn hơn, khỏi lo gửi xe và giấy tờ.
 
+## Ba điểm dừng có thể cần bốn chuyến xe
+
+Giả sử bạn xuất phát từ khách sạn, đi ăn sáng, ghé bảo tàng, tới quán cà phê rồi quay về khách sạn. Nếu gọi xe từng chặng, bạn cần bốn lượt. Nếu đi bộ được từ quán ăn đến bảo tàng, hãy bỏ lượt đó và tra lại giá ba chặng còn lại theo giờ dự định đi.
+
+Với xe thuê, cộng tiền xe, xăng và phí gửi tại từng nơi vào [ngân sách đi lại trong ngày]({{ '/du-toan-chi-phi.html' | relative_url }}). Nếu đi hai người, so với giá gọi xe đủ chỗ cho cả hai. Khi hai phương án sát giá, thử tính cả thời gian đi bộ từ bãi gửi đến cửa bảo tàng.
+
 ## Chi phí thực tế và các khoản ẩn
 
 Với gọi xe, chi phí hiện lên rõ trên ứng dụng trước khi xác nhận, nhưng giờ cao điểm có phụ thu, và các điểm tham quan có phí gửi xe ô tô thường cao hơn gửi xe máy. Với thuê xe máy, giá niêm yết theo ngày nằm tại trang [bảng giá cho thuê]({{ '/banggia.html' | relative_url }}), cộng thêm xăng tự đổ và tiền gửi xe mỗi điểm dừng. Nhớ tính cả thời gian của bạn: chờ xe công nghệ năm lần một ngày là gần nửa tiếng, trong khi xe thuê luôn sẵn dưới chân.

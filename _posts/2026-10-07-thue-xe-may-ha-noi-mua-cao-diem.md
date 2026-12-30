@@ -26,6 +26,12 @@ Mùa cao điểm ở Hà Nội, mùa lễ tết và dịp hội họp đông kh�
 
 Trong khung cao điểm, các dòng phổ thông và xe ga hết trước, phần còn lại thường không phải lựa chọn tốt nhất. Đặt trước qua trang [liên hệ]({{ '/lienhe.html' | relative_url }}) ngay khi biết lịch, chốt rõ dòng xe, khung nhận trả và địa điểm. Xác nhận lại một lần sát ngày đi để tránh thay đổi ngoài ý muốn. Mức giá các gói nằm ở trang bảng giá, nên đối chiếu giữa các dòng trước khi chọn.
 
+## Ba lúc nên kiểm tra lại lịch thuê dịp lễ
+
+Ngay khi mua vé đi Hà Nội, hãy hỏi cho cả kỳ nghỉ. Ví dụ, nếu bạn đến trước lễ một tối và về sau lễ một sáng, hãy ghi cả hai mốc đó. Một chiếc xe còn trống vào sáng ngày lễ vẫn có thể đã được người khác hẹn lấy vào tối cùng ngày.
+
+Khi đã chọn chỗ ở, bổ sung điểm nhận vào [yêu cầu kiểm tra xe trống]({{ '/dat-xe.html' | relative_url }}). Trước ngày khởi hành, mở lại tin nhắn và xem bên cho thuê đã xác nhận giữ xe đến mấy giờ. Nếu chuyến đi bị lùi, hỏi lại ngay xem xe đã chọn còn phù hợp với giờ đến mới hay cần đổi phương án.
+
 ## Kiểm tra giá có đổi theo mùa không
 
 Hỏi rõ mức giá trong khung cao điểm có điều chỉnh không, và các phụ phí như giao xe, ngoài giờ có thay đổi theo nhu cầu không. Nếu có điều chỉnh, hỏi mức cụ thể theo dòng xe để ước tổng chi phí thật, tránh nhầm mức niêm yết ngày thường. Ghi lại mức đã chốt để đối chiếu lúc ký hợp đồng. Kinh nghiệm các khoản ngoài giá thuê nằm trong bài [thuê xe máy dài hạn Hà Nội]({{ '/blog/thue-xe-may-dai-han-ha-noi/' | relative_url }}).

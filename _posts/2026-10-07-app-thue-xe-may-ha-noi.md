@@ -30,6 +30,12 @@ qa:
 
 Với app, bạn đặt xe trên điện thoại: chọn loại xe, khung giờ, điểm nhận hoặc yêu cầu giao xe, thanh toán hoặc đặt cọc trực tuyến. Ưu điểm là thao tác nhanh, thông tin đặt xe được ghi lại trên hệ thống, dễ so sánh nhiều lựa chọn. Với thuê trực tiếp, bạn liên hệ điểm cho thuê qua tin nhắn hoặc đến thẳng: ưu điểm là trao đổi trực tiếp, xem xe trước khi quyết, và dễ thương lượng các nhu cầu đặc biệt như giao tận nhà, đổi loại xe giữa kỳ thuê. Quy trình của hình thức thuê truyền thống được mô tả tại phần [thủ tục]({{ '/thutuc.html' | relative_url }}).
 
+## Chuyển lịch đã chọn trên ứng dụng sang tin nhắn
+
+Giả sử ứng dụng hiển thị một chiếc xe phù hợp nhưng chỉ cho chọn ngày. Bạn định lấy xe lúc 15 giờ và trả lúc 18 giờ hôm sau. Ba giờ chênh lệch có thể làm thay đổi tổng tiền. Hãy gửi đủ hai mốc và hỏi bên nhận đặt xe xem số tiền trên màn hình đã tính tới 18 giờ chưa.
+
+Nếu muốn hỏi trực tiếp Motoopen, bạn có thể [tạo bản nháp gửi Zalo]({{ '/dat-xe.html' | relative_url }}) với cùng địa điểm và loại xe. Đọc lại trước khi gửi. Nếu ứng dụng đã cấp mã đơn, kiểm tra trạng thái đơn đó trước khi đồng ý giữ thêm xe qua kênh thứ hai.
+
 ## So sánh theo bốn tiêu chí
 
 Minh bạch giá: app hiển thị giá và phụ phí rõ ràng ngay khi đặt; thuê trực tiếp phụ thuộc mức độ rõ ràng khi bạn hỏi, vì vậy hãy hỏi giá trọn gói, cọc và phụ phí bằng văn bản. Kiểm tra xe: thuê trực tiếp cho bạn xem và thử xe trước khi cọc; với app, chất lượng bàn giao phụ thuộc đơn vị vận hành, nên đọc kỹ đánh giá về tình trạng xe của từng nhà cung cấp. Hỗ trợ sự cố: app có kênh phản ánh trên hệ thống nhưng thời gian xử lý có thể qua vài lớp; thuê trực tiếp thường xử lý nhanh nếu điểm thuê gần bạn. Kênh hỗ trợ chính thức của dịch vụ nằm tại trang [liên hệ]({{ '/lienhe.html' | relative_url }}).

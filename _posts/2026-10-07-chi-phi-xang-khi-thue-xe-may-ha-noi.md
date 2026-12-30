@@ -28,6 +28,12 @@ Chi phí xăng là khoản biến động nhất trong tổng tiền thuê xe m�
 
 Bước đầu là liệt kê các điểm định đi trong ngày và ước quãng đường nối giữa chúng, kể cả quãng vòng về điểm trả xe. Bản đồ trên điện thoại cho ước quãng đường khá chính xác cho từng chặng. Cộng dồn quãng, cộng thêm phần dư cho đường vòng do kẹt xe hoặc đổi tuyến, thường chừa thêm khoảng một phần năm. Con số tổng này là cơ sở để ước xăng, thay vì ước kiểu một ngày thì hết bao nhiêu.
 
+## Ví dụ tính xăng cho hai ngày đi chơi
+
+Ngày đầu bạn đi 24 km, ngày sau đi 36 km và chặng trả xe thêm 8 km. Tổng quãng đường là 68 km. Giả sử xe đi được 40 km mỗi lít, bạn cần khoảng 1,7 lít. Nếu dự trù thêm 12 km đi ăn và tìm chỗ đỗ, con số tăng lên 2 lít.
+
+Đây là phép tính minh họa. Hãy thay mức tiêu hao bằng số phù hợp với xe bạn chọn, nhân lượng xăng với giá mỗi lít tại lúc đi rồi nhập số tiền vào [dự toán cả chuyến]({{ '/du-toan-chi-phi.html' | relative_url }}). Nếu đã tính cả quãng đường trả xe, nhớ bỏ chặng này khỏi các khoản dự phòng khác.
+
 ## Quy đổi quãng ra chi phí theo dòng xe
 
 Mỗi dòng xe có mức tiêu hao khác nhau, xe số phổ thông tiết kiệm nhất, xe ga nhỉnh hơn chút, xe máy điện gần như không tốn xăng thay bằng chi phí sạc nhỏ. Hỏi cửa hàng về mức tiêu hao tham khảo của dòng định thuê qua trang liên hệ, rồi quy đổi quãng đường tổng thành số tiền theo giá xăng tại thời điểm đi. Danh sách dòng xe nằm ở trang các loại xe cho thuê, mức giá các gói tại trang [bảng giá]({{ '/banggia.html' | relative_url }}).

@@ -26,6 +26,12 @@ Giao xe tận nơi là dịch vụ phổ biến khi thuê xe máy ở Hà Nội,
 
 Phí giao xe thường tính theo khoảng cách từ điểm nhận đến địa chỉ của bạn, và theo khung giờ, vì khung cao điểm hoặc ngoài giờ mở cửa có phụ phí riêng. Một số nơi miễn phí giao trong bán kính gần, tính phí bước qua ngưỡng vài cây số. Hỏi cụ thể địa chỉ của bạn ra mức chính xác qua trang liên hệ, đừng hỏi mức chung. Kinh nghiệm quy trình giao tận nơi nằm trong bài [thuê xe máy Hà Nội giao tận nơi]({{ '/blog/thue-xe-may-ha-noi-giao-tan-noi/' | relative_url }}).
 
+## Giao một lượt hay cả hai lượt thì tiện hơn?
+
+Ví dụ, bạn muốn nhận xe tại khách sạn ở Hoàn Kiếm và hôm về sẽ đi qua Long Biên. Hãy xin hai báo giá cho cùng một xe và cùng giờ thuê. Phương án đầu là giao tại khách sạn rồi bạn tự trả ở cửa hàng. Phương án sau là giao và thu xe tại khách sạn.
+
+Lấy tổng giá phương án sau trừ phương án đầu để biết số tiền tăng thêm cho lượt thu xe. So khoản này với chi phí đi tiếp từ cửa hàng đến điểm cuối của bạn. Nếu đổi địa chỉ trả, hãy hỏi lại phí thu tại địa chỉ mới trước khi cập nhật [chi phí giao và nhận lại xe]({{ '/du-toan-chi-phi.html' | relative_url }}).
+
 ## Hỏi phí cho cả hai khung nhận và trả
 
 Nhiều người chỉ hỏi phí giao mà quên phí nhận xe lại cuối gói, trong khi hai khung này tách nhau và có thể phát sinh hai khoản riêng. Với gói một ngày, bạn cần xe giao tới và xe được nhận về, nên hỏi trọn cả hai. Với gói dài, hai khoản này chia đều ra nhiều ngày trở nên nhỏ, nhưng với khung ngắn vài giờ, hai khoản phí giao có khi vượt cả tiền thuê giờ, lúc đó cân nhắc tự đến điểm nhận.

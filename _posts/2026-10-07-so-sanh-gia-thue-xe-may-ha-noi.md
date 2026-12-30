@@ -26,6 +26,12 @@ So giá thuê xe máy giữa các nơi dễ rối vì mỗi nơi niêm yết the
 
 Dòng một ghi mức giá theo ngày của dòng xe định thuê, lấy tại trang [bảng giá]({{ '/banggia.html' | relative_url }}) của từng nơi. Dòng hai ghi giá gói tuần hoặc tháng nếu có. Quy đổi cả hai ra mức trên một ngày để so sánh thẳng, kể cả khi bạn định thuê ngắn, vì mức quy đổi cho biết cách tính của mỗi nơi.
 
+## Đưa hai báo giá về cùng một giờ trả
+
+Một nơi báo giá đến 12 giờ, nơi kia báo đến 17 giờ. Nếu bạn cần xe tới 16 giờ 30, hãy hỏi nơi đầu chi phí cho bốn giờ rưỡi còn thiếu và hỏi nơi sau liệu trả sớm nửa tiếng có thay đổi giá hay không. Ghi kết quả vào cùng một dòng bên cạnh tên mẫu xe.
+
+Tính từng phương án trên [bảng so sánh tổng tiền thuê]({{ '/du-toan-chi-phi.html' | relative_url }}) rồi lưu lại kết quả trước khi đổi dữ liệu. Nếu một báo giá đã gồm giao xe còn báo giá kia yêu cầu tự tới lấy, cộng thêm chi phí đi tới cửa hàng vào phương án thứ hai.
+
 ## Dòng thứ ba và bốn: cọc và phụ phí
 
 Dòng ba ghi mức cọc và hình thức giữ. Dòng bốn ghi các phụ phí: giao xe theo địa chỉ của bạn, khung ngoài giờ, vượt phạm vi, và chính sách xăng khi trả. Hỏi cụ thể từng khoản qua trang [liên hệ]({{ '/lienhe.html' | relative_url }}) với cùng một khung dự kiến, để mọi nơi trả lời theo cùng một bài toán, so được với nhau.
