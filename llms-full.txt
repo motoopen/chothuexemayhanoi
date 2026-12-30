@@ -15,3 +15,8 @@ Trang chính: {{ hub.pillar_url | absolute_url }}
 
 {% for post in hub_posts %}- [{{ post.title }}]({{ post.url | absolute_url }}): {% if post.quick_answer %}{{ post.quick_answer | strip_newlines }}{% elsif post.description %}{{ post.description | strip_newlines }}{% else %}{{ post.excerpt | strip_html | strip_newlines | truncate: 200 }}{% endif %}
 {% endfor %}{% endfor %}
+
+## Cẩm nang thuê xe theo tình huống
+{% for guide in site.guides %}
+- [{{ guide.title }}]({{ guide.url | absolute_url }}) — {{ guide.description }}
+{% endfor %}

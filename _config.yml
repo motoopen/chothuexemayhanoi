@@ -41,3 +41,8 @@ defaults:
       layout: post
       author: "Motoopen"
       permalink: /blog/:title/
+
+collections:
+  guides:
+    output: true
+    permalink: /blog/:name/
