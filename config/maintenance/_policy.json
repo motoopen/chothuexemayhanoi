@@ -1,0 +1,9 @@
+{
+  "base": "https://motoopen.github.io/chothuexemayhanoi/",
+  "critical": ["", "banggia.html", "dat-xe.html", "blog/", "sitemap.xml", "robots.txt", "assets/css/apple.css", "assets/js/site.js"],
+  "viewports": [320, 375, 390, 430, 768, 1024, 1366, 1920],
+  "scores": {"performance":90, "accessibility":90, "best-practices":90, "seo":95},
+  "max_kib": 300, "max_depth": 4, "http_budget": 60,
+  "timeout": 8, "attempts": 3, "interval": 1.0,
+  "fix": {"enabled": false, "kill": true, "assets": [], "landing": [], "max_files": 3, "max_changes": 5}
+}

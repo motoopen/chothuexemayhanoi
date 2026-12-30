@@ -1,0 +1,99 @@
+name: Motoopen Maintenance Audit
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+    - cron: "37 18 * * *"
+    - cron: "07 20 * * 6"
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      module:
+        type: choice
+        required: true
+        default: seo
+        options: [health, seo, links, images, schema, graph, deep, browser, lighthouse, all]
+
+permissions:
+  contents: read
+concurrency:
+  group: maintenance-${{ github.ref }}-${{ github.event.schedule || inputs.module || github.event_name }}
+  cancel-in-progress: true
+env:
+  MODE: ${{ inputs.module || (github.event.schedule == '17 */6 * * *' && 'health') || (github.event.schedule == '37 18 * * *' && 'seo') || (github.event_name == 'schedule' && 'deep') || 'regression' }}
+  PYTHONDONTWRITEBYTECODE: '1'
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: scripts/maintenance/requirements.txt
+      - run: python -m pip install -r scripts/maintenance/requirements.txt
+      - if: env.MODE == 'regression'
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha || github.event.before }}
+          persist-credentials: false
+          path: _reference
+      - if: env.MODE != 'health'
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.3'
+      - if: env.MODE != 'health'
+        uses: actions/cache@v4
+        with:
+          path: ${{ runner.temp }}/jekyll
+          key: maintenance-jekyll-3.10-ruby33-${{ runner.os }}-v1
+      - if: env.MODE != 'health'
+        name: Render Pages and comparison base
+        run: |
+          set -euo pipefail
+          export GEM_HOME="$RUNNER_TEMP/jekyll"
+          export PATH="$GEM_HOME/bin:$PATH"
+          if ! test -x "$GEM_HOME/bin/jekyll"; then
+            gem install jekyll:3.10.0 kramdown-parser-gfm:1.1.0 --no-document
+          fi
+          if [[ "$MODE" == regression ]]; then
+            (cd _reference && jekyll build --safe -d "$RUNNER_TEMP/before")
+          fi
+          jekyll build --safe -d "$RUNNER_TEMP/site"
+      - if: contains(fromJSON('["all","deep","browser","lighthouse"]'), env.MODE)
+        name: Install browser tools
+        run: |
+          python -m pip install playwright==1.55.0
+          python -m playwright install --with-deps chromium
+          npm install --prefix "$RUNNER_TEMP/lh" @lhci/cli@0.15.1
+          echo "$RUNNER_TEMP/lh/node_modules/.bin" >> "$GITHUB_PATH"
+      - if: env.MODE != 'health'
+        name: Synthetic tests
+        run: python -m unittest discover -v -s scripts/maintenance
+      - if: github.event_name == 'schedule' && env.MODE != 'deep'
+        uses: actions/cache@v4
+        with:
+          path: ${{ runner.temp }}/history
+          key: maintenance-history-v1-${{ env.MODE }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: maintenance-history-v1-${{ env.MODE }}-
+      - name: Dry run
+        run: |
+          set -euo pipefail
+          python scripts/maintenance/run.py "$MODE" --site "$RUNNER_TEMP/site" \
+            --before "$RUNNER_TEMP/before" --history "$RUNNER_TEMP/history/issues.json" \
+            --out "$RUNNER_TEMP/report"
+      - name: Verify schema lock
+        if: always() && env.MODE != 'health'
+        run: python scripts/schema_snapshot.py compare "$RUNNER_TEMP/site" qa/schema-baseline.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: maintenance-${{ env.MODE }}
+          path: ${{ runner.temp }}/report
+          retention-days: 14
+          if-no-files-found: error
