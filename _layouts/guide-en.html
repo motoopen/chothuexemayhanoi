@@ -1,0 +1,74 @@
+---
+layout: default
+---
+{% assign read_minutes = content | strip_html | number_of_words | divided_by: 230 | at_least: 1 %}
+<main class="blog-shell article-shell" id="main" role="main">
+  <nav class="blog-breadcrumb" aria-label="Breadcrumb">
+    <a class="blog-breadcrumb-home" href="{{ '/' | relative_url }}"><i class="fa-solid fa-house" aria-hidden="true"></i> Home</a>
+    <span class="blog-breadcrumb-sep" aria-hidden="true">›</span>
+    <a class="blog-breadcrumb-blog" href="{{ '/blog/' | relative_url }}">Blog</a>
+    <span class="blog-breadcrumb-current" aria-current="page">{{ page.title }}</span>
+  </nav>
+
+  <article class="article post-card">
+    <header class="article-header">
+      <h1 class="article-title">{{ page.title }}</h1>
+      <p class="article-meta">
+        {% if page.date %}<span><i class="fa-regular fa-calendar-days" aria-hidden="true"></i> <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%d/%m/%Y" }}</time></span>{% endif %}
+        <span><i class="fa-solid fa-user" aria-hidden="true"></i> {{ page.author | default: site.author }}</span>
+        <span><i class="fa-regular fa-clock" aria-hidden="true"></i> {{ read_minutes }} min read</span>
+      </p>
+      {% if page.quick_answer %}
+      <aside class="quick-answer" aria-label="Quick answer">
+        <p class="quick-answer-label"><i class="fa-solid fa-bolt" aria-hidden="true"></i> Quick answer</p>
+        <p class="quick-answer-text">{{ page.quick_answer | escape }}</p>
+      </aside>
+      {% endif %}
+      <div class="article-actions">
+        <a class="pill-btn pill-primary" href="tel:{{ site.data.site.contact.phone_raw }}"><i class="fa-solid fa-phone" aria-hidden="true"></i> Call {{ site.data.site.contact.phone_display }}</a>
+        <a class="pill-btn pill-soft" href="{{ site.data.site.contact.zalo_url }}" target="_blank" rel="noopener"><i class="fa-solid fa-comment-dots" aria-hidden="true"></i> Zalo</a>
+      </div>
+    </header>
+
+    
+{% assign toc_parts = content | split: '<h2 id="' %}
+{% if toc_parts.size > 3 %}
+<details class="article-toc" id="article-toc">
+  <summary><i class="fa-solid fa-list-ul" aria-hidden="true"></i> On this page <span class="article-toc-count">{{ toc_parts.size | minus: 1 }} sections</span></summary>
+  <ol>
+    {% for part in toc_parts offset: 1 %}
+      {% assign toc_id = part | split: '"' | first %}
+      {% assign toc_rest = part | split: '</h2>' | first %}
+      {% assign toc_text = toc_rest | split: '>' | last | strip_html | strip %}
+      <li><a href="#{{ toc_id }}">{{ toc_text }}</a></li>
+    {% endfor %}
+    {% if page.qa and page.qa.size > 0 %}<li><a href="#cau-hoi-thuong-gap">Frequently asked questions</a></li>{% endif %}
+  </ol>
+</details>
+{% endif %}
+
+    {% include blog/slot-before-content.html %}
+    <div class="mapp-text blog-content article-body">{{ content }}</div>
+    
+{% if page.qa and page.qa.size > 0 %}
+<section class="faq-block" id="cau-hoi-thuong-gap" aria-labelledby="cau-hoi-thuong-gap-title">
+  <div class="faq-block-head">
+    <p class="blog-component-kicker">Questions</p>
+    <h2 id="cau-hoi-thuong-gap-title">Frequently asked questions</h2>
+  </div>
+  <div class="faq-list">
+    {% for item in page.qa %}
+    <details class="faq-item"{% if forloop.first %} open{% endif %}>
+      <summary><span>{{ item.q | escape }}</span></summary>
+      <div class="faq-answer"><p>{{ item.a | escape }}</p></div>
+    </details>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+
+    
+    
+    <p class="blog-back"><a href="{{ '/blog/' | relative_url }}" class="mapp-btn ghost"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Back to the blog</a></p>
+  </article>
+</main>
