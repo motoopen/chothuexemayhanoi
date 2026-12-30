@@ -40,6 +40,14 @@ Xe máy ở Việt Nam hiếm khi tính phí theo quãng đường, nhưng với
 
 Với hợp đồng dài hạn, bạn sẽ là người sử dụng xe nhiều nhất, và những hao mòn nhỏ như lốp mòn, phanh yếu, dây cúm giòn đều xuất hiện trong thời gian thuê. Cần hỏi rõ trong hợp đồng: bên cho thuê chịu trách nhiệm bảo dưỡng định kỳ đến đâu, bạn có phải tự trả tiền vá lốp hay thay ắc quy không, và quy trình thông báo hư hỏng ra sao.
 
+### Xếp lịch bảo dưỡng thế nào để không lỡ ca làm?
+
+Khi nhận xe thuê nhiều tháng, chụp số km trên đồng hồ và hỏi cửa hàng mốc kiểm tra tiếp theo của chính chiếc xe đó. Nếu cửa hàng hẹn theo ngày, đặt nhắc lịch trước ngày hẹn. Nếu hẹn theo số km, ghi chỉ số sau tuần đi làm đầu tiên để ước tính khi nào cần liên hệ.
+
+Ví dụ, từ số hiện tại đến mốc cửa hàng đã dặn còn 300 km. Nếu tuần vừa rồi bạn đi 120 km, sau hai tuần tương tự sẽ chỉ còn khoảng 60 km. Bạn có thể đặt lời nhắc vào cuối tuần thứ hai để liên hệ sớm hơn chuyến công tác tiếp theo. Đây chỉ là ví dụ tính thời gian, mỗi xe cần theo mốc đã được xác nhận riêng.
+
+Trong lời nhắc, lưu biển số, số km gần nhất, nơi tiếp nhận và giờ bạn phải có mặt ở chỗ làm. Hỏi trước thời gian dự kiến lấy lại xe để tính cả chi phí đi lại trong lúc chờ. Sau mỗi lần kiểm tra, cập nhật mốc tiếp theo và lưu [đầu mối hỗ trợ trong thời gian thuê]({{ '/ho-tro-dang-thue.html' | relative_url }}).
+
 ## Phí giao nhận xe và phát sinh địa điểm
 
 Nhiều cửa hàng miễn phí giao xe trong bán kính nội thành cho hợp đồng dài hạn, nhưng tính phí nếu bạn yêu cầu giao ra ngoại thành, ra sân bay hoặc giao vào khung giờ đặc biệt như sáng sớm. Bạn có thể tham khảo thêm kinh nghiệm khi [thuê xe máy Hà Nội lần đầu]({{ '/blog/thue-xe-may-ha-noi-lan-dau/' | relative_url }}) để chuẩn bị giấy tờ và quy trình nhận xe nhanh gọn.

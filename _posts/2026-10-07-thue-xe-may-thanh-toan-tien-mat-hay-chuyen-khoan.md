@@ -44,6 +44,14 @@ Trước khi đặt, hỏi qua trang liên hệ: nơi thuê nhận hình thức 
 
 Dù thanh toán cách nào, hãy lưu đủ bộ: biên nhận hoặc ảnh màn hình chuyển khoản, hợp đồng đã ký, và ảnh tình trạng xe lúc nhận. Các khoản nên ghi trong hợp đồng nằm trong bài [hợp đồng thuê xe máy cần có gì]({{ '/blog/hop-dong-thue-xe-may-can-co-gi/' | relative_url }}). Khi trả xe, yêu cầu biên nhận hoàn cọc hoặc giữ tin nhắn báo nhận tiền, vì đây là lúc dễ phát sinh tranh chấp nhất.
 
+## Đi công tác, cần hỏi gì về hóa đơn và chứng từ?
+
+Trước khi ứng tiền, hỏi kế toán công ty cần những giấy tờ nào để duyệt chi phí. Ghi riêng yêu cầu về tên đơn vị, địa chỉ, mã số thuế, người được phép thanh toán và hạn nộp hồ sơ. Nếu công ty yêu cầu hóa đơn, hãy hỏi cửa hàng có thể cung cấp đúng loại đó cho thời gian thuê dự kiến hay không.
+
+Có thể gửi kèm [yêu cầu báo giá cho công ty]({{ '/blog/mau-yeu-cau-bao-gia-thue-xe-may-cong-ty/' | relative_url }}) một lời nhắn ngắn như sau. “Em thuê xe từ ngày 12 đến 15, công ty cần hóa đơn mang tên đơn vị và xác nhận thanh toán. Anh chị cho em biết có thể cung cấp từng loại giấy tờ nào, cần nhận thông tin trước lúc nào và gửi bản điện tử qua đâu?”
+
+Nếu tiền thuê do công ty chuyển còn tiền cọc do nhân viên ứng, hãy lưu hai giao dịch riêng. Khi kết thúc chuyến đi, ghi khoản cọc đã nhận lại cạnh giao dịch ứng ban đầu. Nếu giấy tờ cửa hàng có thể cung cấp khác yêu cầu của công ty, gửi phản hồi đó cho kế toán trước khi đặt xe.
+
 ## Thanh toán cho khách nước ngoài
 
 Khách nước ngoài nên hỏi trước về thanh toán quốc tế: nhiều nơi chỉ nhận tiền mặt Việt Nam, nên đổi sẵn hoặc hỏi nơi đổi tiền gần cửa hàng. Danh sách chuẩn bị cho khách nước ngoài nằm trong bài [thuê xe máy cho người nước ngoài cần gì]({{ '/blog/thue-xe-may-cho-nguoi-nuoc-ngoai-can-gi/' | relative_url }}), và giấy tờ xác minh kèm theo nằm trong bài thuê xe máy dùng căn cước hay hộ chiếu.
