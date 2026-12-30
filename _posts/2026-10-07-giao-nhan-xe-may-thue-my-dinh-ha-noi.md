@@ -30,6 +30,8 @@ Nếu vé ghi Mỹ Đình, hãy hỏi nhà xe điểm xuống thực tế. Bạn
 
 Nếu muốn nhận ngay sau khi xuống xe khách, hãy [xem phạm vi có thể hẹn giao]({{ '/khu-vuc-phuc-vu.html' | relative_url }}) rồi gửi tên cổng và mốc phía ngoài bến. Khi gửi lịch, ghi rõ bạn muốn nhận ở bến hay tại khách sạn gần sân vận động để bên cho thuê tính đúng quãng đường.
 
+Nếu các thành viên xuống bến vào giờ khác nhau, nên [lập lịch nhận xe theo từng chuyến đến]({{ '/blog/thue-nhieu-xe-may-giao-theo-dot/' | relative_url }}) và chỉ định người liên hệ cho mỗi lượt.
+
 ## Nhận tại điểm hẹn giữa phố
 
 Điểm hẹn hợp khách công tác hoặc khách đang di chuyển: hẹn tại một góc phố dễ tìm như gần đầu đường lớn hoặc trước một quán quen. Ưu điểm là không mất giờ đến cửa hàng, và có thể nhận lúc đang đi giữa chừng. Nhược điểm là không có bàn giao đầy đủ: mũ, pin hoặc xăng phải kiểm nhanh tại chỗ theo checklist trong bài checklist nhận xe máy điện hoặc bản dành cho nhóm xăng trong bài checklist nhận xe 50cc. Trời mưa gần thì cân phần giao xe đường ướt trong bài [thuê xe máy điện mùa mưa]({{ '/blog/thue-xe-may-dien-mua-mua/' | relative_url }}).

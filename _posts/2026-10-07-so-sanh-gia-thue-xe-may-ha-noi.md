@@ -32,6 +32,8 @@ Một nơi báo giá đến 12 giờ, nơi kia báo đến 17 giờ. Nếu bạn
 
 Tính từng phương án trên [bảng so sánh tổng tiền thuê]({{ '/du-toan-chi-phi.html' | relative_url }}) rồi lưu lại kết quả trước khi đổi dữ liệu. Nếu một báo giá đã gồm giao xe còn báo giá kia yêu cầu tự tới lấy, cộng thêm chi phí đi tới cửa hàng vào phương án thứ hai.
 
+Với báo giá cho nhiều nhân viên, gửi cùng một [mẫu yêu cầu báo giá thuê xe cho công ty]({{ '/blog/mau-yeu-cau-bao-gia-thue-xe-may-cong-ty/' | relative_url }}) để mỗi nơi điền số xe và thời hạn theo đúng từng đợt.
+
 ## Dòng thứ ba và bốn: cọc và phụ phí
 
 Dòng ba ghi mức cọc và hình thức giữ. Dòng bốn ghi các phụ phí: giao xe theo địa chỉ của bạn, khung ngoài giờ, vượt phạm vi, và chính sách xăng khi trả. Hỏi cụ thể từng khoản qua trang [liên hệ]({{ '/lienhe.html' | relative_url }}) với cùng một khung dự kiến, để mọi nơi trả lời theo cùng một bài toán, so được với nhau.

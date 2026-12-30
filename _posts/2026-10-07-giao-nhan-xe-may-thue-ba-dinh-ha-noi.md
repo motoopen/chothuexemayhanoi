@@ -34,6 +34,8 @@ Một địa chỉ trên giấy mời có thể dẫn tới cổng chính trong 
 
 Dùng [thông tin khu vực giao xe ở Ba Đình]({{ '/khu-vuc-phuc-vu.html' | relative_url }}) để chuẩn bị lời nhắn. Ghi mốc giờ sau khi đã lấy lại hành lý và ra khỏi cổng. Nếu cuộc họp kéo dài, báo người giao trước giờ hẹn để chọn khung giờ khác.
 
+Đoàn công tác đến vào hai buổi khác nhau nên [chia lịch giao xe theo đợt]({{ '/blog/thue-nhieu-xe-may-giao-theo-dot/' | relative_url }}) và ghi tên người phụ trách từng lần nhận ở cổng.
+
 ## Nhận tại điểm hẹn giữa phố
 
 Điểm hẹn hợp khách công tác hoặc khách đang di chuyển: hẹn tại một góc phố dễ tìm như gần vòng xoay hoặc đầu phố lớn. Ưu điểm là không mất giờ đến cửa hàng, và có thể nhận lúc đang đi giữa các điểm tham quan. Nhược điểm là không có bàn giao đầy đủ: mũ, pin hoặc xăng phải kiểm nhanh tại chỗ theo checklist trong bài checklist nhận xe máy điện hoặc bản dành cho nhóm xăng trong bài checklist nhận xe 50cc. Trời mưa gần thì cân phần giao xe đường ướt trong bài [thuê xe máy điện mùa mưa]({{ '/blog/thue-xe-may-dien-mua-mua/' | relative_url }}).

@@ -36,6 +36,8 @@ Giả sử bạn xuất phát từ khách sạn, đi ăn sáng, ghé bảo tàng
 
 Với xe thuê, cộng tiền xe, xăng và phí gửi tại từng nơi vào [ngân sách đi lại trong ngày]({{ '/du-toan-chi-phi.html' | relative_url }}). Nếu đi hai người, so với giá gọi xe đủ chỗ cho cả hai. Khi hai phương án sát giá, thử tính cả thời gian đi bộ từ bãi gửi đến cửa bảo tàng.
 
+Nếu bốn người luôn đi cùng nhau, hãy [so chi phí hai xe máy với một ô tô theo chuyến]({{ '/blog/nhom-4-nguoi-thue-xe-may-hay-o-to-ha-noi/' | relative_url }}) trên cùng các điểm đón và trả.
+
 ## Chi phí thực tế và các khoản ẩn
 
 Với gọi xe, chi phí hiện lên rõ trên ứng dụng trước khi xác nhận, nhưng giờ cao điểm có phụ thu, và các điểm tham quan có phí gửi xe ô tô thường cao hơn gửi xe máy. Với thuê xe máy, giá niêm yết theo ngày nằm tại trang [bảng giá cho thuê]({{ '/banggia.html' | relative_url }}), cộng thêm xăng tự đổ và tiền gửi xe mỗi điểm dừng. Nhớ tính cả thời gian của bạn: chờ xe công nghệ năm lần một ngày là gần nửa tiếng, trong khi xe thuê luôn sẵn dưới chân.

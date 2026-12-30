@@ -32,6 +32,8 @@ Nhận tại khách sạn hợp khách du lịch ở gần đường Xuân Thủ
 
 Thay các phần trong ngoặc bằng địa chỉ thực tế. Với cụm văn phòng dùng chung tầng hầm, gửi ảnh tên sảnh thay vì số tầng làm việc. Trước khi [hỏi phạm vi giao xe tại Cầu Giấy]({{ '/khu-vuc-phuc-vu.html' | relative_url }}), kiểm tra bảo vệ có cho dừng đủ lâu để xem xe và ký nhận hay chỉ cho đón trả khách.
 
+Với tòa nhà dùng thẻ cư dân, hãy [xác nhận lối vào dành cho khách]({{ '/blog/giao-xe-may-thue-tai-chung-cu-ha-noi/' | relative_url }}) để người giao không phải đi vòng từ cửa hầm sang sảnh.
+
 ## Nhận tại điểm hẹn giữa phố
 
 Điểm hẹn hợp khách công tác hoặc khách đang di chuyển giữa các quận: hẹn tại đầu một tuyến lớn dễ tìm như gần giao lộ, hoặc trước một quán quen. Ưu điểm là tiết kiệm giờ, và có thể nhận lúc đang đi làm hoặc đi chơi ghé qua. Nhược điểm là bàn giao gấp: mũ, pin hoặc xăng phải kiểm nhanh theo checklist trong bài checklist nhận xe máy điện hoặc bản dành cho nhóm xăng trong bài checklist nhận xe 50cc. Gặp hôm trời mưa thì cân thêm phần giao xe ướt trong bài [thuê xe máy điện mùa mưa]({{ '/blog/thue-xe-may-dien-mua-mua/' | relative_url }}).

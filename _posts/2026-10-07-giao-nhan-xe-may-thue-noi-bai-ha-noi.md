@@ -31,6 +31,8 @@ Giờ hạ cánh là mốc để bên cho thuê ước lượng lịch. Bạn c�
 
 Trước khi quyết định chờ ở sân bay, hãy [kiểm tra phương án giao nhận]({{ '/khu-vuc-phuc-vu.html' | relative_url }}) và xin xác nhận cụ thể về nơi được phép bàn giao, thời gian cùng chi phí hai lượt. Nếu chưa có điểm gặp phù hợp, bạn có thể về khách sạn cất hành lý rồi nhận xe trong thành phố.
 
+Nếu chuyến bay hạ cánh từ sáng sớm, hãy [xác nhận giờ có thể nhận xe]({{ '/blog/thue-xe-may-ha-noi-nhan-xe-som/' | relative_url }}) trước khi chọn giữa chờ tại điểm hẹn và về chỗ ở trước.
+
 ## Nhận tại điểm hẹn giữa phố
 
 Điểm hẹn hợp khách công tác hoặc khách đang di chuyển về trung tâm: hẹn tại một góc phố dễ tìm như gần đầu đường lớn hoặc trước một quán quen. Ưu điểm là không mất giờ đến cửa hàng, và có thể nhận lúc đang đi giữa chừng. Nhược điểm là không có bàn giao đầy đủ: mũ, pin hoặc xăng phải kiểm nhanh tại chỗ theo checklist trong bài checklist nhận xe máy điện hoặc bản dành cho nhóm xăng trong bài [checklist nhận xe 50cc]({{ '/blog/checklist-nhan-xe-50cc/' | relative_url }}). Trời mưa gần thì cân phần giao xe đường ướt trong bài thuê xe máy điện mùa mưa.

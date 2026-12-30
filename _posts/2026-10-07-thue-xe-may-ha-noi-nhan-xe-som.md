@@ -34,6 +34,8 @@ Motoopen mở cửa từ 9 giờ đến 21 giờ. Nếu tàu đến lúc 6 giờ
 
 Trong [lời nhắn hẹn nhận xe]({{ '/dat-xe.html' | relative_url }}), ghi riêng giờ tàu đến và giờ bạn có thể có mặt. Nếu phải dự họp lúc 8 giờ và chưa được xác nhận giao sớm, hãy thu xếp phương tiện cho chặng đầu rồi nhận xe sau buổi họp.
 
+Với chỗ ở tự nhận phòng, cần [hẹn điểm giao xe khi không có lễ tân]({{ '/blog/nhan-xe-may-tai-homestay-khong-le-tan/' | relative_url }}) nếu bạn đến trước giờ mở cửa và chưa vào được sảnh.
+
 ## Ưu tiên giao xe tận nơi cho khung sớm
 
 Với lịch trước bảy giờ sáng, gói giao xe tận nhà hoặc tận khách sạn thường là phương án nhanh nhất, vì bạn không tốn thời gian di chuyển tới điểm nhận lúc đường còn vắng. Kinh nghiệm quy trình giao tận nơi nằm trong bài [thuê xe máy Hà Nội giao tận nơi]({{ '/blog/thue-xe-may-ha-noi-giao-tan-noi/' | relative_url }}). Hỏi phụ phí giao khung sớm trước khi chốt, và chuẩn bị sẵn giấy tờ cùng cọc để ký ngay tại chỗ khi xe tới.

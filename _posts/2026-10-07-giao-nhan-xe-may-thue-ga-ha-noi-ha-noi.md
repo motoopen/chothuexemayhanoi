@@ -30,6 +30,8 @@ Khi đặt trước, hãy gửi số hiệu tàu, giờ đến dự kiến và g
 
 Ra khỏi ga, đọc tên đường trên biển gần nhất và gửi một ghim cố định. Nếu đã hẹn phía Lê Duẩn nhưng bạn ra lối khác, gọi lại để thống nhất ai sẽ di chuyển. Trang [tra nơi hẹn giao xe gần ga]({{ '/khu-vuc-phuc-vu.html' | relative_url }}) giúp bạn chuẩn bị thông tin, còn điểm dừng cụ thể cần được hai bên xác nhận.
 
+Nếu mang nhiều đồ, hãy [so phương án lấy xe gần ga và gần khách sạn]({{ '/blog/thue-xe-gan-khach-san-hay-gan-ga/' | relative_url }}) theo số lần bạn phải di chuyển cùng hành lý.
+
 ## Nhận tại điểm hẹn giữa phố
 
 Điểm hẹn hợp khách công tác hoặc khách đang di chuyển: hẹn tại một góc phố dễ tìm như gần đầu đường lớn hoặc trước một quán quen. Ưu điểm là không mất giờ đến cửa hàng, và có thể nhận lúc đang đi giữa chừng. Nhược điểm là không có bàn giao đầy đủ: mũ, pin hoặc xăng phải kiểm nhanh tại chỗ theo checklist trong bài checklist nhận xe máy điện hoặc bản dành cho nhóm xăng trong bài checklist nhận xe 50cc. Trời mưa gần thì cân phần giao xe đường ướt trong bài [thuê xe máy điện mùa mưa]({{ '/blog/thue-xe-may-dien-mua-mua/' | relative_url }}).

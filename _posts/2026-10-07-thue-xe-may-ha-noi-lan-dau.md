@@ -34,6 +34,8 @@ Một, xác định rõ nhu cầu: thời gian thuê tính theo giờ, ngày hay
 
 Nếu chưa biết chọn xe, hãy nói rõ bạn thường đi xe số hay tay ga và có cần chỗ để đồ dưới yên hay không. Dùng [mẫu hỏi xe theo ngày giờ]({{ '/dat-xe.html' | relative_url }}) để soạn lời nhắn rồi gửi qua Zalo. Khi nhận được câu trả lời, kiểm tra xem giờ trả đã được tính vào báo giá chưa.
 
+Nếu người đặt không phải người đến lấy xe, hãy [thống nhất ai cần có mặt khi nhận xe]({{ '/blog/dat-thue-xe-may-ho-nguoi-than/' | relative_url }}) trước khi gửi thông tin của người thân.
+
 ## Chốt giá, cọc và hợp đồng
 
 Năm, hỏi giá trọn gói cho đúng thời gian bạn thuê, kèm các phụ phí có thể phát sinh như giao xe tận nơi, trả trễ hay đổi xe giữa chừng. Sáu, làm rõ tiền cọc: số tiền, hình thức giữ, thời gian hoàn và điều kiện trừ. Bảy, đọc hợp đồng trước khi ký: thời gian thuê, điều khoản trách nhiệm khi hư hỏng, mức xăng giao và trả, và kênh hỗ trợ khi xe gặp sự cố. Tám, yêu cầu ghi rõ các vết xước sẵn có của xe vào biên bản bàn giao. Mọi thắc mắc về chính sách, kênh trả lời chính thức nằm ở trang [liên hệ]({{ '/lienhe.html' | relative_url }}).

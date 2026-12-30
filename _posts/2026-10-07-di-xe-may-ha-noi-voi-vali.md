@@ -44,7 +44,7 @@ Vali nhỏ giữa hai chân, không để trên yên sau không buộc, vì rơi
 
 ## Kiểm tra xe trước khi chở vali
 
-Tải nặng làm lộ phanh yếu, nên rà phanh trước sau và lốp kỹ theo checklist trong bài checklist 10 phút trước khi nhận xe, và chụp bốn góc xe theo thói quen trong bài chụp ảnh xe trước khi thuê. Đỗ xe có vali trên yên dễ bị nẫng, nên khi dừng ăn uống, mang vali theo hoặc khóa cốp, phần kinh nghiệm giữ đồ đã gợi ý trong bài [chi phí ăn khi thuê xe máy]({{ '/blog/chi-phi-an-khi-thue-xe-may/' | relative_url }}).
+Tải nặng làm lộ phanh yếu, nên rà phanh trước sau và lốp kỹ theo checklist trong bài checklist 10 phút trước khi nhận xe, và chụp bốn góc xe theo thói quen trong bài chụp ảnh xe trước khi thuê. Khi dừng ăn uống, mang vali theo hoặc gửi ở nơi có người trông. Nếu cần để hành lý tại khách sạn trước khi lấy xe, hãy [hẹn giờ nhận xe ở sảnh]({{ '/giao-xe-khach-san.html' | relative_url }}) sau khi đã gửi đồ.
 
 ## Gói thuê và giấy tờ
 
@@ -54,7 +54,7 @@ Hành trình vali thường là chuyển khách sạn hoặc ra ga, nên gói th
 
 Xe hỏng giữa chặng có vali thì ưu tiên giữ đồ, gọi nơi thuê theo trình tự trong bài xe thuê bị hỏng giữa đường, và không để vali trên xe không người trông. Phần chi phí sửa đã phân trong bài chi phí hư hỏng khi thuê xe máy, còn va chạm thì làm theo bài [xe thuê bị tai nạn phải làm gì]({{ '/blog/xe-thue-bi-tai-nan-phai-lam-gi/' | relative_url }}).
 
-Với khách ở khách sạn, hỏi lễ tân gửi vali sau khi trả phòng, hầu hết khách sạn Hà Nội giữ đồ miễn phí trong ngày, và như vậy buổi chiều đi xe nhẹ cuối cùng không phải vác hành lý, phần kinh nghiệm tận dụng dịch vụ xung quanh đã nêu trong bài [chi phí ăn khi thuê xe máy]({{ '/blog/chi-phi-an-khi-thue-xe-may/' | relative_url }}).
+Nếu muốn đi chơi thêm một buổi, hãy [sắp xếp hành lý sau khi trả phòng]({{ '/blog/thue-xe-sau-khi-tra-phong-ha-noi/' | relative_url }}) và hỏi lễ tân về phí giữ đồ, giờ lấy lại cùng giấy tờ cần xuất trình.
 
 Nếu chưa chắc nên chọn xe nào cho chặng có hành lý, phần [kinh nghiệm chọn và kiểm tra xe thuê]({{ '/kinhnghiem.html' | relative_url }}) gợi ý cách thử phanh và lốp trước khi chất đồ lên xe.
 

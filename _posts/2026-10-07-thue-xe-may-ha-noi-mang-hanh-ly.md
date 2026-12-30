@@ -34,6 +34,8 @@ Một túi đựng gậy golf hay thùng thiết bị dài khó xếp gọn ngay
 
 Nếu nơi ở chỉ nhận đồ từ đầu giờ chiều, hãy tính chi phí đưa cả người và hành lý về cùng một chuyến rồi [hẹn nhận xe sau khi vào phòng]({{ '/giao-xe-khach-san.html' | relative_url }}). Đi theo nhóm, có thể để một người lo thủ tục gửi đồ trong khi người đứng tên thuê ra gặp bên giao xe.
 
+Ở chiều về, hãy [bố trí chỗ gửi đồ sau khi trả phòng]({{ '/blog/thue-xe-sau-khi-tra-phong-ha-noi/' | relative_url }}) và hỏi giờ lấy lại muộn nhất trước khi quyết định giữ xe thêm buổi chiều.
+
 ## Nguyên tắc sắp xếp đồ trên xe
 
 Đặt nặng ở dưới, nhẹ ở trên, và luôn buộc chặt bằng dây đàn hồi có móc, không dùng túi nilon buộc hờ. Đồ giá trị như giấy tờ và điện thoại để trong túi đeo người, không để trong cốp hoặc túi treo ngoài. Túi hai bên hông phải cân đối khối lượng, vì lệch một bên làm xe khó giữ trên đường ướt. Kiểm tra lại các mối buộc sau mỗi lần dừng nghỉ, kể cả khung đầu tiên rời điểm nhận. Nếu phải treo túi phía trước, treo thấp và sát cảng, không để đong đưa che đèn hoặc cản thao tác tay lái giữa chặng đường đông.

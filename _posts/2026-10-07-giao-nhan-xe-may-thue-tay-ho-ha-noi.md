@@ -30,6 +30,8 @@ Nếu nơi lưu trú có một cổng nhìn ra hồ và một lối ra đường
 
 Khi [hỏi giao xe tại Tây Hồ]({{ '/khu-vuc-phuc-vu.html' | relative_url }}), ghi tên đường mà cổng mở ra và hướng rẽ đầu tiên từ đường lớn. Nếu nhận ở đầu ngõ, kiểm tra chỗ gửi qua đêm tại nơi ở trước khi quyết định đưa xe vào trong.
 
+Nếu chủ nhà chỉ gửi mã vào căn hộ, hãy [chọn điểm gặp bên ngoài homestay]({{ '/blog/nhan-xe-may-tai-homestay-khong-le-tan/' | relative_url }}) và gửi ảnh lối vào nhìn từ phía đường lớn.
+
 ## Nhận tại điểm hẹn giữa phố
 
 Điểm hẹn hợp khách công tác hoặc khách đang di chuyển: hẹn tại một góc phố dễ tìm như gần đầu đường lớn hoặc trước một quán quen ven đê. Ưu điểm là không mất giờ đến cửa hàng, và có thể nhận lúc đang đi giữa chừng. Nhược điểm là không có bàn giao đầy đủ: mũ, pin hoặc xăng phải kiểm nhanh tại chỗ theo checklist trong bài checklist nhận xe máy điện hoặc bản dành cho nhóm xăng trong bài [checklist nhận xe 50cc]({{ '/blog/checklist-nhan-xe-50cc/' | relative_url }}). Trời mưa gần thì cân phần giao xe đường ướt trong bài thuê xe máy điện mùa mưa.
