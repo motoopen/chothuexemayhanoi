@@ -26,6 +26,12 @@ Hoàng Mai là khu phía nam thành phố với nhiều khu đô thị mới, v�
 
 Nhận tại khách sạn tiện cho khách du lịch hoặc khách thăm người thân ở gần các phố Định Công, Linh Đàm hoặc Đại Kim: xe giao tận sảnh, ký giấy tờ tại quầy lễ tân, khỏi tìm đường trong khu nhiều ngách nhỏ. Phù hợp khi bạn mới đến và ngày đầu còn bận việc. Hỏi khách sạn hoặc chủ nhà trước về chỗ đỗ xe qua đêm, vì nhiều nhà trong khu chỉ có vỉa hè chật. Nếu không có chỗ để an toàn, cân nhận tại cửa hàng gần rồi tự tìm chỗ đỗ.
 
+## Nhận xe trong ngõ ở Hoàng Mai khi biển số nhà khó thấy
+
+Nếu địa chỉ có nhiều ngách, hãy gửi một chỉ dẫn ngắn bắt đầu từ đường lớn. Ví dụ “Từ đầu ngõ, đi qua hiệu thuốc rồi rẽ phải ở ngách đầu tiên. Mình đợi ở cổng màu xanh ngay sau chỗ rẽ.” Chỉ dùng những mốc bạn vừa nhìn thấy và có thể nhận ra vào giờ hẹn.
+
+Trời tối, một biển hiệu đã tắt đèn sẽ khó tìm hơn biển số ngõ. Bạn có thể [kiểm tra khả năng giao đến Hoàng Mai]({{ '/khu-vuc-phuc-vu.html' | relative_url }}) và hỏi phương án gặp ở đầu ngõ nếu bên trong thiếu chỗ quay xe.
+
 ## Nhận tại điểm hẹn giữa phố
 
 Điểm hẹn hợp khách công tác hoặc khách đang di chuyển: hẹn tại một góc phố dễ tìm như gần đầu đường lớn hoặc trước một quán quen. Ưu điểm là không mất giờ đến cửa hàng, và có thể nhận lúc đang đi giữa chừng. Nhược điểm là không có bàn giao đầy đủ: mũ, pin hoặc xăng phải kiểm nhanh tại chỗ theo checklist trong bài checklist nhận xe máy điện hoặc bản dành cho nhóm xăng trong bài [checklist nhận xe 50cc]({{ '/blog/checklist-nhan-xe-50cc/' | relative_url }}). Trời mưa gần thì cân phần giao xe đường ướt trong bài thuê xe máy điện mùa mưa.

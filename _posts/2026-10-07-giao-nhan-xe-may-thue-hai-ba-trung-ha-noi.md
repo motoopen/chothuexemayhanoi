@@ -24,6 +24,12 @@ Hai Bà Trưng là khu gần ga và nhiều trường đại học, và bạn c�
 
 Nhận tại khách sạn tiện cho khách du lịch ở gần các phố Bạch Mai, Đại Cổ Việt hoặc phố Huế: xe giao tận sảnh, ký giấy tờ tại quầy lễ tân, khỏi tìm đường trong khu nhiều đoạn một chiều. Phù hợp khi bạn mới đến và ngày đầu còn bận tham quan hoặc dự việc. Hỏi khách sạn trước về chỗ đỗ xe qua đêm, vì nhiều khách sạn trong khu chỉ có vỉa hè chật. Nếu không có chỗ để an toàn, cân nhận tại cửa hàng gần rồi tự tìm chỗ đỗ.
 
+## Sảnh chỉ cho đón khách thì kiểm tra xe ở đâu?
+
+Khi ở một tòa nhà trên phố Bà Triệu, Hai Bà Trưng, bạn có thể hỏi lễ tân “Mình cần vài phút xem xe, chụp hiện trạng và đọc giấy bàn giao. Có vị trí nào dành cho việc này gần sảnh không?” Một khoảng trống sát cửa xoay chưa chắc là chỗ được phép dừng lâu.
+
+Nếu được chỉ sang lối phụ, hãy gửi ghim lối đó và mô tả cách đi từ biển tên tòa nhà. Khi [đối chiếu khu vực giao xe]({{ '/khu-vuc-phuc-vu.html' | relative_url }}), nhắc cả giờ trả dự kiến. Điểm thuận tiện lúc nhận có thể đóng sau giờ làm việc.
+
 ## Nhận tại điểm hẹn giữa phố
 
 Điểm hẹn hợp khách công tác hoặc khách đang di chuyển giữa các quận: hẹn tại một góc phố dễ tìm như gần đầu tuyến lớn hoặc trước một quán quen. Ưu điểm là không mất giờ đến cửa hàng, và có thể nhận lúc đang đi giữa chừng. Nhược điểm là không có bàn giao đầy đủ: mũ, pin hoặc xăng phải kiểm nhanh tại chỗ theo checklist trong bài checklist nhận xe máy điện hoặc bản dành cho nhóm xăng trong bài checklist nhận xe 50cc. Trời mưa gần thì cân phần giao xe đường ướt trong bài [thuê xe máy điện mùa mưa]({{ '/blog/thue-xe-may-dien-mua-mua/' | relative_url }}).

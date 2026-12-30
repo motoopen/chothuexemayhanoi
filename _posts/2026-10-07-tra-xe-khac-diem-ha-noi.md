@@ -26,6 +26,12 @@ Trả xe ở điểm khác với nơi nhận là dịch vụ tiện cho hành tr
 
 Không phải địa chỉ nào cũng nhận được xe trả, nên hỏi trước danh sách điểm hoặc khu vực nhận xe về, và chọn điểm gần nhất với cuối hành trình của bạn. Hỏi khung giờ mở cửa của điểm trả, vì trưa nghỉ hoặc tối đóng sẽ buộc bạn đổi kế hoạch. Chốt cụ thể qua trang [liên hệ]({{ '/lienhe.html' | relative_url }}) với ngày giờ dự kiến.
 
+## Viết hai dòng riêng cho hai điểm bàn giao
+
+Dòng nhận có thể ghi “10 giờ thứ Bảy, nhận ở cửa hàng 114 Nguyễn Văn Cừ”. Dòng trả ghi “16 giờ Chủ nhật, muốn trả tại khách sạn ở Tây Hồ, cửa vào phía đường…”. Điền số nhà và gửi ghim riêng cho khách sạn. Đề nghị cửa hàng trả lời rõ có người đến lấy xe ở điểm thứ hai hay không.
+
+Hãy [đối chiếu cả hai khu vực]({{ '/khu-vuc-phuc-vu.html' | relative_url }}) trước khi sắp lịch đi tiếp. Nếu có thay đổi, lưu tin nhắn ghi giờ hẹn mới, phí thu xe và người nhận. Đừng tự để chìa khóa ở quầy lễ tân khi chưa có thỏa thuận.
+
 ## Hỏi phí chặng chuyển và cách tính
 
 Trả khác điểm thường có phí chặng chuyển, tính theo khoảng cách giữa hai điểm hoặc theo mức cố định từng tuyến. Hỏi mức cụ thể cho tuyến của bạn, kể cả phụ phí nếu khung trả rơi ngoài giờ mở cửa. So phí này với chi phí tự chạy vòng về điểm gốc: với hành trình dài, phí chuyển thường rẻ hơn nhiều lần chạy ngược, nhưng với chặng ngắn, tự về có khi gọn hơn. Mức giá gói thuê nằm ở trang [bảng giá]({{ '/banggia.html' | relative_url }}).

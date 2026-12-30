@@ -24,6 +24,12 @@ Ga Hà Nội là khu đầu mối giao thông đông đúc với nhiều khách 
 
 Nhận tại khách sạn tiện cho khách du lịch vừa xuống tàu, ở gần các phố Trần Quý Cáp, Nguyễn Khuyến hoặc Lê Duẩn: xe giao tận sảnh, ký giấy tờ tại quầy lễ tân, khỏi tìm đường trong khu nhiều đoạn một chiều. Phù hợp khi bạn mới đến và ngày đầu còn bận việc. Hỏi khách sạn trước về chỗ đỗ xe qua đêm, vì nhiều khách sạn trong khu chỉ có vỉa hè chật. Nếu không có chỗ để an toàn, cân nhận tại cửa hàng gần rồi tự tìm chỗ đỗ.
 
+## Xuống tàu rồi mới biết mình ra cổng nào
+
+Khi đặt trước, hãy gửi số hiệu tàu, giờ đến dự kiến và giờ bạn muốn gặp. Để riêng tên cổng cho tới khi biết lối ra thực tế. Đi cùng gia đình, hãy hẹn nhau tại một biển tên dễ thấy và kiểm đủ hành lý trước khi báo đã sẵn sàng nhận xe.
+
+Ra khỏi ga, đọc tên đường trên biển gần nhất và gửi một ghim cố định. Nếu đã hẹn phía Lê Duẩn nhưng bạn ra lối khác, gọi lại để thống nhất ai sẽ di chuyển. Trang [tra nơi hẹn giao xe gần ga]({{ '/khu-vuc-phuc-vu.html' | relative_url }}) giúp bạn chuẩn bị thông tin, còn điểm dừng cụ thể cần được hai bên xác nhận.
+
 ## Nhận tại điểm hẹn giữa phố
 
 Điểm hẹn hợp khách công tác hoặc khách đang di chuyển: hẹn tại một góc phố dễ tìm như gần đầu đường lớn hoặc trước một quán quen. Ưu điểm là không mất giờ đến cửa hàng, và có thể nhận lúc đang đi giữa chừng. Nhược điểm là không có bàn giao đầy đủ: mũ, pin hoặc xăng phải kiểm nhanh tại chỗ theo checklist trong bài checklist nhận xe máy điện hoặc bản dành cho nhóm xăng trong bài checklist nhận xe 50cc. Trời mưa gần thì cân phần giao xe đường ướt trong bài [thuê xe máy điện mùa mưa]({{ '/blog/thue-xe-may-dien-mua-mua/' | relative_url }}).

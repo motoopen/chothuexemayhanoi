@@ -24,6 +24,12 @@ Tây Hồ là khu quanh hồ với nhiều khách sạn view hồ và đường 
 
 Nhận tại khách sạn tiện cho khách du lịch ở quanh đường Xuân La, Quảng An hoặc Lạc Long Quân ven hồ: xe giao tận sảnh, ký giấy tờ tại quầy lễ tân, khỏi tìm đường trong khu nhiều ngõ nhỏ. Phù hợp khi bạn mới đến và ngày đầu còn bận ngắm hồ hoặc dự việc. Hỏi khách sạn trước về chỗ đỗ xe qua đêm, vì nhiều khách sạn trong khu nằm trong ngõ chỉ có vỉa hè chật. Nếu không có chỗ để an toàn, cân nhận tại cửa hàng gần rồi tự tìm chỗ đỗ.
 
+## Chọn lối ra khi ở trong ngõ ven Hồ Tây
+
+Nếu nơi lưu trú có một cổng nhìn ra hồ và một lối ra đường lớn, hãy thử đi bộ từ sảnh ra cả hai trước khi gửi ghim. Lối gần phòng nhất có thể có bậc thang hoặc cổng khóa vào giờ trả xe. Hỏi chủ nhà lối nào mở được cả sáng sớm lẫn buổi tối.
+
+Khi [hỏi giao xe tại Tây Hồ]({{ '/khu-vuc-phuc-vu.html' | relative_url }}), ghi tên đường mà cổng mở ra và hướng rẽ đầu tiên từ đường lớn. Nếu nhận ở đầu ngõ, kiểm tra chỗ gửi qua đêm tại nơi ở trước khi quyết định đưa xe vào trong.
+
 ## Nhận tại điểm hẹn giữa phố
 
 Điểm hẹn hợp khách công tác hoặc khách đang di chuyển: hẹn tại một góc phố dễ tìm như gần đầu đường lớn hoặc trước một quán quen ven đê. Ưu điểm là không mất giờ đến cửa hàng, và có thể nhận lúc đang đi giữa chừng. Nhược điểm là không có bàn giao đầy đủ: mũ, pin hoặc xăng phải kiểm nhanh tại chỗ theo checklist trong bài checklist nhận xe máy điện hoặc bản dành cho nhóm xăng trong bài [checklist nhận xe 50cc]({{ '/blog/checklist-nhan-xe-50cc/' | relative_url }}). Trời mưa gần thì cân phần giao xe đường ướt trong bài thuê xe máy điện mùa mưa.

@@ -24,6 +24,12 @@ Giáp Bát là khu phía nam gần bến xe lớn với nhiều đường trục
 
 Nhận tại khách sạn tiện cho khách du lịch hoặc khách công tác ở gần các phố Giải Phóng, Bạch Đằng hoặc khu gần bến xe: xe giao tận sảnh, ký giấy tờ tại quầy lễ tân, khỏi tìm đường trong khu nhiều đoạn một chiều. Phù hợp khi bạn mới đến và ngày đầu còn bận việc. Hỏi khách sạn trước về chỗ đỗ xe qua đêm, vì nhiều khách sạn trong khu chỉ có vỉa hè chật. Nếu không có chỗ để an toàn, cân nhận tại cửa hàng gần rồi tự tìm chỗ đỗ.
 
+## Hẹn ngoài bến Giáp Bát khi chưa rõ giờ xuống xe
+
+Đừng mặc định có quầy Motoopen trong bến. Khi xe khách sắp tới, hỏi phụ xe bạn sẽ lấy hành lý ở đâu và đi bộ ra cổng nào. Sau khi nhận đồ, chọn một mốc cố định bên ngoài bến, chẳng hạn biển số nhà có khoảng sân được phép dừng xe.
+
+Gửi câu hỏi “Tôi sẽ ra cổng này sau khi lấy đồ, bên mình có thể gặp gần đây không? Nếu phải đổi chỗ thì tôi cần đi bộ bao xa?” Bạn có thể [tra khu vực hẹn nhận xe]({{ '/khu-vuc-phuc-vu.html' | relative_url }}) trước khi đi để chuẩn bị thêm phương án về nơi ở rồi mới lấy xe.
+
 ## Nhận tại điểm hẹn giữa phố
 
 Điểm hẹn hợp khách công tác hoặc khách đang di chuyển: hẹn tại một góc phố dễ tìm như gần đầu đường lớn hoặc trước một quán quen. Ưu điểm là không mất giờ đến cửa hàng, và có thể nhận lúc đang đi giữa chừng. Nhược điểm là không có bàn giao đầy đủ: mũ, pin hoặc xăng phải kiểm nhanh tại chỗ theo checklist trong bài checklist nhận xe máy điện hoặc bản dành cho nhóm xăng trong bài checklist nhận xe 50cc. Trời mưa gần thì cân phần giao xe đường ướt trong bài [thuê xe máy điện mùa mưa]({{ '/blog/thue-xe-may-dien-mua-mua/' | relative_url }}).
