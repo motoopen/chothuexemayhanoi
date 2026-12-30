@@ -102,7 +102,9 @@
         const h2s = Array.from(document.querySelectorAll('main h2, .mapp-card .sx-head, .mapp-card .sx-rev h2'));
         tocList.innerHTML = h2s.map((h, i) => {
           if (!h.id) {
-            h.id = 'h2-toc-' + (i + 1);
+            // Preserve the original fragment URLs after moving fleet & fares first.
+            const originalOrder = [4, 5, 6, 7, 1, 2, 3];
+            h.id = 'h2-toc-' + (originalOrder[i] || i + 1);
           } 
           return `<a href="#${h.id}">${h.textContent.trim()}</a>`;
         }).join('');
@@ -111,10 +113,25 @@
         });
       }
       buildTOC();
+      function showChapter() {
+        let target = document.getElementById(location.hash.slice(1));
+        const chapter = target?.closest('.lb-chapter');
+        if (!chapter || chapter.open) return;
+        chapter.open = true;
+        requestAnimationFrame(() => target.scrollIntoView({block: 'start'}));
+      }
+      showChapter();
+      window.addEventListener('hashchange', showChapter);
+      tocList.addEventListener('click', e => {
+        const id = e.target.closest('a')?.hash.slice(1);
+        const chapter = id && document.getElementById(id)?.closest('.lb-chapter');
+        if (chapter) chapter.open = true;
+      });
       tocFab.addEventListener('click', (e) => {
         e.stopPropagation();
         const isOpen = tocDrawer.classList.toggle('open');
         tocFab.setAttribute('aria-expanded', String(isOpen));
+        if (isOpen) tocList.querySelector('a')?.focus({preventScroll:true});
       });
       document.addEventListener('click', (e) => {
         if (!tocDrawer.contains(e.target) && e.target !== tocFab) {
@@ -124,13 +141,14 @@
       });
       document.addEventListener('keydown', (e) => {
         if (e.key === 'Escape') {
+          if (tocDrawer.classList.contains('open')) tocFab.focus();
           tocDrawer.classList.remove('open');
           tocFab.setAttribute('aria-expanded', 'false');
         }
       });
 
       /* ===== FAQ polish ===== */
-      const faqs = document.querySelectorAll('.faq, .mapp-card'); 
+      const faqs = document.querySelectorAll('.faq, .seoo-faq'); 
       faqs.forEach(faqContainer => {
         if (faqContainer) {
           faqContainer.addEventListener('toggle', (e) => {

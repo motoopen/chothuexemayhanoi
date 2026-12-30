@@ -83,6 +83,29 @@
     });
   }
 
+  // Close the focused dropdown without moving a keyboard user back to the top.
+  document.querySelectorAll('.topbar .nav-dropdown').forEach(function (group) {
+    var trigger = group.querySelector('.dropdown-toggle');
+    if (!trigger) return;
+    function sync() {
+      trigger.setAttribute('aria-expanded', String(group.classList.contains('open')));
+    }
+    new MutationObserver(sync).observe(group, { attributes:true, attributeFilter:['class'] });
+    group.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') {
+        group.classList.remove('open');
+        trigger.focus();
+      }
+    });
+    group.addEventListener('focusout', function (e) {
+      if (e.relatedTarget && !group.contains(e.relatedTarget)) group.classList.remove('open');
+    });
+  });
+  var current = location.pathname.replace(/index\.html$/, '');
+  document.querySelectorAll('.topbar .nav-links a, .drawer a').forEach(function (link) {
+    if (link.pathname === current && link.origin === location.origin)
+      link.setAttribute('aria-current', 'page');
+  });
   bindDrawerToggles();
   bindStandaloneTaxonomyDropdown();
   enhanceDrawer();

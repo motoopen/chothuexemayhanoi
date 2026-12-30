@@ -1,51 +1,59 @@
-    (function() {
-      const card = document.querySelector('.hero-mini .card');
-      if (!card) return;
-      if (!('IntersectionObserver' in window)) {
-        card.classList.add('in');
-      } else {
-        const io = new IntersectionObserver((es) => {
-          es.forEach(e => {
-            if (e.isIntersecting) {
-              e.target.classList.add('in');
-              io.unobserve(e.target);
-            }
-          });
-        }, {
-          threshold: .15
-        });
-        io.observe(card);
-      }
+// Share the rate and the call intent. The starting monthly quote is in the HTML.
+(() => {
+  const picker = document.querySelector('.lb-picker');
+  if (!picker) return;
+  const rates = {
+    day: ['150–200k/ngày', 'theo ngày'],
+    week: ['600–1.000k/tuần', 'theo tuần'],
+    month: ['1–2 triệu/tháng', 'theo tháng']
+  };
+  const amount = document.getElementById('hminiPrice');
+  const label = document.getElementById('hminiCtaLabel');
+  const options = [...picker.querySelectorAll('button')];
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+  options.forEach((option, i) => {
+    option.addEventListener('click', () => {
+      if (option.getAttribute('aria-pressed') === 'true') return;
+      options.forEach(button => button.setAttribute('aria-pressed', String(button === option)));
+      [amount.textContent, label.textContent] = rates[option.dataset.plan];
+      if (!reduce.matches) amount.animate?.(
+        [{opacity:.65, transform:'translateY(4px)'}, {opacity:1, transform:'none'}],
+        {duration:240, easing:'cubic-bezier(.2,.7,.2,1)'}
+      );
+    });
+    option.addEventListener('keydown', e => {
+      if (!['ArrowLeft','ArrowRight'].includes(e.key)) return;
+      e.preventDefault();
+      const next = options[(i + (e.key === 'ArrowLeft' ? -1 : 1) + options.length) % options.length];
+      next.focus();
+      next.click();
+    });
+  });
 
-      const map = {
-        day: {
-          price: '150–200k/ngày',
-          cta: 'theo ngày'
-        },
-        week: {
-          price: '600–1.000k/tuần',
-          cta: 'theo tuần'
-        },
-        month: {
-          price: '1–2 triệu/tháng',
-          cta: 'theo tháng'
-        }
-      };
-      const priceEl = document.getElementById('hminiPrice');
-      const ctaEl = document.getElementById('hminiCtaLabel');
-      const buttons = document.querySelectorAll('.hmini-toggle button');
-
-      buttons.forEach(btn => {
-        btn.addEventListener('click', () => {
-          buttons.forEach(b => {
-            b.classList.remove('active');
-            b.setAttribute('aria-selected', 'false');
-          });
-          btn.classList.add('active');
-          btn.setAttribute('aria-selected', 'true');
-          const plan = btn.getAttribute('data-plan');
-          if (priceEl) priceEl.textContent = map[plan].price;
-          if (ctaEl) ctaEl.textContent = map[plan].cta;
-        });
-      });
-    })();
+  const rail = document.getElementById('lb-fleet');
+  const controls = document.querySelector('.lb-switch');
+  if (!rail || !controls) return;
+  const [back, forward] = controls.querySelectorAll('button');
+  const cards = [...rail.children];
+  function update() {
+    const end = rail.scrollWidth - rail.clientWidth;
+    controls.hidden = end < 2;
+    back.setAttribute('aria-disabled', String(rail.scrollLeft < 2));
+    forward.setAttribute('aria-disabled', String(rail.scrollLeft >= end - 2));
+  }
+  function move(dir) {
+    const delta = cards[1].offsetLeft - cards[0].offsetLeft;
+    rail.scrollBy({left: delta * dir, behavior: reduce.matches ? 'instant' : 'smooth'});
+  }
+  back.addEventListener('click', () => move(-1));
+  forward.addEventListener('click', () => move(1));
+  rail.addEventListener('keydown', e => {
+    if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+    e.preventDefault();
+    move(e.key === 'ArrowRight' ? 1 : -1);
+  });
+  rail.addEventListener('scroll', update, {passive:true});
+  if ('ResizeObserver' in window) new ResizeObserver(update).observe(rail);
+  else window.addEventListener('resize', update);
+  update();
+})();
