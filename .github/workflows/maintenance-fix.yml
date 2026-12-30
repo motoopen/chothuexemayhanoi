@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       confirm:
-        description: 'Type PROPOSE for an allowlisted draft PR'
+        description: 'Type PROPOSE to run the configured Level 1 policy'
         required: true
         type: string
 permissions: {}
@@ -60,6 +60,7 @@ jobs:
     timeout-minutes: 35
     outputs:
       digest: ${{ steps.prepare.outputs.digest }}
+      auto_merge: ${{ steps.prepare.outputs.auto_merge }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -97,6 +98,9 @@ jobs:
           retention-days: 14
   propose:
     needs: verify
+    outputs:
+      merged: ${{ steps.publish.outputs.merged }}
+      head: ${{ steps.publish.outputs.head }}
     if: >-
       needs.verify.outputs.digest != '' &&
       (vars.MAINTENANCE_FIX == '' || vars.MAINTENANCE_FIX == 'approved') &&
@@ -128,30 +132,103 @@ jobs:
           git diff --cached --check
           git diff --cached --name-only | awk '!/^([a-z0-9-]+\.html|sitemap\.xml)$/ || /^(index|404)\.html$/ {exit 1} END {if(NR<1||NR>3)exit 1}'
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Maintenance proposal from $GITHUB_SHA"
-      - name: Create separate draft only
+      - name: Publish verified PR and merge only if clean
+        id: publish
         env:
           GH_TOKEN: ${{ github.token }}
           DIGEST: ${{ needs.verify.outputs.digest }}
+          AUTO_MERGE: ${{ needs.verify.outputs.auto_merge == 'true' && (vars.MAINTENANCE_AUTO_MERGE == '' || vars.MAINTENANCE_AUTO_MERGE == 'on') }}
+        run: python3 -I scripts/maintenance/publish.py
+
+  postcheck:
+    needs: propose
+    if: needs.propose.outputs.merged != ''
+    permissions:
+      contents: read
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    outputs:
+      regression: ${{ steps.qa.outputs.regression }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.propose.outputs.merged }}
+          fetch-depth: 2
+          persist-credentials: false
+      - name: Confirm both parents and tree
+        env:
+          HEAD_SHA: ${{ needs.propose.outputs.head }}
         run: |
           set -euo pipefail
-          test "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)" = "$GITHUB_SHA"
-          branch="maintenance/verified-$DIGEST"
-          existing=$(gh pr list --base main --state open --json headRefName,url --jq '.[] | select(.headRefName | startswith("maintenance/verified-")) | .url')
-          if [[ -n "$existing" ]]; then
-            echo "Already pending review: $existing" >> "$GITHUB_STEP_SUMMARY"
-            exit 0
+          test "$(git rev-parse HEAD^1)" = "$GITHUB_SHA"
+          test "$(git rev-parse HEAD^2)" = "$HEAD_SHA"
+          test "$(git rev-parse HEAD^{tree})" = "$(git rev-parse HEAD^2^{tree})"
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.3'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          gem install jekyll:3.10.0 kramdown-parser-gfm:1.1.0 --no-document
+          python -m pip install -r scripts/maintenance/requirements.txt
+      - id: qa
+        run: |
+          set -euo pipefail
+          if ! bash scripts/run_qa.sh "$RUNNER_TEMP/site" || ! python -B scripts/maintenance/run.py seo --site "$RUNNER_TEMP/site" --out "$RUNNER_TEMP/qa"; then
+            echo "regression=true" >> "$GITHUB_OUTPUT"
+            exit 1
           fi
+
+  rollback:
+    needs: [propose, postcheck]
+    if: >-
+      failure() && needs.postcheck.outputs.regression == 'true' &&
+      (vars.MAINTENANCE_KILL == '' || vars.MAINTENANCE_KILL == 'off') &&
+      (vars.MAINTENANCE_FIX == '' || vars.MAINTENANCE_FIX == 'approved')
+    permissions:
+      contents: write
+      pull-requests: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.propose.outputs.merged }}
+          fetch-depth: 2
+          persist-credentials: false
+      - name: Draft revert of this run only
+        env:
+          MERGED: ${{ needs.propose.outputs.merged }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$MERGED"
+          test "$(git rev-parse HEAD^1)" = "$GITHUB_SHA"
+          test "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)" = "$MERGED"
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' revert -m 1 --no-edit "$MERGED"
+          test "$(git rev-parse HEAD^{tree})" = "$(git rev-parse "$GITHUB_SHA^{tree}")"
+          branch="maintenance/rollback-$MERGED"
           gh auth setup-git
-          remote=$(git ls-remote origin "refs/heads/$branch")
-          if [[ -z "$remote" ]]; then
-            git push origin "HEAD:refs/heads/$branch"
-          else
-            git fetch origin "refs/heads/$branch"
-            test "$(git rev-parse FETCH_HEAD^)" = "$GITHUB_SHA"
-            test "$(git rev-parse FETCH_HEAD^{tree})" = "$(git rev-parse HEAD^{tree})"
-            previous=$(gh pr list --base main --head "$branch" --state all --json number --jq 'length')
-            if [[ "$previous" != 0 ]]; then exit 0; fi
+          git push origin "HEAD:refs/heads/$branch"
+          gh pr create --draft --head "$branch" --base main --title "Review revert $MERGED" --body "Post-merge QA failed. Verify cause and retest before merging."
+
+  pages:
+    needs: [propose, postcheck]
+    if: needs.propose.outputs.merged != '' && needs.postcheck.result == 'success'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+    timeout-minutes: 3
+    steps:
+      - name: Request existing branch-based Pages build after bot merge
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MERGED: ${{ needs.propose.outputs.merged }}
+        run: |
+          set -euo pipefail
+          test "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)" = "$MERGED"
+          if [[ "$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq .build_type)" == legacy ]]; then
+            gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
           fi
-          echo "Verified branch: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/compare/main...$branch" >> "$GITHUB_STEP_SUMMARY"
-          gh pr create --draft --base main --head "$branch" --title "Verified maintenance proposal $GITHUB_RUN_ID" \
-            --body "Base $GITHUB_SHA. Review diff, schema lock, regression artifacts and rerun required checks before any merge."

@@ -1,0 +1,134 @@
+[
+  {
+    "from": "https://motoopen.github.io/chothuexemayhanoi/blog/automatic-vs-semi-automatic-scooter-hanoi/",
+    "to": "https://motoopen.github.io/chothuexemayhanoi/huongdan.html",
+    "hub": "kinh-nghiem",
+    "reason": "missing pillar_url"
+  },
+  {
+    "from": "https://motoopen.github.io/chothuexemayhanoi/blog/automatic-vs-semi-automatic-scooter-hanoi/",
+    "to": "https://motoopen.github.io/chothuexemayhanoi/blog/danh-muc/huong-dan/an-toan-su-co/",
+    "hub": "kinh-nghiem",
+    "reason": "missing silo_url"
+  },
+  {
+    "from": "https://motoopen.github.io/chothuexemayhanoi/blog/bang-doi-chieu-tra-xe-may-du-an/",
+    "to": "https://motoopen.github.io/chothuexemayhanoi/blog/danh-muc/huong-dan/thu-tuc-phap-ly/",
+    "hub": "thu-tuc-hop-dong",
+    "reason": "missing silo_url"
+  },
+  {
+    "from": "https://motoopen.github.io/chothuexemayhanoi/blog/chia-tien-thue-xe-may-theo-nhom/",
+    "to": "https://motoopen.github.io/chothuexemayhanoi/blog/danh-muc/kinh-nghiem/hanh-trinh/",
+    "hub": "hanh-trinh",
+    "reason": "missing silo_url"
+  },
+  {
+    "from": "https://motoopen.github.io/chothuexemayhanoi/blog/chon-xe-thue-khoa-smartkey-hay-khoa-co/",
+    "to": "https://motoopen.github.io/chothuexemayhanoi/blog/danh-muc/huong-dan/an-toan-su-co/",
+    "hub": "kinh-nghiem",
+    "reason": "missing silo_url"
+  },
+  {
+    "from": "https://motoopen.github.io/chothuexemayhanoi/blog/dat-thue-xe-may-ho-nguoi-than/",
+    "to": "https://motoopen.github.io/chothuexemayhanoi/blog/danh-muc/thue-xe/bat-dau-thue/",
+    "hub": "dat-xe-ngan-ngay",
+    "reason": "missing silo_url"
+  },
+  {
+    "from": "https://motoopen.github.io/chothuexemayhanoi/blog/doi-mau-xe-da-dat-truoc-khi-nhan/",
+    "to": "https://motoopen.github.io/chothuexemayhanoi/blog/danh-muc/thue-xe/bat-dau-thue/",
+    "hub": "dat-xe-ngan-ngay",
+    "reason": "missing silo_url"
+  },
+  {
+    "from": "https://motoopen.github.io/chothuexemayhanoi/blog/gia-han-doi-xe-may-theo-tien-do-du-an/",
+    "to": "https://motoopen.github.io/chothuexemayhanoi/blog/danh-muc/thue-xe/bat-dau-thue/",
+    "hub": "di-lam-dai-han",
+    "reason": "missing silo_url"
+  },
+  {
+    "from": "https://motoopen.github.io/chothuexemayhanoi/blog/giao-xe-may-thue-tai-chung-cu-ha-noi/",
+    "to": "https://motoopen.github.io/chothuexemayhanoi/blog/danh-muc/khu-vuc/ha-noi-theo-khu-vuc/",
+    "hub": "khu-vuc",
+    "reason": "missing silo_url"
+  },
+  {
+    "from": "https://motoopen.github.io/chothuexemayhanoi/blog/kiem-tra-noi-dat-xe-may-online/",
+    "to": "https://motoopen.github.io/chothuexemayhanoi/blog/danh-muc/thue-xe/bat-dau-thue/",
+    "hub": "dat-xe-ngan-ngay",
+    "reason": "missing silo_url"
+  },
+  {
+    "from": "https://motoopen.github.io/chothuexemayhanoi/blog/mau-yeu-cau-bao-gia-thue-xe-may-cong-ty/",
+    "to": "https://motoopen.github.io/chothuexemayhanoi/blog/danh-muc/thue-xe/bat-dau-thue/",
+    "hub": "di-lam-dai-han",
+    "reason": "missing silo_url"
+  },
+  {
+    "from": "https://motoopen.github.io/chothuexemayhanoi/blog/monthly-scooter-rental-hanoi-for-expats/",
+    "to": "https://motoopen.github.io/chothuexemayhanoi/blog/danh-muc/thue-xe/gia-thoi-gian/",
+    "hub": "thue-xe-thang",
+    "reason": "missing silo_url"
+  },
+  {
+    "from": "https://motoopen.github.io/chothuexemayhanoi/blog/nhan-xe-may-tai-homestay-khong-le-tan/",
+    "to": "https://motoopen.github.io/chothuexemayhanoi/blog/danh-muc/khu-vuc/ha-noi-theo-khu-vuc/",
+    "hub": "khu-vuc",
+    "reason": "missing silo_url"
+  },
+  {
+    "from": "https://motoopen.github.io/chothuexemayhanoi/blog/nhom-4-nguoi-thue-xe-may-hay-o-to-ha-noi/",
+    "to": "https://motoopen.github.io/chothuexemayhanoi/blog/danh-muc/kinh-nghiem/hanh-trinh/",
+    "hub": "hanh-trinh",
+    "reason": "missing silo_url"
+  },
+  {
+    "from": "https://motoopen.github.io/chothuexemayhanoi/blog/noi-bai-airport-to-hanoi-motorbike-pickup/",
+    "to": "https://motoopen.github.io/chothuexemayhanoi/lienhe.html",
+    "hub": "khu-vuc",
+    "reason": "missing pillar_url"
+  },
+  {
+    "from": "https://motoopen.github.io/chothuexemayhanoi/blog/noi-bai-airport-to-hanoi-motorbike-pickup/",
+    "to": "https://motoopen.github.io/chothuexemayhanoi/blog/danh-muc/khu-vuc/ha-noi-theo-khu-vuc/",
+    "hub": "khu-vuc",
+    "reason": "missing silo_url"
+  },
+  {
+    "from": "https://motoopen.github.io/chothuexemayhanoi/blog/phan-xe-may-cho-doan-nhieu-trinh-do/",
+    "to": "https://motoopen.github.io/chothuexemayhanoi/blog/danh-muc/kinh-nghiem/hanh-trinh/",
+    "hub": "hanh-trinh",
+    "reason": "missing silo_url"
+  },
+  {
+    "from": "https://motoopen.github.io/chothuexemayhanoi/blog/thue-nhieu-xe-may-giao-theo-dot/",
+    "to": "https://motoopen.github.io/chothuexemayhanoi/blog/danh-muc/kinh-nghiem/hanh-trinh/",
+    "hub": "hanh-trinh",
+    "reason": "missing silo_url"
+  },
+  {
+    "from": "https://motoopen.github.io/chothuexemayhanoi/blog/thue-xe-may-di-thuc-tap-10-ngay-lam-viec/",
+    "to": "https://motoopen.github.io/chothuexemayhanoi/blog/danh-muc/thue-xe/bat-dau-thue/",
+    "hub": "sinh-vien",
+    "reason": "missing silo_url"
+  },
+  {
+    "from": "https://motoopen.github.io/chothuexemayhanoi/blog/thue-xe-may-nhom-di-ngoai-thanh-ha-noi/",
+    "to": "https://motoopen.github.io/chothuexemayhanoi/blog/danh-muc/kinh-nghiem/hanh-trinh/",
+    "hub": "hanh-trinh",
+    "reason": "missing silo_url"
+  },
+  {
+    "from": "https://motoopen.github.io/chothuexemayhanoi/blog/thue-xe-sau-khi-tra-phong-ha-noi/",
+    "to": "https://motoopen.github.io/chothuexemayhanoi/blog/danh-muc/kinh-nghiem/hanh-trinh/",
+    "hub": "hanh-trinh",
+    "reason": "missing silo_url"
+  },
+  {
+    "from": "https://motoopen.github.io/chothuexemayhanoi/blog/tinh-so-xe-may-thue-theo-ca/",
+    "to": "https://motoopen.github.io/chothuexemayhanoi/blog/danh-muc/thue-xe/bat-dau-thue/",
+    "hub": "di-lam-dai-han",
+    "reason": "missing silo_url"
+  }
+]

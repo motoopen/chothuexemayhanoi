@@ -8,6 +8,7 @@ import subprocess
 from html.parser import HTMLParser
 from pathlib import Path
 
+from guardrails import homepage, schema_paths
 from report import BASE, CFG, ROOT, Report
 from run import regression
 from scan import PREFIX, scan
@@ -105,7 +106,9 @@ def plan(root, site, report, policy):
             not (site / name).exists() and not (root / name).exists(), "Already exists"
         )
         matches = [a for a in assets if a.casefold() == name.casefold()]
-        if not matches and record in CFG["fix"]["assets"]:
+        if not matches and (
+            "unique-image-path" in policy["discover"] or record in CFG["fix"]["assets"]
+        ):
             matches = [
                 a
                 for a in assets
@@ -117,6 +120,12 @@ def plan(root, site, report, policy):
             and (site / matches[0]).is_file(),
             "No unique verified target",
         )
+        guard(
+            (site / matches[0]).stat().st_size > 0
+            and (root / matches[0]).read_bytes() == (site / matches[0]).read_bytes(),
+            "Image not verified",
+        )
+        record["target"] = PREFIX + matches[0]
         path = root / page
         guard(not path.is_symlink(), "Symlink")
         changes[path] = correct(
@@ -155,7 +164,9 @@ def plan(root, site, report, policy):
 def discover(root, site, report, policy):
     """Narrow automatic proposals. Revalidate each candidate against source and build."""
     result = dict(
-        policy, assets=list(policy["assets"]), landing=list(policy["landing"])
+        policy,
+        assets=[dict(a) for a in policy["assets"]],
+        landing=list(policy["landing"]),
     )
     files = {a["page"] for a in result["assets"]}
     if result["landing"]:
@@ -173,7 +184,9 @@ def discover(root, site, report, policy):
             "404.html",
         ):
             continue
-        if row["type"] == "case" and "image-case" in policy["discover"]:
+        if (row["type"] == "case" and "image-case" in policy["discover"]) or (
+            row["type"] == "missing-asset" and "unique-image-path" in policy["discover"]
+        ):
             target = page
             category = "assets"
             item = {"page": page, "src": row["evidence"]}
@@ -198,8 +211,58 @@ def discover(root, site, report, policy):
         except (OSError, ValueError, KeyError):
             continue
         files.add(target)
+        if category == "assets":
+            item.pop("target", None)
         result[category].append(item)
     return result
+
+
+def check_render(before, after, policy):
+    """Accept only the exact expected image substitutions and added sitemap locations."""
+    from collections import Counter
+    from xml.etree import ElementTree as ET
+
+    guard(homepage(before) and homepage(after), "Homepage metadata is protected")
+    allowed = {item["page"] for item in policy["assets"]}
+    if policy["landing"]:
+        allowed.add("sitemap.xml")
+
+    def files(folder):
+        return {
+            f.relative_to(folder).as_posix(): f
+            for f in folder.rglob("*")
+            if f.is_file()
+        }
+
+    old, new = files(before), files(after)
+    guard(old.keys() == new.keys(), "Unexpected URL change")
+    changed = {n for n in old if old[n].read_bytes() != new[n].read_bytes()}
+    guard(changed == allowed, "Unexpected rendered diff")
+    for name in changed:
+        if name == "sitemap.xml":
+
+            def locs(file):
+                return Counter(
+                    e.text for e in ET.parse(file).getroot().findall("{*}url/{*}loc")
+                )
+
+            guard(
+                locs(new[name])
+                == locs(old[name]) + Counter(BASE + u[1:] for u in policy["landing"]),
+                "Unexpected sitemap change",
+            )
+            continue
+        left, right = old[name].read_text(), new[name].read_text()
+        guard(not list(schema_paths(left, right)), "Structured data protected")
+        expected = left
+        for item in policy["assets"]:
+            if item["page"] != name:
+                continue
+            src = item["src"]
+            replacement = item["target"]
+            guard((after / replacement[len(PREFIX) :]).is_file(), "Missing replacement")
+            expected = correct(expected, src, replacement)
+        guard(expected == right, "Non-image output changed")
 
 
 def prepare(out):
@@ -230,6 +293,7 @@ def prepare(out):
     for path, text in changes.items():
         path.write_text(text)
     site, after = build("after")
+    check_render(out / "before", site, policy)
     guard(not regression(before, after, True), "Regression")
     removed = before.items.keys() - after.items.keys()
     guard(
@@ -254,6 +318,7 @@ def prepare(out):
     guard(len(patch) < 65536, "Patch too large")
     (out / "fix.patch").write_bytes(patch)
     with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+        f.write("auto_merge=" + str(policy.get("auto_merge") is True).lower() + "\n")
         f.write("digest=" + hashlib.sha256(patch).hexdigest() + "\n")
 
 

@@ -122,7 +122,7 @@ class Report:
                     ]
                 )
         top = Counter(r["type"] for r in active)
-        md = f"""# Motoopen · Maintenance V1.0 · audit only
+        md = f"""# Motoopen · Maintenance V2.0 · audit only
 
 {self.now} · {self.data["sha"]}
 
@@ -146,10 +146,15 @@ class Report:
         (out / "index.html").write_text(
             """<!doctype html><meta charset=utf-8><title>Motoopen Maintenance</title>
 <style>body{font:15px system-ui;margin:2rem;color:#10344a}th{background:#10344a;color:white;position:sticky;top:0}td,th{padding:.6rem;min-width:6rem;max-width:23rem;overflow-wrap:anywhere;vertical-align:top}tr:nth-child(even){background:#edf4f6}input{padding:.7rem;width:20rem}</style>
-<h1>Motoopen · Audit only</h1><h2>"""
+<h1>Motoopen · V2 audit</h1><h2>"""
             + summary
             + "</h2>"
             + esc(self.now)
+            + (
+                ' · <a href="trends.html">90-day trends</a>'
+                if (out / "trends.html").exists()
+                else ""
+            )
             + """ · <a href="audit.json">JSON</a> · <a href="issues.csv">CSV</a>
 <p><label>Filter <input type=search id=q></label><table><thead><tr>"""
             + "".join("<th>" + k + "</th>" for k in cols)

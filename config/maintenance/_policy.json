@@ -1,10 +1,63 @@
 {
   "base": "https://motoopen.github.io/chothuexemayhanoi/",
-  "critical": ["", "banggia.html", "dat-xe.html", "blog/", "sitemap.xml", "robots.txt", "assets/css/apple.css", "assets/js/site.js"],
-  "viewports": [320, 375, 390, 430, 768, 1024, 1366, 1920],
-  "scores": {"performance":90, "accessibility":90, "best-practices":90, "seo":95},
-  "max_kib": 300, "max_depth": 4, "http_budget": 60,
-  "timeout": 8, "attempts": 3, "interval": 1.0,
-  "issues": {"enabled": true},
-  "fix": {"enabled": true, "kill": false, "discover": ["image-case", "sitemap-landing"], "assets": [], "landing": [], "max_files": 3, "max_changes": 5}
+  "critical": [
+    "",
+    "banggia.html",
+    "dat-xe.html",
+    "blog/",
+    "sitemap.xml",
+    "robots.txt",
+    "assets/css/apple.css",
+    "assets/js/site.js"
+  ],
+  "viewports": [
+    320,
+    375,
+    390,
+    430,
+    768,
+    1024,
+    1366,
+    1920
+  ],
+  "scores": {
+    "performance": 90,
+    "accessibility": 90,
+    "best-practices": 90,
+    "seo": 95
+  },
+  "max_kib": 300,
+  "max_depth": 4,
+  "http_budget": 60,
+  "timeout": 8,
+  "attempts": 3,
+  "interval": 1.0,
+  "issues": {
+    "enabled": true
+  },
+  "fix": {
+    "enabled": true,
+    "kill": false,
+    "discover": [
+      "image-case",
+      "sitemap-landing",
+      "unique-image-path"
+    ],
+    "assets": [],
+    "landing": [],
+    "max_files": 3,
+    "max_changes": 5,
+    "auto_merge": true
+  },
+  "home_title": "Thuê Xe Máy Tháng Hà Nội Giao Tận Nơi | Motoopen",
+  "home_description_sha256": "c8b4b2326404d4d71daee62b0e5dd7e92ceae94894f312cc36de830f1a3b60bb",
+  "visual": {
+    "widths": [
+      390,
+      1366
+    ],
+    "max_changed_fraction": 0.02
+  },
+  "history_days": 90,
+  "performance_drop": 5
 }
