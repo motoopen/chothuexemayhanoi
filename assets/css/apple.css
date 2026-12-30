@@ -365,3 +365,23 @@ body.dark .legal-update, body.dark .blog-notice { background: rgba(217, 119, 6, 
   body.handover .receipt table {display:table!important; width:100%; border-collapse:collapse;}
   body.handover .receipt :is(td,th) {border:1px solid black; width:33%; height:28pt; padding:4pt!important}
 }
+
+/* Rental shortcuts in the shared footer. */
+footer.premium.app-footer .footer-rental-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px 24px;
+  text-align: left;
+}
+footer.premium.app-footer .footer-rental-grid .footer-taxonomy-children {
+  grid-template-columns: minmax(0, 1fr);
+}
+footer.premium.app-footer .footer-rental-grid a {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 820px) {
+  footer.premium.app-footer .footer-rental-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px 12px;
+  }
+}
