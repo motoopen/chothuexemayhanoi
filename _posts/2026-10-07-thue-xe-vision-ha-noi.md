@@ -30,6 +30,12 @@ Thứ nhất, đề máy nguội và nghe tiếng nổ. Một chiếc Vision kh�
 
 Thứ năm, bật toàn bộ đèn: đèn pha, đèn hậu, xi-nhan và còi; đèn là yêu cầu bắt buộc khi lưu thông, đặc biệt nếu bạn có lịch trình buổi tối. Thứ sáu, kiểm tra ắc quy bằng cách tắt máy bật đèn vài giây; ắc quy yếu sẽ khiến đèn mờ và về lâu làm chết máy giữa đường. Thứ bảy, xem đồng hồ công tơ mét và chìa khóa: chìa khóa từ tiện nhưng hãy thử khóa cổ, mở yên và khóa bánh đủ cả hai chìa. Ghi lại công tơ mét và mức xăng khi nhận để đối chiếu khi trả.
 
+## Xin ảnh chiếc Vision dự kiến nhận trước khi tới xem
+
+Khi bạn cần kiểm tra chỗ để túi hoặc kiểu khóa, một ảnh chụp ngang toàn xe chưa đủ. Hãy hỏi “Chiếc Vision dự kiến giao cho mình ngày mai dùng loại khóa nào? Cho mình xem ảnh phần ổ khóa và khoang dưới yên khi đã mở, không cần chụp mã chìa.”
+
+Bạn có thể [xem ảnh mẫu rồi soạn yêu cầu riêng]({{ '/anh-xe-thuc-te.html' | relative_url }}) và ghi khung giờ đã hẹn. Nếu cửa hàng chưa phân xe, hãy hỏi khi nào có thể xác nhận. Khi đến, kiểm tra lại đúng chiếc được giao và thử đồ thật. Ảnh giúp chọn mẫu để xem, còn độ vừa của chiếc túi phụ thuộc cả hình dạng đáy và phần nắp yên.
+
 ## Giấy tờ và điều khoản khi thuê Vision
 
 Vì là xe ga phổ thông, thuê Vision cần giấy phép lái xe hạng phù hợp theo quy định hiện hành; khách nước ngoài cần giấy phép lái quốc tế hoặc bằng lái Việt Nam được cấp cho người nước ngoài. Hợp đồng thuê nên ghi rõ biển số, mức xăng khi nhận, tiền cọc và các vết trầy có sẵn, kèm bộ ảnh chụp hai bên xe. Quy trình chuẩn bị giấy tờ và kiểm tra xe được tóm tắt trong bài [thuê xe máy Hà Nội lần đầu]({{ '/blog/thue-xe-may-ha-noi-lan-dau/' | relative_url }}). Trước khi đi, bạn cũng nên xem nhanh danh sách các dòng xe hiện có tại trang loại xe và so mức giá từng dòng tại bảng giá cho thuê để chắc chắn Vision vẫn sẵn và hợp túi tiền.

@@ -28,6 +28,12 @@ Mất chìa khóa xe thuê dễ hốt hoảng hơn mức cần, vì phần lớn
 
 Trước khi khẳng định mất, lục lại toàn bộ nơi có thể: túi quần áo, ba lô, dưới đệm xe, quanh chỗ vừa dừng, và hỏi nhà hàng hay quán cà phê bạn vừa ghé. Nhiều trường hợp chỉ là chìa rơi vào khe túi hoặc để quên trên bàn. Nếu có chìa phụ rời khỏi bộ, kiểm tra xem chìa đó có phải chìa phụ không nhầm lẫn.
 
+## Mất chìa ở bãi xe, cần báo những gì?
+
+Nếu bạn đã gửi xe rồi mới phát hiện mất chìa, hãy giữ vé và báo cho nhân viên bãi biết vị trí chiếc xe. Ghi tên bãi, tầng, ký hiệu dãy, biển số và giờ bãi đóng cửa. Nếu chìa còn gắn thẻ nhận diện xe, nói rõ điều này với bên quản lý để cùng tính cách trông giữ.
+
+Dùng [đầu mối hỗ trợ trong kỳ thuê]({{ '/ho-tro-dang-thue.html' | relative_url }}) để hỏi người nào có thể đến, cách nhận diện họ và cần xuất trình gì. Nếu bạn tìm lại được chìa trước khi người hỗ trợ tới, hãy báo ngay và xin xác nhận dừng phương án đã hẹn.
+
 ## Báo ngay cho nơi cho thuê
 
 Nếu chắc chắn mất, gọi ngay nơi thuê qua trang liên hệ thay vì tự tìm thợ: nhiều nơi giữ mỗi xe hai bộ chìa, và họ có thể mang chìa dự phòng đến hoặc chỉ bạn địa điểm nhận gần nhất. Quan trọng là họ sẽ báo trước chi phí có thể phát sinh, và phần nào tính vào cọc, xem mức thường gặp trong bài [tiền cọc thuê xe máy Hà Nội]({{ '/blog/tien-coc-thue-xe-may-ha-noi/' | relative_url }}).

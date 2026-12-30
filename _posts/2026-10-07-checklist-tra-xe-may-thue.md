@@ -30,6 +30,12 @@ Trả xe nhanh gọn không phải là giao xe rồi đi, mà là làm đủ mư
 
 Chụp lại đủ các góc như bộ ảnh nhận xe để hai bộ đối chiếu trực tiếp, vết có trong ảnh gốc là vết cũ. Thói quen và khung sáu góc ảnh đã trình bày trong bài [chụp ảnh xe trước khi thuê]({{ '/blog/chup-anh-xe-truoc-khi-thue/' | relative_url }}).
 
+## Dùng cột trả để khép lại từng mục trên phiếu nhận
+
+Đặt bản ghi lúc nhận bên cạnh phiếu đang điền. Chẳng hạn, nếu cột nhận có hai mũ và một chìa, ghi số đã giao lại vào cột trả ngay sau khi người nhận đếm xong. Nếu một mũ đã được đổi giữa kỳ, ghi dấu hiệu nhận biết chiếc thay thế và thời điểm đổi.
+
+Trước khi rời đi, xem lại các dòng còn trống. Khoản nào cần đối chiếu sau thì ghi rõ người liên hệ và thời gian phản hồi dự kiến. Chụp đầy đủ cả hai cột, ngày giờ và phần xác nhận của hai bên. Mở lại ảnh ngay tại chỗ để chắc rằng đọc được chữ viết tay.
+
 ## Hai: kiểm lại phụ tùng và đồ kèm xe
 
 Đủ mũ, áo mưa, sạc nếu là xe điện, và đầy đủ bộ giấy tờ kèm xe theo danh mục trong bài thuê xe máy Hà Nội cần giấy tờ gì. Thiếu món nào bị tính theo khung trong bài [chi phí hư hỏng khi thuê xe máy]({{ '/blog/chi-phi-hu-hong-khi-thue-xe-may/' | relative_url }}), nên kiểm trước khi rời điểm gửi xe cuối cùng.

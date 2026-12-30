@@ -28,6 +28,12 @@ Xe chết máy giữa phố là chuyện thường gặp với xe thuê, nhưng 
 
 Thứ nhất, đừng lo sửa ngay: đẩy xe vào lề hoặc hẻm gần nhất, tránh đứng giữa làn đường sửa xe. Nếu xe chết giữa ngã tư đông, ưu tiên di chuyển trước, hỏi giúp một tay xung quanh nếu xe quá nặng. Chỗ dừng an toàn giúp bạn bình tĩnh kiểm tra và không gây tai nạn kế tiếp.
 
+## Gửi vị trí nào khi bạn và xe đang ở hai chỗ khác nhau?
+
+Sau khi đã ở chỗ an toàn, hãy nói rõ bạn đang đứng ở đâu và xe nằm ở đâu. Ví dụ “Tôi đang trong cửa hàng cạnh trạm xăng, xe ở phần sân phía ngoài gần biển lối vào. Tôi gửi ghim chỗ xe và số điện thoại có thể gọi lại.” Mô tả thêm hướng đi để người hỗ trợ không tìm ở phía đối diện đường.
+
+Mở [hướng dẫn báo sự cố khi đang thuê]({{ '/ho-tro-dang-thue.html' | relative_url }}) để chuẩn bị biển số, biểu hiện cuối cùng trước khi xe dừng và thời điểm xảy ra. Nếu không thể tiếp cận xe an toàn, hãy báo tình trạng đó ngay, không quay lại chỉ để chụp ảnh.
+
 ## Kiểm tra nhanh các lỗi nhỏ
 
 Một vòng kiểm tra hai phút với các lỗi phổ biến nhất: kiểm khóa từ hoặc công tắc nguồn có bị tắt nhầm không, xem còn xăng hoặc pin không, thử đề lại vài lần với nghẹt đóng mở đúng vị trí, và xem còi báo hay cầu chì xe điện có rút không. Xe điện thì kiểm bộ khóa điện và màn hình báo lỗi nếu có. Một số lỗi này bạn tự xử được trong vài giây mà không cần thợ, tương tự các mục kiểm trong bài checklist nhận xe máy điện và bài [checklist nhận xe 50cc]({{ '/blog/checklist-nhan-xe-50cc/' | relative_url }}).

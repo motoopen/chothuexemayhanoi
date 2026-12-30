@@ -30,6 +30,12 @@ Phanh là thứ không được phép sai trên xe thuê, vì bạn không biế
 
 Ngay tại khu vực nhận xe, chạy nhẹ mười mét rồi bóp phanh trước, rồi phanh sau, mỗi bên riêng lẻ: phanh phải ăn ngay từ nửa vòng tay ga, và xe không bị lệch. Xe gạt về một bên khi bóp là dấu má phanh mòn không đều, yêu cầu đổi xe ngay, tiêu chí đổi xe đã nêu trong bài [thuê xe máy Hà Nội uy tín]({{ '/blog/thue-xe-may-ha-noi-uy-tin/' | relative_url }}). Trình tự rà tổng thể nằm trong bài checklist 10 phút trước khi nhận xe.
 
+## Ghi nhận kết quả kiểm tra phanh trước khi ký
+
+Nếu thấy tay phanh chạm gần sát tay nắm hoặc có cảm giác bất thường, hãy dừng việc thử và báo nhân viên. Mô tả điều bạn nhận thấy, chẳng hạn “tay phanh bên trái có hành trình khác hẳn chiếc vừa thử”. Không suy ra nguyên nhân hay đánh giá độ ăn phanh dựa trên vị trí tay ga.
+
+Bạn có thể dùng [mẫu hỏi về kiểm tra trước bàn giao]({{ '/bao-duong-xe-thue.html' | relative_url }}) để đề nghị người có chuyên môn kiểm tra và ghi lại kết quả cho đúng biển số. Nếu chưa được xử lý hoặc bạn vẫn chưa yên tâm, hãy đổi xe trước khi khởi hành.
+
 ## Rà má phanh và thắng tay
 
 Với xe có gác may, nhìn khe má phanh xem còn dày không, và kéo thắng tay ở tốc độ chậm để thử. Với xe đĩa, quan sát mặt đĩa có rãnh sâu hay móp không. Thắng tay thử ở dốc nhẹ: kéo phanh tay, nhả tay ga, xe phải đứng im, cách thử này nhanh hơn mọi lời mô tả của người cho thuê.

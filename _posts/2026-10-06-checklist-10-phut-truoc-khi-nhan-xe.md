@@ -29,6 +29,12 @@ Nhận xe xong rồi chạy ngay nghe thì nhanh, nhưng dành khoảng **10 ph�
 
 Nếu thấy vết xước, nứt hoặc chi tiết đã có từ trước, bạn có thể **chụp lại vài ảnh** để lưu tình trạng xe lúc nhận. Việc này chỉ mất một phút nhưng rất hữu ích khi cần đối chiếu sau này.
 
+## Mang theo một tờ phiếu cho cả lúc lấy và trả
+
+Trước khi đến điểm hẹn, hãy mở [phiếu giao nhận khổ A4]({{ '/bien-ban-giao-nhan.html' | relative_url }}) và in nếu bạn muốn ghi tay. Điền trước những gì đã thống nhất, chẳng hạn giờ hẹn và nơi trả. Để trống biển số, số chìa, mức xăng và tình trạng xe cho đến khi đứng cạnh chiếc xe thực sự nhận. Nếu đổi xe vào phút cuối, hãy dùng tờ mới để khỏi lẫn hai biển số.
+
+Khi đi một vòng quanh xe, mỗi lần phát hiện điểm cần lưu ý hãy ghi vị trí và tên ảnh vào cùng một dòng. Chẳng hạn “Ốp trái dưới yên, vệt xước ngắn, ảnh 03”. Nhờ người giao cùng xem rồi chụp lại toàn bộ phiếu sau khi hai bên đã xác nhận. Lúc trả, mở ảnh phiếu trước khi bàn giao chìa để đối chiếu từng mục.
+
 ## 2. Kiểm tra lốp, phanh và đèn
 
 Ba nhóm này ảnh hưởng trực tiếp đến cảm giác lái:

@@ -30,6 +30,12 @@ Về cơ bản, bên cho thuê sẽ cần một giấy tờ tùy thân có ảnh
 
 Ngoài giấy tờ tùy thân, nên chuẩn bị sẵn số điện thoại liên lạc tại Việt Nam và địa chỉ nơi bạn lưu trú, vì nhiều bên cho thuê ghi các thông tin này vào hợp đồng để liên hệ khi cần.
 
+## Gửi cho người trực tiếp lái một bản bằng tiếng Anh
+
+Nếu bạn đang giúp bạn bè nước ngoài đặt xe, hãy gửi [hướng dẫn thuê xe tại Hà Nội bằng tiếng Anh]({{ '/en/hanoi-motorbike-rental.html' | relative_url }}) để người lái tự xem lịch nhận, nơi trả và các câu hỏi cần làm rõ. Nhờ họ kiểm tra cả tên dòng xe bằng tiếng Anh và kiểu vận hành quen thuộc. Hai người có thể cùng nói “scooter” nhưng đang nghĩ tới hai mẫu khác nhau.
+
+Khi gom câu trả lời, tách thông tin cửa hàng đã xác nhận về xe và chi phí khỏi việc đối chiếu điều kiện lái. Nếu có vướng mắc về giấy phép, hãy giải quyết trước khi hẹn nhận. Xác nhận còn xe chỉ cho biết tình trạng đặt chỗ.
+
 ## Câu hỏi nên hỏi bên cho thuê
 
 Trước khi đặt cọc, người nước ngoài nên hỏi rõ năm điểm sau. Một, hợp đồng có bản tiếng Anh hoặc được giải thích kỹ không. Hai, tiền cọc được hoàn bằng tiền mặt hay chuyển khoản và trong bao lâu sau khi trả xe, điều đặc biệt quan trọng nếu bạn rời Việt Nam ngay hôm sau. Ba, nếu xe hỏng giữa đường, quy trình hỗ trợ diễn ra thế nào và ai chịu chi phí. Bốn, mức xăng giao và cách tính khi trả. Năm, có hỗ trợ giao xe tại khách sạn hoặc sân bay không, kèm điều kiện về thời gian. Các câu hỏi này giúp bạn chọn được bên có kinh nghiệm phục vụ khách quốc tế; danh sách kênh liên lạc cập nhật tại trang [liên hệ]({{ '/lienhe.html' | relative_url }}).

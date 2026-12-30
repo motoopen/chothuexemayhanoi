@@ -30,6 +30,12 @@ Kim xăng là điểm cãi nhau nhỏ nhất nhưng phổ biến nhất lúc nh�
 
 Đứng xe thẳng rồi đọc kim, vì xe nghi làm kim lệch đáng kể. Xe ga bình xăng dưới yên, nên mở nắp xem trực tiếp nếu kim dò không rõ. Với xe điện, mức pin hiển thị theo phần trăm trên màn hình, đọc cả ước tính quãng đường, phần đặc thù xe điện đã trình bày trong bài [checklist nhận xe máy điện]({{ '/blog/checklist-nhan-xe-may-dien/' | relative_url }}).
 
+## Ghi mức xăng thế nào khi đồng hồ nằm giữa hai vạch?
+
+Nếu kim nằm giữa vạch một phần tư và một nửa, ghi đúng khoảng nhìn thấy thay vì làm tròn lên. Với màn hình điện tử, ghi số vạch sáng trên tổng số vạch, chẳng hạn “3 trên 6, ảnh đồng hồ 09 giờ 12”. Không tự quy đổi vạch sang lít nếu chưa có căn cứ cho chiếc xe đó.
+
+Trên phiếu giao nhận, tách dòng quan sát lúc lấy xe khỏi thỏa thuận khi trả. Nếu hai bên đồng ý trả cùng mức hiển thị, ghi rõ cách đối chiếu đó. Lúc trả, ghi kết quả vào cột bên cạnh để giữ nguyên số liệu ban đầu.
+
 ## Hỏi quy ước nhiên liệu của nơi thuê
 
 Mỗi nơi một quy ước: nhận bao nhiêu trả bấy nhiêu, hoặc nhận đầy trả đầy. Hỏi rõ và ghi lại bằng tin nhắn qua trang liên hệ, vì quy ước nói miệng là nguồn tranh chấp lúc trả, phần điều khoản nên ghi đã nêu trong bài [hợp đồng thuê xe máy cần có gì]({{ '/blog/hop-dong-thue-xe-may-can-co-gi/' | relative_url }}).

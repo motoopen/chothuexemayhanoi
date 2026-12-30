@@ -32,6 +32,12 @@ Khách nước ngoài hoàn toàn thuê được xe máy ở Hà Nội, nhưng c
 
 Đây là phần khách nước ngoài hay bỏ sót nhất: điều khiển xe máy ở Việt Nam cần giấy phép lái do Việt Nam cấp, hoặc giấy phép lái nước ngoài kèm bản dịch công chứng, hoặc giấy phép lái quốc tế tùy trường hợp. Trước khi thuê, hỏi bên cho thuê qua trang liên hệ xem loại bằng bạn có được chấp nhận không. Nếu không có bằng phù hợp, cân nhóm xe 50cc hoặc xe điện theo quy định, xem trong bài xe 50cc có cần bằng lái không và bài [thuê xe điện không cần bằng lái]({{ '/blog/thue-xe-dien-khong-can-bang-lai/' | relative_url }}), hoặc chọn thuê xe có tài xế để khỏi lo bằng lái.
 
+## Mẫu nhắn khi chưa biết tên dòng xe bằng tiếng Việt
+
+Sau khi kiểm tra giấy tờ, khách có thể mở [mẫu yêu cầu thuê xe bằng tiếng Anh]({{ '/en/hanoi-motorbike-rental.html' | relative_url }}) rồi ghi loại xe đã từng sử dụng. Nếu cần xác định phiên bản được giao, có thể nhắn “Could you confirm the exact model, engine capacity and transmission of the bike available for my dates? I need to check that it matches my licence before I book.”
+
+Tin nhắn này giúp hỏi tên mẫu, dung tích và kiểu truyền động. Nếu được đề xuất xe thay thế, hãy yêu cầu thông tin tương tự cho chiếc mới. Ở bước hỏi xe còn trống, chưa cần gửi ảnh toàn bộ hộ chiếu vào cuộc trò chuyện.
+
 ## Chọn loại xe dễ lái với người mới
 
 Khách chưa quen đường Hà Nội nên chọn xe nhẹ, nhỏ gọn và dễ cân bằng: dòng 50cc hoặc xe điện mini là nhóm phổ biến nhất với khách nước ngoài, tham khảo bài thuê xe 50cc cho người nước ngoài và bài [thuê xe máy điện cho người nước ngoài]({{ '/blog/thue-xe-may-dien-cho-nguoi-nuoc-ngoai/' | relative_url }}). Khi nhận, kiểm xe kỹ theo checklist trong bài checklist nhận xe 50cc, và hỏi rõ chỗ giữ xe qua đêm gần chỗ ở.

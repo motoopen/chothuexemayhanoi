@@ -28,6 +28,12 @@ Honda Wave là mẫu xe số nhỏ bền bỉ, và khi thuê ở Hà Nội nó p
 
 Wave hợp nội thành ngắn ngày hơn cả xe ga lớn: nhẹ, lọt ngõ, dễ dấu xe, và tốn xăng gần như không đáng kể. Đi làm, đi chợ, dạo quanh Hoàn Kiếm đều là điểm mạnh của Wave. Nếu bạn cân nhắc giữa Wave và dòng 50cc gắn máy nhỏ, bài [so sánh Cub 50cc và Wave 50cc]({{ '/blog/cub-50cc-va-wave-50cc/' | relative_url }}) tóm khác biệt rõ. Với khách chỉ cần xe rẻ chạy lẻ tẻ trong ngày, Wave gần như luôn là đáp án rẻ nhất, chỉ nhường chỗ cho xe điện khi chỗ lưu trú có cắm sạc qua đêm.
 
+## Muốn xem trước một chiếc Wave, nên xin góc nào?
+
+Một tấm ngang thân xe cho biết kiểu yên và vị trí giá chở đồ. Nếu bạn đi hai người, hãy hỏi thêm ảnh phần cuối yên và gác chân phía sau. Nếu bạn quen một kiểu cần số nhất định, xin góc chụp từ bên trái xuống khu vực đặt chân để biết mình cần làm quen với bố trí nào.
+
+Trong [mẫu hỏi ảnh xe thực tế]({{ '/anh-xe-thuc-te.html' | relative_url }}), ghi rõ bạn muốn xem chiếc Wave dự kiến nhận cho ngày đi cụ thể. Nếu xe vừa quay về từ chuyến khác, hãy đề nghị xác nhận lại tình trạng sau khi kiểm tra. Không dùng ảnh chụp xa để kết luận về phanh hay áp suất lốp.
+
 ## Hành trình ngõ xấu và đường trũng
 
 Wave có khung chắc, treo cứng chịu sốc, và gầm cao nên hợp ngõ xấu, đường trũng sau mưa, hoặc khu ngoại thành còn ổ gà. Xe ga và xe điện gầm thấp dễ cạ gầm trên cùng loại đường. Nếu lịch của bạn có chặng vào khu dân cư cũ hoặc chợ buổi sáng, Wave tự tin hơn. Nguyên tắc lái đường ướt dùng chung cho mọi xe nằm trong bài [thuê xe máy điện mùa mưa]({{ '/blog/thue-xe-may-dien-mua-mua/' | relative_url }}).

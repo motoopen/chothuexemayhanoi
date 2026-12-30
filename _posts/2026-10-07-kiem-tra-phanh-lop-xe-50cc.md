@@ -28,6 +28,12 @@ Phanh và lốp là hai bộ phận giữ an toàn nhất trên xe, cũng là ha
 
 Phanh sau: khi đẩy xe, đạp bàn đạp hoặc bóp tay phanh phải, bánh sau khóa lại sít sao là ăn. Phanh trước: bóp nhẹ khi chạy thử chậm, xe biết hạ tốc gọn, không nghiêng ườn. Nghe tiếng khi phanh: rít là lá phanh mòn hoặc dính bẩn, kêu lục cục là cơ cấu lỏng. Thử cả hai phanh riêng lẻ để biết bánh nào yếu, vì nhiều khi chỉ một bánh có vấn đề mà tổng thể tưởng ổn. Nếu bóp phanh mà cứng bất thường hoặc ăn muộn, đó là dấu hiệu nên xin xe khác, không phải điều chỉnh được trong vài phút.
 
+## Phiếu bảo dưỡng và lần kiểm tra hôm nay cho biết gì?
+
+Một mục ghi đã thay lốp tháng trước cho biết công việc từng làm, nhưng không cho biết bánh xe đã đi qua những đâu kể từ đó. Khi nhận một chiếc 50cc, hãy đối chiếu biển số trên hồ sơ với chiếc trước mặt, rồi hỏi nhân viên đã kiểm tra lại những gì trước cuộc hẹn hôm nay.
+
+Khi [hỏi lịch bảo dưỡng xe thuê]({{ '/bao-duong-xe-thue.html' | relative_url }}), tách câu hỏi về lần làm gần nhất và câu hỏi về tình trạng hiện tại. Nếu không có hồ sơ mang theo, đề nghị nhân viên ghi kết quả kiểm tra thực tế vào phiếu nhận. Chỉ nhận khi các điểm còn nghi ngờ đã được giải quyết.
+
 ## Kiểm tra lốp và căng bánh
 
 Xem rãnh lốp: còn sâu rõ là bánh tốt, rãnh nông hoặc mòn nhẵn một bên là bánh sắp hết tuổi. Nhìn mặt lốp: nứt nhỏ, môm vá nhiều hoặc cục sần là dấu già. Căng bánh: bấm thử bằng tay, bánh quá non làm xe nặng, phanh kém và tiêu xăng tăng, hỏi nơi thuê bơm lại trước khi đi, chỉ mất vài phút. Với dòng 50cc bánh nhỏ, lốp có vai trò lớn hơn tỉ lệ của nó trên xe lớn, vì bán kính tiếp xúc nhỏ, nên lốp mòn ảnh hưởng bám đường rõ. Điểm kiểm tra lốp nằm trong checklist nhận xe tại bài [checklist nhận xe 50cc]({{ '/blog/checklist-nhan-xe-50cc/' | relative_url }}).

@@ -28,6 +28,12 @@ Mười bức ảnh lúc nhận xe có thể cứu bạn vài trăm nghìn lúc 
 
 Khi trả xe, tranh chấp phổ biến nhất là vết xước và phụ kiện: bạn nhớ xe sạch, nơi thuê nhớ xe có móp. Ảnh chụp lúc nhận, có thời gian trong máy, chấm dứt mọi tranh cãi kiểu này trong vài giây. Với kỳ thuê dài, xe đi qua nhiều tay gửi giữ, và ảnh ban đầu giúp tách rõ vết mới phát sinh trong kỳ của bạn.
 
+## Hai bộ ảnh nên lưu riêng trên điện thoại
+
+Ảnh cửa hàng gửi hôm hỏi xe giúp bạn quyết định xem mẫu nào. Đến ngày giao, chiếc xe cùng màu có thể mang biển số khác hoặc có thêm phụ kiện. Hãy tạo một album mới theo ngày nhận và lưu ảnh biển số ở đầu album để tránh lấy nhầm ảnh tư vấn khi cần đối chiếu.
+
+Nếu bạn đã dùng [trang xem và xin ảnh xe]({{ '/anh-xe-thuc-te.html' | relative_url }}) để hỏi về cốp, hãy chụp lại khoang đồ lúc nhận sau khi đã lấy đồ cá nhân ra ngoài. Khi trả, chụp cùng góc một lần nữa. Hai ảnh này giúp xác nhận phụ kiện nào đi kèm từ đầu và đồ nào đã được lấy ra.
+
 ## Góc chụp toàn thân
 
 Chụp bốn góc toàn thân xe: trước, sau, trái, phải, đứng cách xe khoảng hai bước để thấy đủ thân xe. Thêm một ảnh toàn cảnh từ trên xuống nếu có thể, vì nó ghi được cả mũ để trong cốp. Bốn ảnh này là khung so sánh chính khi trả xe.
