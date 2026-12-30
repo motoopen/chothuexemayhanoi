@@ -5,7 +5,11 @@
             So giá tháng theo từng mẫu xe và dùng cột ngày, tuần để đối chiếu nếu lịch thuê chưa cố định. Mức cọc được tính riêng với tiền thuê. Giá chốt theo mẫu xe còn sẵn và thời điểm nhận.
           </p>
 
-          <div class="seoo-grid cols-4">
+          <div class="lb-compare" role="group" aria-label="Cách xem giá" hidden>
+            <button type="button" aria-pressed="true" aria-controls="lb-models">4 mẫu phổ biến</button>
+            <button type="button" aria-pressed="false" aria-controls="lb-ledger">Tất cả &amp; phí giao</button>
+          </div>
+          <div class="seoo-grid cols-4" id="lb-models">
             <article class="seoo-card seoo-price-card">
               <div class="seoo-price-head">
                 <h3>Xe số Honda Wave</h3>
@@ -59,7 +63,7 @@
             </article>
           </div>
 
-          <div class="mapp-table-wrap" role="region" tabindex="0" aria-label="Bảng giá thuê xe máy Hà Nội theo ngày, tuần, tháng">
+          <div class="mapp-table-wrap" id="lb-ledger" role="region" tabindex="0" aria-label="Bảng giá thuê xe máy Hà Nội theo ngày, tuần, tháng">
             <table class="mapp-table">
               <caption>Giá tham khảo bằng đồng Việt Nam theo mẫu và kỳ thuê</caption>
               <thead>

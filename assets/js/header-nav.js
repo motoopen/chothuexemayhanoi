@@ -53,6 +53,18 @@
     drawer.setAttribute('aria-modal', 'true');
     drawer.setAttribute('aria-label', 'Menu');
     if (hamburger) hamburger.setAttribute('aria-controls', 'drawer');
+    var closeButton = document.getElementById('lb-close');
+    closeButton?.addEventListener('click', function () { overlay?.click(); });
+    drawer.addEventListener('keydown', function (e) {
+      if (e.key !== 'Tab' || !drawer.classList.contains('open')) return;
+      const nodes = Array.from(drawer.querySelectorAll('button:not(:disabled), a[href]'))
+        .filter(node => node.getClientRects().length && getComputedStyle(node).visibility === 'visible');
+      const start = nodes[0], end = nodes[nodes.length - 1];
+      if (e.shiftKey && e.target === start || !e.shiftKey && e.target === end) {
+        e.preventDefault();
+        (e.shiftKey ? end : start)?.focus();
+      }
+    });
     var wasOpen = null;
     function sync() {
       var open = drawer.classList.contains('open');
@@ -83,6 +95,37 @@
     });
   }
 
+  // Keep the original brand URL; use the matching local copy on network errors.
+  const fallback = new URL('/chothuexemayhanoi/assets/images/brand/motoopen-logo-128.jpg', location.href);
+  document.querySelectorAll('img[src*="postimg.cc/"][alt*="Motoopen"]').forEach(function (image) {
+    function recover() { image.src = fallback.href; }
+    if (image.complete && !image.naturalWidth) recover();
+    else image.addEventListener('error', recover, {once:true});
+  });
+
+  // Close the focused dropdown without moving a keyboard user back to the top.
+  document.querySelectorAll('.topbar .nav-dropdown').forEach(function (group) {
+    var trigger = group.querySelector('.dropdown-toggle');
+    if (!trigger) return;
+    function sync() {
+      trigger.setAttribute('aria-expanded', String(group.classList.contains('open')));
+    }
+    new MutationObserver(sync).observe(group, { attributes:true, attributeFilter:['class'] });
+    group.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') {
+        group.classList.remove('open');
+        trigger.focus();
+      }
+    });
+    group.addEventListener('focusout', function (e) {
+      if (e.relatedTarget && !group.contains(e.relatedTarget)) group.classList.remove('open');
+    });
+  });
+  var current = location.pathname.replace(/index\.html$/, '');
+  document.querySelectorAll('.topbar .nav-links a, .drawer a').forEach(function (link) {
+    if (link.pathname === current && link.origin === location.origin)
+      link.setAttribute('aria-current', 'page');
+  });
   bindDrawerToggles();
   bindStandaloneTaxonomyDropdown();
   enhanceDrawer();

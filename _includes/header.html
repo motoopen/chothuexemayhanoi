@@ -9,7 +9,7 @@
     <span class="brand-name">{{ sitecfg.brand.name }}</span>
   </a>
 
-  <nav class="nav-links" role="navigation" aria-label="Main">
+  <nav class="nav-links" role="navigation" aria-label="Điều hướng chính">
     {% for item in site.data.navigation.primary %}
       {% if item.key == "services" %}
       <div class="nav-dropdown">
@@ -47,13 +47,14 @@
       {% endif %}
     {% endfor %}
     <button class="toggle-dark" id="toggle-dark-desktop" aria-label="Chế độ tối"></button>
-    <a class="cta" href="tel:{{ sitecfg.contact.phone_raw }}"><i class="fa-solid fa-phone"></i> Gọi ngay</a>
+    <a class="cta" href="tel:{{ sitecfg.contact.phone_raw }}"><i class="fa-solid fa-phone" aria-hidden="true"></i> {{ sitecfg.contact.phone_display }}</a>
   </nav>
 
   <button class="toggle-dark" id="toggle-dark-mobile" aria-label="Chế độ tối"></button>
   <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
     <span class="bar"></span><span class="bar"></span><span class="bar"></span>
   </button>
+  <span class="lb-progress" aria-hidden="true"></span>
 </header>
 
 <div class="drawer-overlay" id="drawerOverlay" aria-hidden="true"></div>
@@ -62,6 +63,7 @@
   <div class="drawer-header">
     <img src="{{ brand_logo }}" alt="{{ sitecfg.brand.name }}"{{ logo_drawer_attrs }}>
     <div><strong>{{ sitecfg.brand.name }}</strong><small>{{ sitecfg.brand.tagline }}</small></div>
+    <button type="button" id="lb-close" aria-label="Đóng menu">×</button>
   </div>
 
   <div class="menu-block">
