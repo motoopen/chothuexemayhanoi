@@ -29,6 +29,22 @@ LIQUID_LINK = re.compile(r"\[([^\]]+)\]\(\{\{\s*'([^']+)'\s*\|\s*relative_url\s*
 LD_RE = re.compile(r"<script[^>]*application/ld\+json[^>]*>(.*?)</script>", re.S | re.I)
 
 STATIC_PAGES = {
+    '/dat-xe.html': ('page', 'đặt thuê xe máy Hà Nội online', '', 'Gửi yêu cầu', 'P1', 'support', 'dat-xe-ngan-ngay'),
+    '/du-toan-chi-phi.html': ('page', 'tính tiền thuê xe máy Hà Nội', '', 'Dự toán', 'P1', 'support', 'gia-coc'),
+    '/khu-vuc-phuc-vu.html': ('page', 'khu vực giao xe máy Motoopen', '', 'Tra địa bàn', 'P1', 'support', 'khu-vuc'),
+    '/chon-xe.html': ('page', 'công cụ chọn xe máy thuê', '', 'Chọn loại xe', 'P1', 'support', 'xe-tay-ga'),
+    '/thue-xe-theo-nhom.html': ('page', 'thuê xe máy theo nhóm Hà Nội', '', 'Báo giá nhóm', 'P2', 'support', 'dat-xe-ngan-ngay'),
+    '/thue-xe-doanh-nghiep.html': ('page', 'thuê xe máy cho công ty Hà Nội', '', 'Hợp đồng công ty', 'P2', 'support', 'di-lam-dai-han'),
+    '/thue-xe-14-ngay.html': ('page', 'thuê xe máy Hà Nội 2 tuần', '', 'Gói 14 ngày', 'P2', 'support', 'gia-coc'),
+    '/giao-xe-khach-san.html': ('page', 'giao xe máy thuê tại khách sạn Hà Nội', '', 'Hẹn tại khách sạn', 'P2', 'support', 'khu-vuc'),
+    '/chi-duong-nhan-xe.html': ('page', 'đường đến Motoopen Hà Nội', '', 'Chỉ đường', 'P3', 'support', 'khu-vuc'),
+    '/coc-va-hoan-coc.html': ('page', 'chính sách hoàn cọc Motoopen', '', 'Đối soát cọc', 'P3', 'support', 'gia-coc'),
+    '/doi-lich-huy-xe.html': ('page', 'hủy đặt xe máy Motoopen', '', 'Sửa lịch đặt', 'P3', 'support', 'thu-tuc-hop-dong'),
+    '/ho-tro-dang-thue.html': ('page', 'hỗ trợ khách đang thuê xe Motoopen', '', 'Hỗ trợ sự cố', 'P3', 'support', 'kinh-nghiem'),
+    '/bien-ban-giao-nhan.html': ('page', 'mẫu biên bản giao nhận xe máy thuê', '', 'Tải biểu mẫu', 'P4', 'support', 'thu-tuc-hop-dong'),
+    '/anh-xe-thuc-te.html': ('page', 'ảnh xe thuê Motoopen', '', 'Xem xe thật', 'P4', 'support', 'xe-tay-ga'),
+    '/bao-duong-xe-thue.html': ('page', 'quy trình bảo dưỡng xe Motoopen', '', 'Kiểm chứng chất lượng', 'P4', 'support', 'kinh-nghiem'),
+    '/en/hanoi-motorbike-rental.html': ('page', 'motorbike rental Hanoi', '', 'Thuê bằng tiếng Anh', 'P4', 'support', 'dat-xe-ngan-ngay'),
     "/": ("homepage", "thuê xe máy tháng hà nội", "thuê xe máy theo tháng tại hà nội; cho thuê xe máy tháng giá rẻ; giá thuê xe máy 1 tháng; thuê xe máy dài hạn; thuê xe máy hà nội; thuê xe máy gần đây", "commercial-local", "P1", "pillar", "thue-xe-thang"),
     "/banggia.html": ("page", "bảng giá thuê xe máy hà nội", "giá thuê xe máy hà nội; giá thuê xe máy theo ngày tuần tháng; tiền cọc thuê xe máy", "commercial", "P1", "pillar", "gia-coc"),
     "/dichvu.html": ("page", "dịch vụ thuê xe máy hà nội", "gói thuê ngày tuần tháng; thuê xe máy dài hạn; thuê xe máy đi làm", "commercial", "P1", "pillar", "di-lam-dai-han"),
@@ -139,6 +155,14 @@ def main():
                     links.append((url, href, anchor, placement, 0))
                     if placement == "hub-box":
                         inbound[href] += 1
+
+    for source in STATIC_PAGES:
+        file = built_file(source)
+        if not file.exists():
+            continue
+        for target, anchor in re.findall(r'<a data-rental-link href="/chothuexemayhanoi(/[^"]+)">([^<]+)</a>', file.read_text(encoding="utf-8")):
+            links.append((source, target, anchor, "rental-guide", 0))
+            inbound[target] += 1
 
     # cannibalization: identical or near-identical primary keyword sets
     kw_owner = defaultdict(list)

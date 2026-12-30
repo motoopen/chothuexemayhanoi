@@ -347,3 +347,21 @@ body.dark .legal-update, body.dark .blog-notice { background: rgba(217, 119, 6, 
 .main-site-text { margin: 0; line-height: 1.6; color: var(--text); }
 .main-site-text i { color: var(--accent); margin-right: 4px; }
 .main-site-text a { color: var(--accent) !important; font-weight: 650; text-decoration: underline; text-underline-offset: 3px; word-break: break-word; }
+
+/* Rental guides share the article shell and Apple palette. */
+.rental-tool, .rental-gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr)); gap:16px; margin:1.25rem 0; }
+.rental-tool label { font-size:1rem; font-weight:600; min-width:0 }
+.rental-tool :is(input,select,textarea) { display:block; margin-top:6px; width:100%; min-width:0; max-width:100%; box-sizing:border-box; font:inherit; font-weight:400; color:inherit; background:var(--surface); border:1px solid var(--muted,#888); padding:11px; border-radius:12px; }
+.rental-tool .wide { grid-column:1/-1; }
+.rental-tool [role=status]:empty { display:none }
+.rental-gallery figure { margin:0; }
+.rental-gallery img { width:100%; height:auto; border-radius:16px; }
+.rental-guide :is(p,li,figcaption,textarea) { overflow-wrap:anywhere; }
+.rental-guide .mapp-btn { white-space:normal; text-align:center; cursor:pointer; max-width:100%; }
+@media print {
+  body.handover, body.handover .post-card, body.handover main#main { color:black!important; background:white!important; padding:0!important; margin:0!important; box-shadow:none!important; }
+  body.handover > :not(main), body.handover main > :not(article), body.handover article > :not(.receipt) {display:none!important}
+  body.handover .receipt * {color:black!important; font-size:11pt!important; line-height:1.3!important; margin:4pt 0!important}
+  body.handover .receipt table {display:table!important; width:100%; border-collapse:collapse;}
+  body.handover .receipt :is(td,th) {border:1px solid black; width:33%; height:28pt; padding:4pt!important}
+}
