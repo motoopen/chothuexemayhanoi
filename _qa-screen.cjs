@@ -85,6 +85,14 @@ const fs=require('fs');
       await viewport(390); await go(path); await inspect(name); await snap(name); await axe(name);
       await viewport(1366,880); await inspect('wide'+name); await snap('wide'+name);
     }
+    await viewport(375,812);
+    for (let path of ["dat-xe.html","du-toan-chi-phi.html","khu-vuc-phuc-vu.html","chon-xe.html","thue-xe-theo-nhom.html","thue-xe-doanh-nghiep.html","thue-xe-14-ngay.html","giao-xe-khach-san.html","chi-duong-nhan-xe.html","coc-va-hoan-coc.html","doi-lich-huy-xe.html","ho-tro-dang-thue.html","bien-ban-giao-nhan.html","anh-xe-thuc-te.html","bao-duong-xe-thue.html","en/hanoi-motorbike-rental.html"]) {
+      await page.goto(url+path,{waitUntil:'domcontentloaded'});
+      await wait(100);
+      await inspect(path);
+    }
+    await go('blog/xe-ga-hay-xe-so/');
+    check('articleFocus',await page.evaluate(()=>[...document.querySelectorAll('table')].map(t=>[t.scrollWidth>t.clientWidth,t.tabIndex])));
   } catch (e){check('exception',e.message)}
   try {
 // Build an offline review copy from the same Jekyll output, without registering the production worker.
@@ -117,7 +125,7 @@ for (let [source,output] of [['index.html','Motoopen-Long-Bien.html']]) {
   await offline.waitForTimeout(400);
   await offline.locator('[data-plan=week]').click({timeout:2500});
   check('preview',await offline.evaluate(()=>[document.querySelector('#hminiPrice').textContent, document.querySelector('.lb-photo img').naturalWidth, document.documentElement.scrollWidth, document.fonts.check('900 14px "Font Awesome 6 Free"')]));
-  await offline.screenshot({path:'screens/offline.jpg',quality:90});
+  await wait(350);await offline.screenshot({path:'screens/offline.jpg',quality:90});
   } catch(e) {check('portable',e.message)}
   fs.writeFileSync('screens/results.json',JSON.stringify(report,null,2));
   console.log(JSON.stringify(report));
