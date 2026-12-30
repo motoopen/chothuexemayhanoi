@@ -8,7 +8,7 @@ permissions:
 jobs:
   screen:
     runs-on: ubuntu-latest
-    timeout-minutes: 7
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
         with:
@@ -26,10 +26,15 @@ jobs:
           mkdir -p checks
           python3 scripts/build_master_matrix.py _site | tee checks/matrix.log
           cp MASTER-SEO-MATRIX.csv KEYWORD-MATRIX.csv INTERNAL-LINK-MAP.csv checks/
-          npm install --prefix "$RUNNER_TEMP/a11y" --ignore-scripts --no-audit --no-fund axe-core@4.10.3
+          npm install --prefix "$RUNNER_TEMP/a11y" --ignore-scripts --no-audit --no-fund axe-core@4.10.3 playwright-core@1.55.0
           cp "$RUNNER_TEMP/a11y/node_modules/axe-core/axe.min.js" checks/
           cp -r _site checks/chothuexemayhanoi
+          mkdir -p "$RUNNER_TEMP/preview"
+          ln -s "$PWD/_site" "$RUNNER_TEMP/preview/chothuexemayhanoi"
+          python3 -m http.server 8383 --directory "$RUNNER_TEMP/preview" --bind 127.0.0.1 >/dev/null 2>&1 &
+          NODE_PATH="$RUNNER_TEMP/a11y/node_modules" node _audit.cjs
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: built-site-and-checks
           path: checks/
