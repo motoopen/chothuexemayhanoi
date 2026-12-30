@@ -15,6 +15,14 @@ module.exports=async(b,root)=>{
   await p.mouse.move(1,1);await button.focus();await p.keyboard.press('Enter');const viaKey=await menu.isVisible();await p.keyboard.press('Escape');
   return {open,esc,viaKey,closed:!(await menu.isVisible())};
  });
+ await check('hover',async()=>{
+  await p.mouse.move(0,0);
+  const g=p.locator('.taxonomy-dropdown').first(),a=g.locator('.dropdown-toggle'),m=g.locator('.dropdown-menu');
+  await a.hover();const initial=[await m.isVisible(),await a.getAttribute('aria-expanded')];await p.keyboard.press('Escape');
+  const esc=[await m.isVisible(),await a.getAttribute('aria-expanded')];
+  await a.click();const click=await m.isVisible();await a.click();const close=!(await m.isVisible());
+  return {initial,esc,click,close};
+ });
  await check('drawer',async()=>{
   await p.setViewportSize({width:390,height:844});await go(f);
   await p.click('#hamburger');await p.waitForTimeout(150);

@@ -1,9 +1,9 @@
 // v3.1: activate no longer calls client.navigate(); that deadlocked navigations (fetch events
 // wait for activation while activation waited for the navigation) on first visit.
-const CACHE_NAME = 'motoopen-v3.5';
+const CACHE_NAME = 'motoopen-v3.6';
 const SITE_PREFIX = '/chothuexemayhanoi/';
 const STATIC_ASSETS = [
-  '/chothuexemayhanoi/assets/css/apple.css?v=35',
+  '/chothuexemayhanoi/assets/css/apple.css?v=36',
   '/chothuexemayhanoi/assets/js/header-nav.js',
   '/chothuexemayhanoi/assets/js/hero-pricing.js',
   '/chothuexemayhanoi/assets/css/home.css',
