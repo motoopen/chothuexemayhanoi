@@ -5,5 +5,6 @@
   "scores": {"performance":90, "accessibility":90, "best-practices":90, "seo":95},
   "max_kib": 300, "max_depth": 4, "http_budget": 60,
   "timeout": 8, "attempts": 3, "interval": 1.0,
-  "fix": {"enabled": false, "kill": true, "assets": [], "landing": [], "max_files": 3, "max_changes": 5}
+  "issues": {"enabled": true},
+  "fix": {"enabled": true, "kill": false, "discover": ["image-case", "sitemap-landing"], "assets": [], "landing": [], "max_files": 3, "max_changes": 5}
 }

@@ -9,11 +9,21 @@ from pathlib import Path
 from unittest.mock import patch
 
 from browser import exercise, serve
-from fix import correct, enabled, plan, prepare
+from fix import correct, discover, enabled, plan, prepare
 from health import probe, public, rotate
 from report import BASE, CFG, Report
 from run import regression
 from scan import PREFIX, scan
+from triage import eligible
+
+TEST_POLICY = dict(
+    CFG["fix"],
+    enabled=True,
+    kill=False,
+    assets=[],
+    landing=[],
+    discover=["image-case", "sitemap-landing"],
+)
 
 
 class Fixtures(unittest.TestCase):
@@ -99,7 +109,7 @@ class Fixtures(unittest.TestCase):
         self.assertFalse(regression(self.audit(), self.audit(), True))
 
     def test_lock(self):
-        self.assertFalse(enabled(CFG["fix"]))
+        self.assertFalse(enabled(TEST_POLICY))
 
     def test_protected(self):
         with self.assertRaises(ValueError):
@@ -107,7 +117,7 @@ class Fixtures(unittest.TestCase):
                 self.site,
                 self.site,
                 self.audit(),
-                dict(CFG["fix"], assets=[{"page": "index.html", "src": "x"}]),
+                dict(TEST_POLICY, assets=[{"page": "index.html", "src": "x"}]),
             )
 
     def test_schema_untouched(self):
@@ -125,13 +135,14 @@ class Fixtures(unittest.TestCase):
         folder = self.site / "assets/images"
         folder.mkdir(parents=True)
         (folder / "Car.jpg").write_bytes(b"fixture")
-        return dict(CFG["fix"], assets=[{"src": old, "page": "cars.html"}])
+        return dict(TEST_POLICY, assets=[{"src": old, "page": "cars.html"}])
 
     @unittest.skipUnless(shutil.which("jekyll"), "Jekyll integration")
     def test_proposal_in_disposable_repository(self):
         policy = self.setup_fix()
         policy.update(enabled=True, kill=False)
         src = policy["assets"][0]["src"]
+        policy["assets"] = []
         self.page("cars.html", f'<img alt="Car" width="50" height="50" src="{src}">')
         (self.site / "scripts").mkdir()
         (self.site / "scripts/run_qa.sh").write_text(
@@ -164,7 +175,10 @@ class Fixtures(unittest.TestCase):
                     "os.environ",
                     MAINTENANCE_FIX="approved",
                     GITHUB_REF="refs/heads/main",
-                    GITHUB_EVENT_NAME="workflow_dispatch",
+                    GITHUB_EVENT_NAME="workflow_run",
+                    MAINTENANCE_KILL="off",
+                    SOURCE_EVENT="schedule",
+                    SOURCE_SHA=sha,
                     GITHUB_STEP_SUMMARY="",
                     GITHUB_SHA=sha,
                     GITHUB_OUTPUT=str(out / "outputs"),
@@ -175,6 +189,26 @@ class Fixtures(unittest.TestCase):
             self.assertEqual(local("diff", "--name-only"), "cars.html")
             self.assertTrue((out / "fix.patch").is_file())
             self.assertEqual(local("rev-parse", "HEAD"), sha)
+
+    def test_discover_case(self):
+        fixture = self.setup_fix()
+        report = self.audit()
+        proposed = discover(
+            self.site, self.site, report, dict(TEST_POLICY, assets=[], landing=[])
+        )
+        self.assertEqual(proposed["assets"], fixture["assets"])
+        (self.site / "assets/images/CAR.jpg").write_bytes(b"ambiguous")
+        self.assertEqual(
+            discover(self.site, self.site, self.audit(), TEST_POLICY)["assets"], []
+        )
+
+    def test_no_auto_home_or_basename_guess(self):
+        self.setup_fix()
+        self.page("", f'<img src="{PREFIX}assets/images/car.jpg">')
+        self.page("cars.html", f'<img src="{PREFIX}assets/images/moved/Car.jpg">')
+        self.assertFalse(
+            discover(self.site, self.site, self.audit(), TEST_POLICY)["assets"]
+        )
 
     def test_fix_unique(self):
         policy = self.setup_fix()
@@ -197,7 +231,9 @@ class Fixtures(unittest.TestCase):
         r = self.audit()
         path = self.site / "sitemap.xml"
         path.write_text('assign landing_urls = "/"')
-        result = plan(self.site, self.site, r, dict(CFG["fix"], landing=["/cars.html"]))
+        discovered = discover(self.site, self.site, r, TEST_POLICY)
+        self.assertEqual(discovered["landing"], ["/cars.html"])
+        result = plan(self.site, self.site, r, discovered)
         self.assertIn("/,/cars.html", result[path])
 
     def test_history(self):
@@ -231,6 +267,71 @@ class Fixtures(unittest.TestCase):
 
 
 class IncidentTests(unittest.TestCase):
+    def test_auto_event_guard(self):
+        with patch.dict(
+            "os.environ",
+            MAINTENANCE_FIX="approved",
+            MAINTENANCE_KILL="off",
+            GITHUB_REF="refs/heads/main",
+            GITHUB_EVENT_NAME="workflow_run",
+            SOURCE_EVENT="schedule",
+            SOURCE_SHA="abc",
+            GITHUB_SHA="abc",
+        ):
+            self.assertTrue(enabled(TEST_POLICY))
+            for override in (
+                {"SOURCE_EVENT": "pull_request"},
+                {"SOURCE_SHA": "old"},
+                {"MAINTENANCE_KILL": "on"},
+                {"GITHUB_REF": "refs/heads/other"},
+                {"MAINTENANCE_FIX": "off"},
+            ):
+                with patch.dict("os.environ", **override):
+                    self.assertFalse(enabled(TEST_POLICY))
+
+    def test_triage_requires_current_report(self):
+        data = {
+            "mode": "seo",
+            "sha": "current",
+            "issues": [{"type": "case", "status": "new"}],
+        }
+        self.assertTrue(eligible(TEST_POLICY, data, "current"))
+        with self.assertRaises(ValueError):
+            eligible(TEST_POLICY, data, "old")
+        self.assertFalse(eligible(dict(TEST_POLICY, kill=True), data, "current"))
+        self.assertFalse(eligible(TEST_POLICY, dict(data, mode="health"), "current"))
+        data["issues"][0]["status"] = "resolved"
+        self.assertFalse(eligible(TEST_POLICY, data, "current"))
+
+    def test_push_and_daily_share_ticket(self):
+        from incidents import sync
+
+        data = {
+            "mode": "regression",
+            "issues": [
+                {"id": "b" * 20, "priority": "P0", "status": "new"},
+                {"id": "c" * 20, "priority": "P2", "status": "new"},
+            ],
+        }
+        calls = []
+        sync(data, [], "url", lambda path, body: calls.append(body))
+        self.assertEqual(len(calls), 1)
+        self.assertEqual(calls[0]["title"], "[Motoopen seo] " + "b" * 20)
+        existing = [
+            {
+                "title": calls[0]["title"],
+                "user": {"login": "github-actions[bot]"},
+                "state": "open",
+            }
+        ]
+        sync(
+            dict(data, mode="seo"),
+            existing,
+            "url",
+            lambda path, body: calls.append(body),
+        )
+        self.assertEqual(len(calls), 1)
+
     def test_ticket_lifecycle(self):
         from incidents import sync
 
@@ -266,7 +367,7 @@ class IncidentTests(unittest.TestCase):
                 Path("/tmp"),
                 Path("/tmp"),
                 Report(),
-                dict(CFG["fix"], landing=["/x.html"] * 6),
+                dict(TEST_POLICY, landing=["/x.html"] * 6),
             )
 
     def test_kill_switch(self):
@@ -276,8 +377,8 @@ class IncidentTests(unittest.TestCase):
             GITHUB_REF="refs/heads/main",
             GITHUB_EVENT_NAME="workflow_dispatch",
         ):
-            self.assertTrue(enabled(dict(CFG["fix"], enabled=True, kill=False)))
-            self.assertFalse(enabled(dict(CFG["fix"], enabled=True, kill=True)))
+            self.assertTrue(enabled(dict(TEST_POLICY, enabled=True, kill=False)))
+            self.assertFalse(enabled(dict(TEST_POLICY, enabled=True, kill=True)))
 
 
 class Network(unittest.TestCase):
