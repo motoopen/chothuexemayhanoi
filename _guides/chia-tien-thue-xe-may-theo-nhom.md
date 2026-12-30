@@ -72,3 +72,5 @@ Trường hợp có khoản bị giữ lại, hãy xin căn cứ và kiểm tra 
 Nếu Dũng ở lại đến trưa ngày hai, nhóm có thể thỏa thuận chia đôi phần thuê buổi sáng và để Chi chịu phần còn lại. Đây là quy ước nội bộ. Hóa đơn của cửa hàng vẫn theo kỳ thuê đã xác nhận, trừ khi hai bên đồng ý điều chỉnh.
 
 Nếu xăng được đổ một lần cho cả hai ngày, dùng tổng của từng xe rồi chia theo quãng đường hoặc theo số ngày sử dụng đã thống nhất. Đừng vừa tính tiền đổ xăng vừa cộng thêm dự toán ban đầu. Khi hoàn tất, gửi cả bảng lẫn ảnh chứng từ phù hợp cho nhóm tự kiểm tra.
+
+Nếu cả bốn người luôn đi cùng nhau, hãy [so tiền thuê hai xe với tiền ô tô theo chuyến]({{ '/blog/nhom-4-nguoi-thue-xe-may-hay-o-to-ha-noi/' | relative_url }}) trước khi chia ngân sách.

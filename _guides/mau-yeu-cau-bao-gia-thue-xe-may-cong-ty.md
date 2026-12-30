@@ -79,3 +79,5 @@ Giả sử một báo giá nhận đủ tám xe từ đầu tháng, còn báo gi
 Trong bảng trình duyệt, đặt tổng chi dự kiến cạnh số tiền lớn nhất cần tạm ứng. Cột đầu phục vụ quyết định mua dịch vụ. Cột sau giúp người phụ trách chuẩn bị đủ tiền vào ngày nhận. Xem lại [cách đối chiếu khoản cọc]({{ '/coc-va-hoan-coc.html' | relative_url }}) trước khi cộng các khoản được hoàn.
 
 Khi đã chọn phương án, gửi lại bản cuối có ngày sửa, mã đợt và người phê duyệt. Đề nghị bên cung cấp xác nhận lịch bằng chính các mã này để nhân viên nhận xe không dùng nhầm báo giá cũ.
+
+Nếu ngày bàn giao dự án còn thay đổi, hãy yêu cầu hai phương án để [so sánh gia hạn theo tháng và theo từng đợt]({{ '/blog/gia-han-doi-xe-may-theo-tien-do-du-an/' | relative_url }}).
