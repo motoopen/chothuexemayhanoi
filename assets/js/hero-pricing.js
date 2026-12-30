@@ -34,6 +34,23 @@
   // start with the vertical list, retaining an explicit path to all vehicles.
   const compare = document.querySelector('.lb-compare');
   if (compare) {
+    // Derive small-screen row labels from the real headers, including merged cells.
+    const ledger = document.querySelector('#lb-ledger table');
+    const labels = [...ledger.tHead.rows[0].cells].map(cell => cell.textContent);
+    ledger.setAttribute('role', 'table');
+    ledger.querySelectorAll('thead, tbody').forEach(group => group.setAttribute('role','rowgroup'));
+    for (const row of ledger.rows) {
+      row.setAttribute('role','row');
+      let column = 0;
+      for (const cell of row.cells) {
+        if (cell.tagName === 'TD') {
+          cell.setAttribute('role','cell');
+          if (cell.colSpan === 1) cell.dataset.label = labels[column];
+        } else cell.setAttribute('role',cell.scope === 'row' ? 'rowheader' : 'columnheader');
+        column += cell.colSpan;
+      }
+    }
+    ledger.classList.add('lb-stacked');
     const buttons = [...compare.querySelectorAll('button')];
     function showPrices(selected) {
       buttons.forEach(button => {

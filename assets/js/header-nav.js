@@ -53,6 +53,18 @@
     drawer.setAttribute('aria-modal', 'true');
     drawer.setAttribute('aria-label', 'Menu');
     if (hamburger) hamburger.setAttribute('aria-controls', 'drawer');
+    var closeButton = document.getElementById('lb-close');
+    closeButton?.addEventListener('click', function () { overlay?.click(); });
+    drawer.addEventListener('keydown', function (e) {
+      if (e.key !== 'Tab' || !drawer.classList.contains('open')) return;
+      const nodes = Array.from(drawer.querySelectorAll('button:not(:disabled), a[href]'))
+        .filter(node => node.getClientRects().length && getComputedStyle(node).visibility === 'visible');
+      const start = nodes[0], end = nodes[nodes.length - 1];
+      if (e.shiftKey && e.target === start || !e.shiftKey && e.target === end) {
+        e.preventDefault();
+        (e.shiftKey ? end : start)?.focus();
+      }
+    });
     var wasOpen = null;
     function sync() {
       var open = drawer.classList.contains('open');

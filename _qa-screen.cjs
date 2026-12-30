@@ -13,7 +13,11 @@ const fs=require('fs');
   const check=(name,result)=>report.push([name,result]);
   page.on('pageerror', e =>check('pageerror',e.message));
   page.on('response',r=>{if(r.status()>=400&&r.url().startsWith(url))check('http',r.url())});
-  await page.route('**/*',route=>route.request().url().startsWith(url)?route.continue():route.abort());
+  await page.route('**/*',route=>{
+    const req = route.request().url();
+    if (req === 'https://motoopen.github.io/chothuexemayhanoi/motoai_v39_modelfirst_nomarkdown_nolink.js')return route.fulfill({contentType:'application/javascript',body:fs.readFileSync('_site/motoai_v39_modelfirst_nomarkdown_nolink.js')});
+    return req.startsWith(url)?route.continue():route.abort();
+  });
   const wait=(time=190)=>page.waitForTimeout(time);
   const snap=async(name)=>{await wait();await page.screenshot({path:'screens/'+name+'.jpg',quality:91,timeout:5500})};
   const viewport=async(w,h=844)=>{await page.setViewportSize({width:w,height:h});await wait(100)};
@@ -42,7 +46,7 @@ const fs=require('fs');
       await page.locator('.lb-switch button').last().click({timeout:3500}); await wait(650);
       check('carousel',await page.locator('#lb-fleet').evaluate(e=>e.scrollLeft));
       await jump('#bang-gia-thue-xe'); await snap('rates');
-      await jump('.mapp-steps'); await snap('steps');
+      await jump('.mapp-steps'); await snap('steps');await jump('#mapp-giao');await snap('handover');
       await jump('.lb-book');await snap('book');
       await jump('.footer-rental-grid'); await snap('footer');
       await page.evaluate(()=>scrollTo({top:0,behavior:'instant'}));
@@ -59,13 +63,14 @@ const fs=require('fs');
       await jump('#bang-gia-thue-xe');
       await page.locator('.lb-compare button').last().click({timeout:2800});
       check('priceSwitch',await page.locator('#lb-ledger').isVisible());
-      await snap('priceMobile');
+      await snap('priceMobile');await axe('compare');
+      await jump('#mapp-giao');await snap('mpickup');
       await go();
       await page.locator('#hamburger').click({timeout:3000});await wait(440);
       check('menu',await page.locator('#drawer').getAttribute('aria-hidden')); await snap('menu');
       await page.keyboard.press('Escape');await wait(400);
       check('escape',await page.locator('#drawer').getAttribute('aria-hidden'));
-      await page.locator('#toggle-dark-mobile').click({timeout:3500});await wait(430);await snap('night');
+      await page.locator('#toggle-dark-mobile').click({timeout:3500});await wait(430);await snap('night');await axe('night');
       await jump('#chon-xe');await snap('mfleet');
       await jump('#bang-gia-thue-xe');await snap('mrates');
       await jump('.lb-book'); await snap('mbook');
@@ -77,7 +82,7 @@ const fs=require('fs');
       await page.emulateMedia({reducedMotion:'no-preference'});
     }
     for (const [name,path] of [['guide','dat-xe.html'],['prices','banggia.html'],['article','blog/xe-ga-hay-xe-so/'],['list','blog/']]) {
-      await viewport(390); await go(path); await inspect(name); await snap(name); if(name==="guide")await axe("guide");
+      await viewport(390); await go(path); await inspect(name); await snap(name); await axe(name);
       await viewport(1366,880); await inspect('wide'+name); await snap('wide'+name);
     }
   } catch (e){check('exception',e.message)}
@@ -106,6 +111,13 @@ for (let [source,output] of [['index.html','Motoopen-Long-Bien.html']]) {
  fs.writeFileSync('screens/'+output,html);
 }
 
+  const offline=await browser.newPage({viewport:{width:390,height:844},serviceWorkers:'block'});
+  offline.on('pageerror',e=>check('preview-error',e.message));
+  await offline.goto(require('url').pathToFileURL(process.cwd()+'/screens/Motoopen-Long-Bien.html').href,{waitUntil:'load'});
+  await offline.waitForTimeout(400);
+  await offline.locator('[data-plan=week]').click({timeout:2500});
+  check('preview',await offline.evaluate(()=>[document.querySelector('#hminiPrice').textContent, document.querySelector('.lb-photo img').naturalWidth, document.documentElement.scrollWidth, document.fonts.check('900 14px "Font Awesome 6 Free"')]));
+  await offline.screenshot({path:'screens/offline.jpg',quality:90});
   } catch(e) {check('portable',e.message)}
   fs.writeFileSync('screens/results.json',JSON.stringify(report,null,2));
   console.log(JSON.stringify(report));

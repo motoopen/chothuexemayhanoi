@@ -411,7 +411,7 @@ body {height:auto; min-height:100%; background:var(--bg); color:var(--text)}
 body :focus-visible {outline:3px solid var(--accent); outline-offset:3px}
 body button {font:inherit; cursor:pointer}
 body :is(.mapp-btn,.pill-btn,.hmini-btn,.sx-cta a) {border-radius:6px!important; box-shadow:none!important}
-body :is(.mapp-btn.primary,.pill-primary,.hmini-btn.primary,.sx-cta a.primary,.contact-fab,.toc-fab) {background:var(--lb-red)!important; color:white!important}
+body :is(.mapp-btn.primary,.pill-primary,.hmini-btn.primary,.sx-cta a.primary,.contact-fab) {background:var(--lb-red)!important; color:white!important}
 body :is(.mapp-btn.green,.mapp-btn.pill-zalo,.pill-zalo) {background:var(--text)!important; color:var(--bg)!important}
 body .topbar#topbar {
   position:fixed; inset:0 0 auto; margin:0; width:100%; max-width:none;
@@ -438,6 +438,18 @@ body .topbar#topbar {
 #topbar .dropdown-menu {border-radius:6px!important; max-height:calc(100dvh - var(--lb-height)); overflow:auto}
 body .drawer {background:var(--surface); border-radius:0; max-height:100dvh; overscroll-behavior:contain}
 body .drawer .menu-item {min-height:46px}
+body #drawer .menu-submenu:not(.open) {visibility:hidden}
+body #drawer .menu-submenu.open {max-height:none}
+body #drawer .menu-block {background:none; box-shadow:none; border:0; padding-inline:0}
+body #drawer .menu-grid-item i {color:var(--accent)}
+body #drawer .menu-grid-item {font-weight:600; padding-block:12px}
+body #drawer {padding-top:calc(16px + env(safe-area-inset-top))}
+body #drawer .drawer-header img {width:38px; height:38px}
+#lb-close {border:none; background:transparent; color:inherit; margin-left:auto; min-height:44px; min-width:44px; padding:0; font-size:1.8rem}
+body #mta-header {background:#262521}
+body #mta-root {--m-blue:var(--lb-red)}
+body #mta-root #mta-card {border-radius:9px}
+body #mta-card .bar .actions {align-items:center}
 body .bottom-appbar {
   border:0; border-top:1px solid var(--hairline); background:var(--surface)!important;
   box-shadow:none!important; border-radius:0; width:100%; padding-bottom:env(safe-area-inset-bottom);
@@ -661,11 +673,30 @@ a.lb-more {color:inherit}
 #mapp .mapp-table th:first-child {position:sticky; left:0; background:var(--surface-2); text-align:left}
 #mapp .mapp-table td,#mapp .mapp-table th {padding:15px 12px}
 #mapp .mapp-table tbody tr:hover {background:var(--accent-soft)}
+@media (max-width:740px) {
+  #mapp #lb-ledger {background:none; border:0; overflow:visible}
+  #mapp .lb-stacked, #mapp .lb-stacked :is(caption,tbody,tr,th,td) {display:block; min-width:0; width:100%; max-width:none; text-align:left}
+  #mapp .lb-stacked thead {position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%)}
+  #mapp .lb-stacked caption {white-space:normal; padding:0 0 18px}
+  #mapp .lb-stacked tbody tr {margin-bottom:16px}
+  #mapp .lb-stacked tbody th:first-child {position:static; width:100%; max-width:none; padding:12px; border:0}
+  #mapp .lb-stacked td[data-label] {display:flex; justify-content:space-between; gap:10px; text-align:right}
+  #mapp .lb-stacked td[data-label]::before {content:attr(data-label); color:var(--muted); font-weight:500; text-align:left}
+}
 #mapp :is(.mapp-text,.mapp-note,.seoo-text,.mapp-list) {line-height:1.72; max-width:74ch}
 #mapp .mapp-note {font-size:.94rem}
 #mapp .seoo-cta-band {display:flex; align-items:center; flex-wrap:wrap; gap:12px; background:var(--surface-2); border:0; padding:20px; margin:24px 0 0; border-radius:6px}
 #mapp .seoo-cta-band p {margin:0 auto 0 0; color:var(--text)}
-#mapp #mapp-giao {background:#242421; color:#f6f4ed; display:grid; grid-template-columns:.85fr 1.15fr; align-items:center; gap:26px}
+#mapp #mapp-giao {background:#242421; color:#f6f4ed; display:grid; grid-template-columns:1.1fr 1fr; padding:0}
+.lb-handover {position:relative; overflow:hidden; min-height:24vw}
+.lb-handover img {position:absolute; width:100%; height:100%; display:block; object-fit:cover; object-position:43% 50%}
+.lb-pickup {align-self:center; padding:4.8vw var(--lb-gutter) 4.8vw 4vw}
+#mapp #mapp-giao .lb-pickup h2 {font-size:clamp(2rem,3.2vw,3.6rem); line-height:1.12; letter-spacing:-.045em; margin:0 0 1.5rem}
+#mapp #mapp-giao .lb-pickup ul {padding-left:18px}
+@media(max-width:820px) {
+  .lb-handover {aspect-ratio:2; width:100%}
+  .lb-pickup {padding:26px var(--lb-gutter) 36px}
+}
 #mapp #mapp-giao :is(h2,ul,li,strong) {color:inherit; margin:0}
 #mapp #mapp-giao li {margin-block:.45em}
 #mapp #mapp-giao li::marker {color:#ff8679}
@@ -746,6 +777,7 @@ body .hero-mini .hmini-sub {font-weight:400; margin-top:14px}
 body .hero-mini .hmini-badge {font-size:.9rem; padding:0 6px 0 0; background:none; border:none; font-weight:500}
 body .hero-mini .hmini-cta {margin-top:18px}
 body .hero-mini .hmini-tiles {border:0; box-shadow:none; padding:0; background:none}
+body .hero-mini .hmini-tiles::before {content:""; display:block; aspect-ratio:2; margin-bottom:16px; background:url("../images/brand/nhan-xe.webp") center/cover no-repeat}
 body .hero-mini .hmini-tiles .grid {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 14px}
 body .hero-mini .hmini-tile {border:0; border-top:1px solid var(--hairline); flex-direction:row; text-align:left; color:var(--text); background:none; box-shadow:none; border-radius:0; padding:15px 0; gap:8px; font-weight:600}
 body .hero-mini .hmini-tile:hover {color:var(--accent); box-shadow:none!important; transform:none!important}
@@ -757,9 +789,10 @@ body .hero-mini .hmini-stat i {color:var(--accent)}
 body .hero-mini .hmini-price {font-size:1.08rem}
 body .hero-mini #hminiDeposit {color:var(--muted)}
 body .hero-mini .hmini-price #hminiPrice {color:var(--accent)}
-body:not(.long-bien) .toc-fab {height:44px; width:44px; font-size:1.35rem; box-shadow:none; z-index:1601}
+body:not(.long-bien) .toc-fab {background:var(--surface); color:var(--text); height:44px; width:44px; font-size:1.35rem; box-shadow:none; z-index:1601}
 @media (max-width:1120px) {
-  body:not(.long-bien) .toc-fab {top:calc((var(--lb-height) - 44px)/2); bottom:auto; left:auto; right:calc(var(--lb-gutter) + 92px); transform:none!important; background:none!important; color:var(--text)!important; border:0}
+  body:not(.long-bien) #tocFab.toc-fab {font-size:0; box-shadow:none!important; top:calc((var(--lb-height) - 44px)/2); bottom:auto; left:auto; right:calc(var(--lb-gutter) + 92px); transform:none!important; background:none!important; color:var(--text)!important; border:0}
+  body:not(.long-bien) .toc-fab::before {content:""; width:20px; height:16px; background:repeating-linear-gradient(to bottom,currentColor 0 2px,transparent 2px 7px); mask-image:linear-gradient(90deg,black 0 3px,transparent 3px 6px,black 6px)}
   body:not(.long-bien) .toc-drawer {left:auto; right:var(--lb-gutter); top:var(--lb-height); transform:none}
   body:not(.long-bien):has(.drawer.open) .toc-fab {visibility:hidden}
 }
@@ -795,6 +828,7 @@ body footer.premium.app-footer :focus-visible {outline-color:var(--footer-accent
   @supports (animation-timeline:scroll()) {
     .lb-progress {position:absolute; bottom:0; left:0; width:100%; height:2px; background:var(--accent); transform-origin:left; animation:lb-distance linear both; animation-timeline:scroll(root block)}
     @media (min-width:1000px) {
+      .lb-handover img {animation:lb-approach linear reverse both; animation-timeline:view(); animation-range:entry 0% entry 100%}
       .lb-photo img {transform-origin:72% 50%; animation:lb-approach linear both; animation-timeline:view(); animation-range:exit 0% exit 100%}
     }
   }
