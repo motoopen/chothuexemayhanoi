@@ -1,13 +1,15 @@
 """Synthetic fixtures only. Run with unittest discover -s scripts/maintenance."""
 
 import importlib.util
+import shutil
+import subprocess
 import tempfile
 import unittest
 from pathlib import Path
 from unittest.mock import patch
 
 from browser import exercise, serve
-from fix import correct, enabled, plan
+from fix import correct, enabled, plan, prepare
 from health import probe, public, rotate
 from report import BASE, CFG, Report
 from run import regression
@@ -124,6 +126,55 @@ class Fixtures(unittest.TestCase):
         folder.mkdir(parents=True)
         (folder / "Car.jpg").write_bytes(b"fixture")
         return dict(CFG["fix"], assets=[{"src": old, "page": "cars.html"}])
+
+    @unittest.skipUnless(shutil.which("jekyll"), "Jekyll integration")
+    def test_proposal_in_disposable_repository(self):
+        policy = self.setup_fix()
+        policy.update(enabled=True, kill=False)
+        src = policy["assets"][0]["src"]
+        self.page("cars.html", f'<img alt="Car" width="50" height="50" src="{src}">')
+        (self.site / "scripts").mkdir()
+        (self.site / "scripts/run_qa.sh").write_text(
+            'set -eu\ngrep -q "Car.jpg" "$1/cars.html"\n'
+        )
+
+        def local(*args):
+            return (
+                subprocess.check_output(["git", *args], cwd=self.site).decode().strip()
+            )
+
+        local("init", "-q")
+        local("add", "--", ".")
+        local(
+            "-c",
+            "user.name=fixture",
+            "-c",
+            "user.email=fixture@example.invalid",
+            "commit",
+            "-qm",
+            "fixture",
+        )
+        sha = local("rev-parse", "HEAD")
+        with tempfile.TemporaryDirectory() as temp:
+            out = Path(temp)
+            with (
+                patch("fix.ROOT", self.site),
+                patch.dict(CFG, fix=policy),
+                patch.dict(
+                    "os.environ",
+                    MAINTENANCE_FIX="approved",
+                    GITHUB_REF="refs/heads/main",
+                    GITHUB_EVENT_NAME="workflow_dispatch",
+                    GITHUB_STEP_SUMMARY="",
+                    GITHUB_SHA=sha,
+                    GITHUB_OUTPUT=str(out / "outputs"),
+                ),
+            ):
+                prepare(out)
+            self.assertEqual((out / "base.txt").read_text(), sha)
+            self.assertEqual(local("diff", "--name-only"), "cars.html")
+            self.assertTrue((out / "fix.patch").is_file())
+            self.assertEqual(local("rev-parse", "HEAD"), sha)
 
     def test_fix_unique(self):
         policy = self.setup_fix()

@@ -251,7 +251,7 @@ def indexing(site, report):
             BASE + "sitemap.xml",
             "sitemap",
             "P1",
-            e,
+            e.strerror if isinstance(e, OSError) else e,
             "Missing or malformed XML",
             "Review Jekyll sitemap template",
         )

@@ -1,0 +1,65 @@
+Local Jekyll gate and matrix (temporary checkout)
+Link integrity: 368 HTML pages, 56660 internal refs checked.
+PASS: no broken internal links, fragments, CSS assets, or runtime paths.
+Blog QA: 301 generated articles checked.
+PASS: blog titles, H1, meta, canonical, sitemap, image alt, schema, one internal link per paragraph, <=8 body links, FAQ 3-8 (HTML only) and shared components.
+compare: 330 pages / 631 JSON-LD blocks checked against qa/schema-baseline.json
+SCHEMA LOCK OK: structured data identical to baseline
+LOCAL QA PASS
+matrix: 367 URLs (367 PASS / 0 FAIL); 351 keywords; 5749 links; 3 cannibalization flags
+
+Unit and integration tests (temporary paths normalized)
+test_base (test_maintenance.Fixtures.test_base) ... ok
+test_broken (test_maintenance.Fixtures.test_broken) ... ok
+test_canonical (test_maintenance.Fixtures.test_canonical) ... ok
+test_case (test_maintenance.Fixtures.test_case) ... ok
+test_duplicate (test_maintenance.Fixtures.test_duplicate) ... ok
+test_fix_sitemap (test_maintenance.Fixtures.test_fix_sitemap) ... ok
+test_fix_unique (test_maintenance.Fixtures.test_fix_unique) ... ok
+test_fragment (test_maintenance.Fixtures.test_fragment) ... ok
+test_hero (test_maintenance.Fixtures.test_hero) ... ok
+test_history (test_maintenance.Fixtures.test_history) ... ok
+test_html_escape (test_maintenance.Fixtures.test_html_escape) ... ok
+test_image (test_maintenance.Fixtures.test_image) ... ok
+test_jsonld (test_maintenance.Fixtures.test_jsonld) ... ok
+test_lock (test_maintenance.Fixtures.test_lock) ... ok
+test_mixed (test_maintenance.Fixtures.test_mixed) ... ok
+test_mobile_overflow (test_maintenance.Fixtures.test_mobile_overflow) ... ok
+test_orphan (test_maintenance.Fixtures.test_orphan) ... ok
+test_paragraph (test_maintenance.Fixtures.test_paragraph) ... ok
+test_proposal_in_disposable_repository (test_maintenance.Fixtures.test_proposal_in_disposable_repository) ... Configuration file: none
+            Source: <TEMP>
+       Destination: <TEMP>/before
+ Incremental build: disabled. Enable with --incremental
+      Generating...
+                    done in 0.012 seconds.
+ Auto-regeneration: disabled. Use --watch to enable.
+Configuration file: none
+            Source: <TEMP>
+       Destination: <TEMP>/after
+ Incremental build: disabled. Enable with --incremental
+      Generating...
+                    done in 0.021 seconds.
+ Auto-regeneration: disabled. Use --watch to enable.
+ok
+test_protected (test_maintenance.Fixtures.test_protected) ... ok
+test_regression (test_maintenance.Fixtures.test_regression) ... ok
+test_regression_clean (test_maintenance.Fixtures.test_regression_clean) ... ok
+test_schema_conflict (test_maintenance.Fixtures.test_schema_conflict) ... ok
+test_schema_untouched (test_maintenance.Fixtures.test_schema_untouched) ... ok
+test_sitemap (test_maintenance.Fixtures.test_sitemap) ... ok
+test_wrong_target (test_maintenance.Fixtures.test_wrong_target) ... ok
+test_fix_budget (test_maintenance.IncidentTests.test_fix_budget) ... ok
+test_kill_switch (test_maintenance.IncidentTests.test_kill_switch) ... ok
+test_ticket_lifecycle (test_maintenance.IncidentTests.test_ticket_lifecycle) ... ok
+test_chain (test_maintenance.Network.test_chain) ... ok
+test_loop (test_maintenance.Network.test_loop) ... ok
+test_private (test_maintenance.Network.test_private) ... ok
+test_retry (test_maintenance.Network.test_retry) ... ok
+test_rotation (test_maintenance.Network.test_rotation) ... ok
+test_status (test_maintenance.Network.test_status) ... ok
+
+----------------------------------------------------------------------
+Ran 35 tests in 3.956s
+
+OK
