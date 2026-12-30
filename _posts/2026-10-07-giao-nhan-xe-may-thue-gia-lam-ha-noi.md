@@ -30,6 +30,8 @@ Hãy mở lại địa chỉ bạn từng dùng để gọi xe về căn hộ. N
 
 Khi [tra điểm giao nhận tại Gia Lâm]({{ '/khu-vuc-phuc-vu.html' | relative_url }}), chuẩn bị hai ghim riêng, một ghim ở lối vào cho khách và một ghim ở sảnh. Nếu khách ngoài phải đăng ký vào khu, hỏi ban quản lý về điểm gặp bên ngoài rồi thống nhất phí và giờ tới đó.
 
+Nếu cổng chính cách tòa nhà khá xa, hãy [chọn điểm giao xe trong khu chung cư]({{ '/blog/giao-xe-may-thue-tai-chung-cu-ha-noi/' | relative_url }}) theo lối xe máy được phép đi, rồi gửi ghim tại đúng điểm gặp.
+
 ## Nhận tại điểm hẹn giữa phố
 
 Điểm hẹn hợp khách công tác hoặc khách đang di chuyển qua cầu vào trung tâm: hẹn tại một góc phố dễ tìm như gần đầu đường lớn hoặc trước một quán quen. Ưu điểm là không mất giờ đến cửa hàng, và có thể nhận lúc đang đi giữa chừng. Nhược điểm là không có bàn giao đầy đủ: mũ, pin hoặc xăng phải kiểm nhanh tại chỗ theo checklist trong bài [checklist nhận xe máy điện]({{ '/blog/checklist-nhan-xe-may-dien/' | relative_url }}) hoặc bản dành cho nhóm xăng trong bài checklist nhận xe 50cc. Trời mưa gần thì cân phần giao xe đường ướt trong bài thuê xe máy điện mùa mưa.

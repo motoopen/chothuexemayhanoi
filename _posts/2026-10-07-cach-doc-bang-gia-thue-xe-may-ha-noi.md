@@ -34,6 +34,8 @@ Bạn nhận xe lúc 17 giờ thứ Hai và trả lúc 10 giờ thứ Tư. Kho�
 
 Hãy hỏi “Nếu trả đúng 10 giờ thứ Tư thì riêng tiền xe là bao nhiêu? Nếu trả lúc 17 giờ cùng ngày thì giá có thay đổi không?” Khi đã có giá cho cả kỳ, chọn mục trọn gói trong [bảng dự toán tiền thuê]({{ '/du-toan-chi-phi.html' | relative_url }}). Nhập tổng đã báo một lần, tránh nhân tiếp với số ngày.
 
+Với lịch hai tuần chỉ đi làm từ thứ Hai đến thứ Sáu, thử [so giá thuê liền kỳ với 10 ngày sử dụng]({{ '/blog/thue-xe-may-di-thuc-tap-10-ngay-lam-viec/' | relative_url }}) để biết khoản chênh có đáng cho hai lần nhận và trả xe không.
+
 ## Các dòng xe khác nhau khác giá
 
 Bảng giá thường chia theo dòng: xe số phổ thông rẻ nhất, xe ga cao hơn, xe máy điện có mức riêng tùy dòng xe. Đừng chỉ nhìn dòng rẻ nhất, vì chặng đi dài hoặc chở thêm người có khi đáng chọn dòng êm hơn. Danh sách dòng xe hiện có nằm ở trang [các loại xe cho thuê]({{ '/loaixe.html' | relative_url }}), mô tả từng dòng để bạn đối chiếu với mức giá.

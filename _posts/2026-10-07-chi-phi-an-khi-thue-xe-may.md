@@ -26,6 +26,8 @@ Tổng chi phí thuê xe máy không dừng ở mức giá ngày, và bảy kho�
 
 Khoản thứ nhất là phí giao xe tận nơi, thường tính theo khoảng cách và khung giờ. Nhiều người chỉ nhớ phí giao đi mà quên khoản nhận xe về cuối kỳ. Hỏi trọn cả hai khung khi đặt, theo địa chỉ cụ thể của bạn.
 
+Nếu nhận và trả ở hai địa chỉ khác nhau, nên [hỏi phí riêng cho từng lượt]({{ '/blog/phi-giao-xe-thue-xe-may-ha-noi/' | relative_url }}) để tránh cộng hai lần một khoản đã nằm trong báo giá.
+
 ## Mang theo bao nhiêu nếu còn phải đặt cọc?
 
 Thử chia ghi chú trên điện thoại thành hai cột. Cột tiền chi gồm tiền thuê còn phải trả, giao nhận, xăng và gửi xe. Cột tiền tạm giữ ghi khoản cọc theo thỏa thuận cùng thời điểm dự kiến nhận lại. Nếu đã chuyển trước một phần tiền thuê, đánh dấu khoản đó để tránh tính thêm lần nữa.

@@ -62,6 +62,8 @@ Nếu hành lý đã chuyển hết sang B và bạn còn ở thêm một đêm,
 
 Bạn có thể nhắn “Em nhận xe ở A, xin đổi điểm trả sang cổng chính B lúc 17 giờ thứ Sáu. Anh chị xác nhận giúp em địa chỉ, người nhận và tổng phí sau khi đổi.” Giữ lịch cũ đến khi có xác nhận mới. Đừng tự để chìa khóa ở quầy lễ tân.
 
+Nếu phòng mới chưa sẵn sàng, hãy [tính giờ trả xe theo nơi giữ hành lý]({{ '/blog/thue-xe-sau-khi-tra-phong-ha-noi/' | relative_url }}) để không phải quay lại khách sạn cũ chỉ để lấy đồ.
+
 ## Kết luận
 
 Trả xe khác điểm cần xác nhận danh sách điểm hợp lệ, phí chặng chuyển, khung giờ và thủ tục hoàn cọc từ xa. So phí chuyển với chi phí tự vòng về trước khi chốt, và chuẩn bị sẵn bằng chứng hiện trạng cùng biên nhận khi trả. Làm đủ các bước, phương án một chiều trở thành lựa chọn tiết kiệm thời gian thật sự thay vì nguồn phí bất ngờ.

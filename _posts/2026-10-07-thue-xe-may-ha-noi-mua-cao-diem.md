@@ -32,6 +32,8 @@ Ngay khi mua vé đi Hà Nội, hãy hỏi cho cả kỳ nghỉ. Ví dụ, nếu
 
 Khi đã chọn chỗ ở, bổ sung điểm nhận vào [yêu cầu kiểm tra xe trống]({{ '/dat-xe.html' | relative_url }}). Trước ngày khởi hành, mở lại tin nhắn và xem bên cho thuê đã xác nhận giữ xe đến mấy giờ. Nếu chuyến đi bị lùi, hỏi lại ngay xem xe đã chọn còn phù hợp với giờ đến mới hay cần đổi phương án.
 
+Khi mẫu đã hỏi hết xe sát ngày đi, hãy [kiểm tra phương án đổi mẫu]({{ '/blog/doi-mau-xe-da-dat-truoc-khi-nhan/' | relative_url }}) và yêu cầu xác nhận lại cả giá lẫn tiền cọc.
+
 ## Kiểm tra giá có đổi theo mùa không
 
 Hỏi rõ mức giá trong khung cao điểm có điều chỉnh không, và các phụ phí như giao xe, ngoài giờ có thay đổi theo nhu cầu không. Nếu có điều chỉnh, hỏi mức cụ thể theo dòng xe để ước tổng chi phí thật, tránh nhầm mức niêm yết ngày thường. Ghi lại mức đã chốt để đối chiếu lúc ký hợp đồng. Kinh nghiệm các khoản ngoài giá thuê nằm trong bài [thuê xe máy dài hạn Hà Nội]({{ '/blog/thue-xe-may-dai-han-ha-noi/' | relative_url }}).

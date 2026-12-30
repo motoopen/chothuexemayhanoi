@@ -30,6 +30,8 @@ Nếu bạn sắp đi qua đường Nguyễn Văn Cừ, thử đặt thêm đi�
 
 Nếu vừa xuống xe khách và còn phải đưa hành lý về nhà, hãy [kiểm tra địa chỉ hẹn giao ở Long Biên]({{ '/khu-vuc-phuc-vu.html' | relative_url }}) trước. Gửi giờ bạn thực sự có mặt ở nhà. Cùng ở Long Biên vẫn cần xác nhận riêng phí giao đến từng địa chỉ và phí đến lấy lại xe.
 
+Nếu ở gần Nguyễn Văn Cừ, hãy [so thời gian tự đến lấy xe với chờ giao tại chỗ]({{ '/blog/giao-xe-tan-noi-hay-tu-den-nhan-xe/' | relative_url }}) trước khi dành cả buổi sáng để đợi ở sảnh.
+
 ## Nhận tại điểm hẹn giữa phố
 
 Điểm hẹn hợp khách công tác hoặc khách đang di chuyển qua cầu vào trung tâm: hẹn tại một góc phố dễ tìm như gần đầu đường lớn hoặc trước một quán quen. Ưu điểm là không mất giờ đến cửa hàng, và có thể nhận lúc đang đi giữa chừng. Nhược điểm là không có bàn giao đầy đủ: mũ, pin hoặc xăng phải kiểm nhanh tại chỗ theo checklist trong bài checklist nhận xe máy điện hoặc bản dành cho nhóm xăng trong bài [checklist nhận xe 50cc]({{ '/blog/checklist-nhan-xe-50cc/' | relative_url }}). Trời mưa gần thì cân phần giao xe đường ướt trong bài thuê xe máy điện mùa mưa.

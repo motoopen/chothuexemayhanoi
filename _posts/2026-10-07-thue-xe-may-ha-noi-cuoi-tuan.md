@@ -50,6 +50,8 @@ Chuẩn bị sẵn giấy tờ tùy thân bản gốc còn hiệu lực và gi�
 
 Trước khi trả, lau sạch xe mức cơ bản, đổ lại mức xăng như khi nhận nếu hợp đồng yêu cầu, và trình diện đúng khung đã hẹn. Nhờ người nhận xe xác nhận hiện trạng và ghi chú hoàn cọc rõ ràng, chụp lại biên nhận. Trả đúng giờ giúp bạn lấy lại cọc sớm và giữ uy tín cho lần thuê sau, kể cả khi bạn định thuê gói dài ngày hơn vào dịp sau, các khoản ngoài giá thuê nằm trong bài [thuê xe máy dài hạn Hà Nội]({{ '/blog/thue-xe-may-dai-han-ha-noi/' | relative_url }}).
 
+Chủ nhật trả phòng lúc trưa nhưng tối mới ra ga, bạn có thể [chọn giờ trả xe theo giờ lấy lại hành lý]({{ '/blog/thue-xe-sau-khi-tra-phong-ha-noi/' | relative_url }}) để tránh phải quay về khách sạn hai lần.
+
 ## Chuẩn bị sẵn phương án dự phòng
 
 Cuối tuần cũng là lúc dễ trễ giờ vì kẹt xe hoặc kế hoạch kéo dài hơn dự kiến. Trước khi nhận xe, hỏi cửa hàng chính sách trễ giờ trả và mức phí nếu có, để chủ động gọi trước thay vì im lặng trễ hẹn. Nếu lịch Chủ nhật có nguy cơ kéo dài, thương lượng trước khung trả muộn hơn một chút ngay lúc ký hợp đồng. Lưu địa chỉ điểm nhận vào bản đồ trên điện thoại để tìm đường nhanh khi vội, và chụp lại bản đồ khu để xe quanh nơi mình định tham quan. Có sẵn phương án, mọi thay đổi nhỏ của lịch đều không thành vấn đề lớn.

@@ -30,6 +30,8 @@ qa:
 
 Với app, bạn đặt xe trên điện thoại: chọn loại xe, khung giờ, điểm nhận hoặc yêu cầu giao xe, thanh toán hoặc đặt cọc trực tuyến. Ưu điểm là thao tác nhanh, thông tin đặt xe được ghi lại trên hệ thống, dễ so sánh nhiều lựa chọn. Với thuê trực tiếp, bạn liên hệ điểm cho thuê qua tin nhắn hoặc đến thẳng: ưu điểm là trao đổi trực tiếp, xem xe trước khi quyết, và dễ thương lượng các nhu cầu đặc biệt như giao tận nhà, đổi loại xe giữa kỳ thuê. Quy trình của hình thức thuê truyền thống được mô tả tại phần [thủ tục]({{ '/thutuc.html' | relative_url }}).
 
+Nếu người nhận đặt xe đề nghị chuyển sang một tài khoản ngoài ứng dụng, hãy [đối chiếu thông tin nơi cho thuê]({{ '/blog/kiem-tra-noi-dat-xe-may-online/' | relative_url }}) trước khi tiếp tục.
+
 ## Chuyển lịch đã chọn trên ứng dụng sang tin nhắn
 
 Giả sử ứng dụng hiển thị một chiếc xe phù hợp nhưng chỉ cho chọn ngày. Bạn định lấy xe lúc 15 giờ và trả lúc 18 giờ hôm sau. Ba giờ chênh lệch có thể làm thay đổi tổng tiền. Hãy gửi đủ hai mốc và hỏi bên nhận đặt xe xem số tiền trên màn hình đã tính tới 18 giờ chưa.

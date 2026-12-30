@@ -40,6 +40,8 @@ Nhiều người chỉ hỏi phí giao mà quên phí nhận xe lại cuối gó
 
 Cách so đơn giản: lấy phí giao hai đầu cộng giá thuê, so với giá thuê cộng chi phí và thời gian tự đi đến điểm nhận rồi về. Với khách ở gần điểm nhận, tự đến là phương án rẻ và nhanh. Với khách ở xa hoặc lịch kín, phí giao là khoản đáng tiền để đổi lấy thời gian. Mức giá các gói nằm ở trang bảng giá, các dòng xe tại trang [các loại xe cho thuê]({{ '/loaixe.html' | relative_url }}).
 
+Nếu phí giao gần bằng chi phí đi đến cửa hàng, hãy [so thời gian chờ giao với thời gian tự đến nhận]({{ '/blog/giao-xe-tan-noi-hay-tu-den-nhan-xe/' | relative_url }}) cho cả chiều lấy và chiều trả.
+
 ## Kỹ thuật chốt khung giao gọn chi phí
 
 Gộp nhu cầu để tối ưu phí: nếu gia đình hoặc nhóm bạn cùng thuê nhiều xe, yêu cầu giao một lần một địa điểm để phí giao tính gói thay vì từng xe. Chọn khung giao giữa trưa hoặc tối muộn né phụ phí giờ cao điểm. Chuẩn bị sẵn giấy tờ tùy thân và giấy phép lái phù hợp để ký ngay tại chỗ, tiết kiệm thêm một lần chờ, điều khoản nằm ở trang thủ tục thuê xe. Kinh nghiệm đầy đủ cho lần đầu thuê nằm trong bài [thuê xe máy Hà Nội lần đầu]({{ '/blog/thue-xe-may-ha-noi-lan-dau/' | relative_url }}).

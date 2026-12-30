@@ -26,6 +26,8 @@ Phố Cổ khác các khu khác một điểm then chốt: chỗ đỗ xe hiếm
 
 Tiện và phù hợp đa số khách du lịch ở homestay hoặc khách sạn trong khu: xe giao tận nơi, ký hợp đồng tại quầy lễ tân, khỏi kéo vali qua ngõ. Điểm phải kiểm trước: chỗ đỗ xe qua đêm. Hỏi khách sạn cụ thể: có sân trong không, có phải dắt xe qua ngõ hẹp không, và có tốn phí giữ xe quanh khu không. Nếu khách sạn không có chỗ đỗ an toàn, cân nhận tại cửa hàng gần khu để tiện sáng hôm sau lấy xe khỏi phải dắt xa.
 
+Ở căn hộ tự nhận phòng trong ngõ, bạn có thể [hẹn người giao xe khi không có lễ tân]({{ '/blog/nhan-xe-may-tai-homestay-khong-le-tan/' | relative_url }}) bằng tên cửa hàng ở đầu ngõ thay vì gửi mã cửa.
+
 ## Khi xe không vào được phố có khách sạn
 
 Nếu ở trong Phố Cổ, hãy hỏi lễ tân một câu cụ thể trước giờ hẹn. “Từ cửa khách sạn, em đi bộ theo hướng nào để ra chỗ có thể nhận xe lúc 19 giờ?” Lối ngắn nhất trên bản đồ có thể đi qua đoạn chỉ dành cho người đi bộ vào giờ đó.

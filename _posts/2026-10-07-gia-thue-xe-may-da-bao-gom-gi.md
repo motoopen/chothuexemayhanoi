@@ -38,6 +38,8 @@ Ví dụ, bạn đi hai người, muốn nhận xe ở khách sạn và tự man
 
 Với khoản đã gồm trong tiền thuê, ghi 0 vào ô phí riêng trong [bảng cộng chi phí]({{ '/du-toan-chi-phi.html' | relative_url }}). Khoản nào chưa được xác nhận thì để riêng trong ghi chú và hỏi lại trước khi chốt.
 
+Khi đổi sang mẫu khác, hãy [kiểm tra lại các điều kiện của xe thay thế]({{ '/blog/doi-mau-xe-da-dat-truoc-khi-nhan/' | relative_url }}) vì báo giá ban đầu có thể chỉ áp dụng cho chiếc đã chọn.
+
 ## Các khoản thường nằm ngoài giá niêm yết
 
 Nhóm hay gặp nhất gồm ba khoản. Thứ nhất là tiền xăng: nhiều gói yêu cầu trả xe với mức xăng nhận ban đầu, nếu thiếu tính theo giá đổ tại điểm trả. Thứ hai là phí giao xe tận nơi và nhận lại tại địa chỉ, tính theo khoảng cách. Thứ ba là phụ phí nhận hoặc trả ngoài giờ mở cửa. Ba khoản này hoàn toàn hợp lý, nhưng nếu không hỏi trước, tổng cuối sẽ vượt mốc niêm yết mà bạn đã tính. Hỏi cụ thể từng khoản qua trang [liên hệ]({{ '/lienhe.html' | relative_url }}) với đúng lịch dự kiến của mình.

@@ -38,6 +38,8 @@ Giả sử bạn cần 25 phút đi đến cửa hàng, trong khi bên giao dự
 
 Ngược lại, nếu khách sạn yêu cầu bạn có mặt ở cổng suốt thời gian chờ, phép tính trên sẽ thay đổi. Trước khi chọn, hãy xem [cách hẹn giao xe ở nơi lưu trú]({{ '/giao-xe-khach-san.html' | relative_url }}), thống nhất cuộc gọi khi gần tới và dành thêm thời gian để kiểm tra xe.
 
+Nếu chênh lệch thời gian không nhiều, hãy [đối chiếu phí giao và phí nhận lại]({{ '/blog/phi-giao-xe-thue-xe-may-ha-noi/' | relative_url }}) với tiền đi đến cửa hàng cho cả hai lượt.
+
 ## Khi nào tự đến nhận là tốt hơn
 
 Nếu bạn ở gần khu phố cổ, Ga Hà Nội hoặc các khu nhận xe tập trung, khoảng cách đi bộ ngắn khiến phụ phí giao xe trở nên thừa. Tự đến còn cho phép bạn chọn xe tại chỗ: ngồi thử, so vài chiếc, đổi nếu không ưng. Với người thuê dài hạn hoặc quen cửa hàng, sự kiểm soát này quan trọng hơn vài chục nghìn phụ phí. Cũng lưu ý hiện tượng ngược: một số nơi tính phí giao theo khoảng cách và theo giờ cao điểm, khiến lúc kẹt xe chi phí giao tăng lên; khi đó tự nhận vừa rẻ vừa nhanh hơn.
