@@ -55,6 +55,20 @@ class Fixtures(unittest.TestCase):
     def test_image(self):
         self.check('<img src="./missing.png">', "missing-asset")
 
+    def test_picture_responsive_fallback(self):
+        self.page(
+            "",
+            '<picture><source type="image/webp" srcset="small.webp 320w, big.webp 600w">'
+            '<img width="600" height="600" alt="Bike" src="bike.jpg"></picture>'
+            '<img width="600" height="600" alt="Other" src="other.jpg">',
+        )
+        items = self.audit().items.values()
+        for kind in ("format", "responsive"):
+            self.assertEqual([x["evidence"] for x in items if x["type"] == kind],
+                             ["img 1: other.jpg"])
+        self.assertTrue(any(x["type"] == "missing-asset" and "small.webp" in x["evidence"]
+                            for x in items))
+
     def test_jsonld(self):
         self.check('<script type="application/ld+json">{</script>', "jsonld")
 

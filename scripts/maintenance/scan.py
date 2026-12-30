@@ -66,9 +66,10 @@ def image_checks(doc, issue):
             >= 400
             or hero
         ):
-            sources = " ".join(
-                [src, img.get("srcset", ""), *img.xpath("../source/@srcset")]
-            )
+            # lxml's HTML parser may nest img under the void source element.
+            # Only look inside the owning picture, never an adjacent picture.
+            variants = img.xpath("ancestor::picture[1]//source/@srcset")
+            sources = " ".join([src, img.get("srcset", ""), *variants])
             if not re.search(r"\.(avif|webp)\b", sources, re.IGNORECASE):
                 issue(
                     "format",
@@ -77,7 +78,7 @@ def image_checks(doc, issue):
                     "No modern variant detected",
                     "Compare WebP/AVIF sizes",
                 )
-            if not img.get("srcset") and not img.xpath("../source/@srcset"):
+            if not img.get("srcset") and not any(v.strip() for v in variants):
                 issue(
                     "responsive",
                     "P3",

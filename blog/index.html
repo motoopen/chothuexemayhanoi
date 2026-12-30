@@ -6,6 +6,10 @@ permalink: /blog/
 ---
 {% include blog/collection-schema.html items=site.posts %}
 <main class="blog-shell" id="main" role="main">
+  <nav class="blog-breadcrumb" aria-label="Đường dẫn">
+    <a class="blog-breadcrumb-home" href="{{ '/' | relative_url }}">Trang chủ</a>
+    <span aria-hidden="true">›</span> <span aria-current="page">Blog</span>
+  </nav>
   <header class="blog-heading">
     <h1>Blog</h1>
     <p>Bài viết mới nhất từ {{ site.title }}</p>
@@ -53,16 +57,14 @@ permalink: /blog/
       {% for post in site.posts %}
       <article class="blog-item">
         <h2><a class="blog-title-link" href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
-        <p class="blog-meta">
-          {{ post.date | date: "%d/%m/%Y" }} • {{ post.author | default: site.author }}
-          {% if post.hub_category %}
-            {% assign p_parent = site.data.taxonomy.parents | where: "slug", post.hub_parent | first %}
-            {% assign p_child = p_parent.children | where: "slug", post.hub_category | first %}
-            • <a href="{{ p_child.url | relative_url }}">{{ p_child.label }}</a>
-          {% endif %}
+        <p class="blog-meta">{{ post.date | date: "%d/%m/%Y" }} • {{ post.author | default: site.author }}
+          {%- if post.hub_category -%}
+            {%- assign p_parent = site.data.taxonomy.parents | where: "slug", post.hub_parent | first -%}
+            {%- assign p_child = p_parent.children | where: "slug", post.hub_category | first -%}
+            {{ ' • ' }}<a href="{{ p_child.url | relative_url }}">{{ p_child.label }}</a>
+          {%- endif -%}
         </p>
         <p class="blog-excerpt">{{ post.excerpt | strip_html | truncate:180 }}</p>
-        <a class="mapp-btn ghost" href="{{ post.url | relative_url }}"><i class="fa-solid fa-arrow-right"></i> Đọc tiếp</a>
       </article>
       {% endfor %}
     {% endif %}
