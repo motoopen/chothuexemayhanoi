@@ -87,7 +87,11 @@
     move(e.key === 'ArrowRight' ? 1 : -1);
   });
   rail.addEventListener('scroll', update, {passive:true});
-  if ('ResizeObserver' in window) new ResizeObserver(update).observe(rail);
-  else window.addEventListener('resize', update);
-  update();
+  // The first observer notification already measures the rail after layout.
+  if ('ResizeObserver' in window) {
+    new ResizeObserver(update).observe(rail);
+  } else {
+    window.addEventListener('resize', update);
+    update();
+  }
 })();

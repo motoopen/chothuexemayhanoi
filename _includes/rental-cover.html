@@ -2,6 +2,10 @@
 <section class="lb-stage" aria-label="{% if include.heading %}Thuê xe máy nhanh{% else %}Thuê xe máy tháng Hà Nội giao tận nơi{% endif %}">
   <div class="lb-cover">
     <picture class="lb-photo">
+      {% if page.url == '/' or page.url == '/banggia.html' %}
+      <source type="image/avif" media="(max-width: 559px)" sizes="100vw"
+              srcset="{% include mobile-cover-srcset.html format='avif' %}">
+      {% endif %}
       <source media="(max-width: 559px)" sizes="100vw"
               srcset="{% include mobile-cover-srcset.html %}">
       <img src="{{ '/assets/images/brand/long-bien-1280.webp' | relative_url }}"

@@ -57,6 +57,7 @@ permalink: /blog/
       {% for post in site.posts %}
       <article class="blog-item">
         <h2><a class="blog-title-link" href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+        {% if forloop.index <= 12 %}
         <p class="blog-meta">{{ post.date | date: "%d/%m/%Y" }} • {{ post.author | default: site.author }}
           {%- if post.hub_category -%}
             {%- assign p_parent = site.data.taxonomy.parents | where: "slug", post.hub_parent | first -%}
@@ -65,6 +66,7 @@ permalink: /blog/
           {%- endif -%}
         </p>
         <p class="blog-excerpt">{{ post.excerpt | strip_html | truncate:180 }}</p>
+        {% endif %}
       </article>
       {% endfor %}
     {% endif %}

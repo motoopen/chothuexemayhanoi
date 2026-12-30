@@ -675,7 +675,9 @@ a.lb-more {color:inherit}
 #mapp .mapp-table td,#mapp .mapp-table th {padding:15px 12px}
 #mapp .mapp-table tbody tr:hover {background:var(--accent-soft)}
 @media (max-width:740px) {
-  #mapp #lb-ledger {background:none; border:0; overflow:visible}
+  /* Keep the full table scrollable until the script stacks the columns. */
+  #mapp #lb-ledger {background:none; border:0}
+  #mapp #lb-ledger:has(.lb-stacked) {overflow:visible}
   #mapp .lb-stacked, #mapp .lb-stacked :is(caption,tbody,tr,th,td) {display:block; min-width:0; width:100%; max-width:none; text-align:left}
   #mapp .lb-stacked thead {position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%)}
   #mapp .lb-stacked caption {white-space:normal; padding:0 0 18px}
@@ -903,4 +905,15 @@ body.lb-page .breadcrumb-nav {padding:16px 20px 0; max-width:var(--maxw); margin
   .lb-page #main .mapp-head {align-items:flex-start; gap:12px}
   .lb-page .mapp-head .mapp-logo {max-width:40px; height:auto}
   .lb-page .mapp-actions {flex-wrap:wrap}
+}
+
+/* Defer rendering below the home page fold. Remember measured sizes on scroll. */
+@media screen {
+  .long-bien #faq,
+  .long-bien .sx-rev,
+  .long-bien .mapp-steps,
+  .long-bien footer.app-footer {
+    content-visibility: auto;
+    contain-intrinsic-block-size: auto 600px;
+  }
 }

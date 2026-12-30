@@ -89,9 +89,13 @@
       });
     });
 
-    setTopOffset();
-    window.addEventListener('resize', function () {
+    if (topbar && 'ResizeObserver' in window) {
+      new ResizeObserver(setTopOffset).observe(topbar, { box: 'border-box' });
+    } else {
       setTopOffset();
+      window.addEventListener('resize', setTopOffset, { passive: true });
+    }
+    window.addEventListener('resize', function () {
       // Switching to the desktop layout removes the trigger, so release the modal too.
       if (drawer?.classList.contains('open') && hamburger && !hamburger.getClientRects().length) {
         const restore = drawer.contains(document.activeElement);
