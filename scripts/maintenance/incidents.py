@@ -24,14 +24,15 @@ def api(endpoint, payload=None):
 
 
 def sync(data, existing, link, send):
-    mode = data["mode"]
+    mode = "seo" if data["mode"] == "regression" else data["mode"]
     if mode not in ("health", "seo"):
         return
     prefix = f"[Motoopen {mode}] "
     index = {
         i["title"]: i
         for i in existing
-        if i["user"]["login"] == "github-actions[bot]" and "pull_request" not in i
+        if (i.get("user") or {}).get("login") == "github-actions[bot]"
+        and "pull_request" not in i
     }
     changes = 0
     for row in data["issues"]:
@@ -67,6 +68,20 @@ def sync(data, existing, link, send):
 
 
 def main():
+    config = json.loads(Path("config/maintenance/_policy.json").read_text())
+    if config["issues"]["enabled"] is not True:
+        return
+    paths = list(Path(os.environ["REPORTS"]).glob("maintenance-*/audit.json"))
+    if len(paths) != 1:
+        raise ValueError("Expected one maintenance audit")
+    data = json.loads(paths[0].read_text())
+    if data["sha"] != os.environ["SOURCE_SHA"]:
+        raise ValueError("SHA mismatch")
+    if data["mode"] not in ("health", "seo", "regression"):
+        return
+    if not any(x["priority"] in ("P0", "P1") for x in data["issues"]):
+        print("No P0/P1 incidents in this audit.")
+        return
     repo = os.environ["GITHUB_REPOSITORY"]
     run = int(os.environ["SOURCE_RUN"])
     endpoint = f"repos/{repo}/issues"
@@ -78,16 +93,12 @@ def main():
             break
     else:
         raise RuntimeError("Incomplete index; refusing writes")
-    for path in Path(os.environ["REPORTS"]).glob("*/audit.json"):
-        data = json.loads(path.read_text())
-        if data["sha"] != os.environ["SOURCE_SHA"]:
-            raise ValueError("SHA mismatch")
-        sync(
-            data,
-            existing,
-            f"https://github.com/{repo}/actions/runs/{run}",
-            lambda suffix, p: api(endpoint + suffix, p),
-        )
+    sync(
+        data,
+        existing,
+        f"https://github.com/{repo}/actions/runs/{run}",
+        lambda suffix, p: api(endpoint + suffix, p),
+    )
 
 
 if __name__ == "__main__":

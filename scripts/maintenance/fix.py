@@ -28,7 +28,16 @@ def enabled(policy):
         and policy["kill"] is False
         and os.getenv("MAINTENANCE_FIX") == "approved"
         and os.getenv("GITHUB_REF") == "refs/heads/main"
-        and os.getenv("GITHUB_EVENT_NAME") == "workflow_dispatch"
+        and os.getenv("MAINTENANCE_KILL", "off") == "off"
+        and (
+            os.getenv("GITHUB_EVENT_NAME") == "workflow_dispatch"
+            or (
+                os.getenv("GITHUB_EVENT_NAME") == "workflow_run"
+                and os.getenv("SOURCE_EVENT") in {"push", "schedule"}
+                and os.getenv("SOURCE_SHA") == os.environ.get("GITHUB_SHA")
+                and bool(os.getenv("SOURCE_SHA"))
+            )
+        )
     )
 
 
@@ -96,7 +105,7 @@ def plan(root, site, report, policy):
             not (site / name).exists() and not (root / name).exists(), "Already exists"
         )
         matches = [a for a in assets if a.casefold() == name.casefold()]
-        if not matches:
+        if not matches and record in CFG["fix"]["assets"]:
             matches = [
                 a
                 for a in assets
@@ -143,6 +152,56 @@ def plan(root, site, report, policy):
     return changes
 
 
+def discover(root, site, report, policy):
+    """Narrow automatic proposals. Revalidate each candidate against source and build."""
+    result = dict(
+        policy, assets=list(policy["assets"]), landing=list(policy["landing"])
+    )
+    files = {a["page"] for a in result["assets"]}
+    if result["landing"]:
+        files.add("sitemap.xml")
+    for row in sorted(report.items.values(), key=lambda r: r["id"]):
+        if len(result["assets"]) + len(result["landing"]) >= min(
+            5, policy["max_changes"]
+        ):
+            break
+        if not row["url"].startswith(BASE):
+            continue
+        page = row["url"][len(BASE) :]
+        if not re.fullmatch("[a-z0-9-]+[.]html", page) or page in (
+            "index.html",
+            "404.html",
+        ):
+            continue
+        if row["type"] == "case" and "image-case" in policy["discover"]:
+            target = page
+            category = "assets"
+            item = {"page": page, "src": row["evidence"]}
+        elif (
+            row["type"] == "sitemap-url"
+            and "sitemap-landing" in policy["discover"]
+            and row["evidence"] == "locs=0, eligible=True"
+        ):
+            target = "sitemap.xml"
+            category = "landing"
+            item = "/" + page
+        else:
+            continue
+        if item in result[category] or len(files | {target}) > min(
+            3, policy["max_files"]
+        ):
+            continue
+        candidate = dict(policy, assets=[], landing=[])
+        candidate[category] = [item]
+        try:
+            plan(root, site, report, candidate)
+        except (OSError, ValueError, KeyError):
+            continue
+        files.add(target)
+        result[category].append(item)
+    return result
+
+
 def prepare(out):
     policy = CFG["fix"]
     guard(enabled(policy), "Fix disabled")
@@ -163,8 +222,10 @@ def prepare(out):
         return site, r
 
     site, before = build("before")
+    policy = discover(ROOT, site, before, policy)
     changes = plan(ROOT, site, before, policy)
     if not changes:
+        print("No verified Level 1 changes. No branch or pull request needed.")
         return
     for path, text in changes.items():
         path.write_text(text)
