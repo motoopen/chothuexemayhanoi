@@ -34,6 +34,8 @@ Một người chân ngắn thường có xu hướng trượt về sát đầu 
 
 Nếu chỉ chạm đất thuận tiện ở một vị trí khiến bạn phải gồng tay, ghi lại điểm vướng khi [tìm xe dễ chống chân]({{ '/chon-xe.html' | relative_url }}). Đề nghị thử thêm mẫu có phần yên trước thuôn hơn hoặc khoảng cách từ yên tới tay lái phù hợp hơn.
 
+Khi phân vân giữa hai mẫu xe, hãy [thử tầm chân trên từng loại yên]({{ '/blog/chon-chieu-cao-yen-xe-thue/' | relative_url }}) với đúng đôi giày bạn định mang trong chuyến đi.
+
 ## Nhóm xe gợi ý cho người thấp
 
 Nhóm 50cc và xe ga nhỏ có yên thấp nhất: Wave, Vision, xe điện mini, Cub 50cc, xem so sánh trong bài so sánh Cub 50cc và Wave 50cc và so sánh Cub 50cc và xe ga 50cc. Xe máy điện nhiều loại yên thấp và trọng tâm đổ về sàn, hợp người thấp, tham khảo bài xe máy điện và xe 50cc khi thuê. Tránh dòng ga lớn như SH và côn thể thao vì yên cao và nặng, chi tiết cân nhắc đã có trong bài [thuê xe SH Hà Nội]({{ '/blog/thue-xe-sh-ha-noi/' | relative_url }}).

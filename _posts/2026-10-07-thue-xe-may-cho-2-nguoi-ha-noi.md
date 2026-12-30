@@ -44,6 +44,8 @@ Hai người nghĩa là hai mũ và đồ đôi, cốp phải rộng. Dòng Lead
 
 Nếu muốn xem trước dòng nào yên dài và đủ tải cho hai người, bạn có thể tham khảo [các dòng xe đang cho thuê]({{ '/loaixe.html' | relative_url }}) rồi ngồi thử cùng người đi chung tại quầy.
 
+Nếu cả hai cùng mang túi, hãy [thử sức chứa của cốp]({{ '/blog/chon-cop-xe-may-thue/' | relative_url }}) bằng những món cần cất mỗi lần dừng, thay vì chỉ nhìn dung tích công bố.
+
 ## Kiểm tra kỹ hơn khi chở đôi
 
 Tải nặng làm mọi hư hỏng lộ nhanh, nên rà kỹ hơn thường lệ: phanh trước sau ăn sâu, lốp căng đúng áp suất ghi trên tem vì lốp non chở đôi dễ xệ và nóng lốp nhanh, đèn và còi sáng kêu. Danh sách chuẩn nằm trong bài kiểm tra phanh lốp xe 50cc. Trời mưa gần thì cân cả dòng có chắn bùn và lốp gai tốt, tiêu chí trong bài [thuê xe máy mùa mưa loại nào]({{ '/blog/thue-xe-may-mua-mua-loai-nao/' | relative_url }}). Chạy thử có người ngồi sau vòng quanh quầy trước khi nhận.

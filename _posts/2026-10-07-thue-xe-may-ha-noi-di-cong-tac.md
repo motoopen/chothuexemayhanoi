@@ -34,6 +34,8 @@ Thay vì chuyển cho kế toán một ảnh giá theo ngày, hãy gửi lịch 
 
 Trong [mẫu hỏi giá cho doanh nghiệp]({{ '/thue-xe-doanh-nghiep.html' | relative_url }}), điền hạn nhận phản hồi và loại chứng từ công ty yêu cầu. Nhờ cửa hàng xác nhận có thể cung cấp những gì trước khi trình duyệt. Tách riêng người ứng tiền và người sẽ nhận khoản hoàn cọc khi kết thúc chuyến đi.
 
+Nếu bộ phận hành chính cần so nhiều nhà cung cấp, bạn có thể gửi cùng một [mẫu yêu cầu báo giá thuê xe cho công ty]({{ '/blog/mau-yeu-cau-bao-gia-thue-xe-may-cong-ty/' | relative_url }}) với ngày nhận, ngày trả và số xe từng đợt.
+
 ## Giao xe tận nơi để giữ nguyên khung giờ
 
 Với lịch công tác, thời gian di chuyển đến điểm nhận xe cũng là chi phí, nên gói giao xe tận khách sạn hoặc sân bay thường đáng tiền. Kinh nghiệm quy trình giao tận nơi nằm trong bài [thuê xe máy Hà Nội giao tận nơi]({{ '/blog/thue-xe-may-ha-noi-giao-tan-noi/' | relative_url }}). Chốt giao vào khung bạn vừa hạ cánh hoặc vừa nhận phòng, chuẩn bị sẵn giấy tờ tùy thân và giấy phép lái phù hợp để ký ngay tại chỗ, các điều khoản nằm ở trang thủ tục thuê xe.

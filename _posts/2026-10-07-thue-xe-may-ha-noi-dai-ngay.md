@@ -38,6 +38,8 @@ Khi dự án dự kiến kết thúc vào ngày thứ mười hai nhưng có th�
 
 Khi [gửi lịch thuê hai tuần dự kiến]({{ '/thue-xe-14-ngay.html' | relative_url }}), hãy ghi ngày nhóm sẽ chốt lịch về. Nếu ngày đó muộn hơn hạn cần báo gia hạn, hỏi trước có thể trả xe hiện tại rồi nhận xe khác cho hai ngày cuối không. Tính cả thời gian và chi phí đổi xe vào phương án dự phòng.
 
+Khi ngày kết thúc công việc còn phụ thuộc vào nghiệm thu, hãy [so gia hạn theo tháng với thuê theo từng đợt]({{ '/blog/gia-han-doi-xe-may-theo-tien-do-du-an/' | relative_url }}) bằng hai kịch bản bàn giao sớm và muộn.
+
 ## Điều khoản cần đọc kỹ khi ký gói dài
 
 Với gói tuần hoặc tháng, hợp đồng thường dài hơn và có thêm mục về bảo dưỡng, sự cố và trách nhiệm hư hỏng. Rà kỹ phần nào do cửa hàng lo, phần nào do bạn chịu, kể cả khi xe hỏng giữa đường hoặc cần thay lốp giữa kỳ. Chụp hiện trạng xe chi tiết khi nhận, kể cả vỏ và phụ tùng, vì hợp đồng dài ngày dễ phát sinh tranh luận hơn gói ngày. Điều khoản chung khi ký nằm ở trang [thủ tục thuê xe]({{ '/thutuc.html' | relative_url }}).

@@ -34,6 +34,8 @@ Khi làm thủ tục, hãy hỏi giấy tờ nào cần xuất trình để đ�
 
 Nếu có bàn giao giấy tờ, hãy đối chiếu tên người giao, loại giấy, người nhận và cách nhận lại trên biên nhận. Khi [kiểm tra các khoản và giấy tờ cần hoàn trả]({{ '/coc-va-hoan-coc.html' | relative_url }}), đánh dấu từng mục ngay tại chỗ. Nếu còn phải dùng hộ chiếu để nhận phòng, hãy hỏi phương án khác trước khi đặt xe.
 
+Nếu con đặt xe cho bố mẹ, hãy [hỏi trước ai phải có mặt khi nhận xe]({{ '/blog/dat-thue-xe-may-ho-nguoi-than/' | relative_url }}) để người ký hợp đồng mang đúng giấy tờ của mình.
+
 ## Khách nước ngoài dùng hộ chiếu
 
 Khách nước ngoài nên dùng hộ chiếu gốc kèm thị thực hoặc tờ khai nhập cảnh còn hiệu lực, vì bên cho thuê cần thông tin đầy đủ để xác minh. Hộ chiếu không có cũng nên photo sẵn trang thông tin để trình nhanh, nhưng bản gốc vẫn cần khi ký hợp đồng. Danh sách giấy tờ cho khách nước ngoài nằm trong bài [thuê xe máy Hà Nội cho người nước ngoài]({{ '/blog/thue-xe-may-ha-noi-cho-nguoi-nuoc-ngoai/' | relative_url }}), và phần thủ tục chung nằm trong bài thủ tục thuê xe máy.

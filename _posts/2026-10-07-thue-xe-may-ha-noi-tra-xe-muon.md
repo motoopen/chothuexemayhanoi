@@ -40,6 +40,8 @@ Dùng [mẫu tin nhắn báo giờ về mới]({{ '/doi-lich-huy-xe.html' | rela
 
 Khi thấy lịch có nguy cơ trễ, gọi ngay cho cửa hàng thay vì chờ tới sát giờ trả. Báo sớm giúp bạn hai chuyện: giữ được chiếc xe đang định xếp lịch cho khách sau, và thương lượng giá gia hạn theo mức rẻ hơn thay vì phụ phí trễ tính sau. Lưu số hotline từ lúc nhận xe để không lo tìm cách liên hệ lúc vội. Với khách hay trễ vì tính chất công việc, nên hỏi trước chính sách gia hạn linh hoạt cho các lần sau.
 
+Khi đã ước lượng được giờ tới, hãy [hỏi cách tính phí trả muộn]({{ '/blog/phi-tra-xe-muon-thue-xe-may/' | relative_url }}) theo mốc giờ cụ thể và lưu lại câu trả lời cùng lịch hẹn mới.
+
 ## Các phương án thay trả xe muộn
 
 Nếu khung trễ nằm ngoài giờ mở cửa, hỏi phương án trả thay thế: để xe tại bãi gửi có người trông gần điểm nhận và chốt công vào sáng hôm sau, hoặc trả tại điểm khác nếu cửa hàng có nhiều địa chỉ. Mỗi phương án có điều kiện riêng về trách nhiệm giữ xe qua đêm, nên chốt rõ ai chịu rủi ro trong khung đó. Khách định kéo dài nhiều ngày nên chuyển hẳn sang gói tuần hoặc tháng, kinh nghiệm các khoản ngoài giá thuê nằm trong bài [thuê xe máy dài hạn Hà Nội]({{ '/blog/thue-xe-may-dai-han-ha-noi/' | relative_url }}).

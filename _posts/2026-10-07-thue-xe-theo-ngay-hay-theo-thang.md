@@ -42,6 +42,8 @@ Bạn cần xe từ 8 giờ ngày 5 đến 8 giờ ngày 19 cùng tháng. Hãy x
 
 Dùng [mẫu so giá cho kỳ hai tuần]({{ '/thue-xe-14-ngay.html' | relative_url }}) để ghi rõ giờ kết thúc. Với lựa chọn thuê tháng, nếu phải thanh toán đủ tháng thì lấy cả khoản đó chia cho 14 để biết chi phí trên mỗi ngày thực dùng. Chia cho 30 sẽ khiến phương án này trông rẻ hơn số tiền bạn thực sự bỏ ra cho chuyến đi.
 
+Với lịch nghỉ cuối tuần, bạn có thể [so hai đợt thuê năm ngày với một kỳ 14 ngày]({{ '/blog/thue-xe-may-di-thuc-tap-10-ngay-lam-viec/' | relative_url }}) trước khi tính tới gói tháng.
+
 ## Chọn theo nhóm người thuê
 
 Sinh viên và người đi làm ổn định một nơi gần như luôn hợp với gói tháng. Người công tác theo dự án vài tuần nên hỏi gói tuần hoặc tháng ngắn trước khi lấy ngày lẻ. Du khách ở dưới mười ngày giữ thuê ngày cho linh hoạt đổi lịch trình. Với khách cần xe đón rời rác vài buổi một tuần, đôi khi kết hợp thuê ngày cuối tuần với đi taxi ngày thường lại rẻ hơn gói tháng nguyên; hãy tính tổng chi tiêu theo tuần thực tế của bạn. Cân nhắc thêm giữa các dòng xe tại trang [loại xe]({{ '/loaixe.html' | relative_url }}) trước khi chốt hợp đồng, vì điểm hòa vốn thay đổi theo giá trị xe.

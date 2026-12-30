@@ -48,6 +48,8 @@ Hai cốp gần như nhau tầm vừa: một mũ và vài vật nhỏ. Ai cần 
 
 Nếu muốn đặt Air Blade và Vision cạnh những lựa chọn khác trước khi quyết, bạn có thể xem [các dòng xe ga đang cho thuê]({{ '/loaixe.html' | relative_url }}) rồi chọn hai mẫu để chạy thử.
 
+Một cách so hai chiếc tại cửa hàng là [thử cùng một chiếc túi trong cả hai cốp]({{ '/blog/chon-cop-xe-may-thue/' | relative_url }}) và xem còn đủ chỗ cho áo mưa không.
+
 ## Giá thuê, giấy tờ và đặt trước
 
 Air Blade giá nhỉnh hơn chút vì máy và phanh đĩa, phần chênh đáng nếu lịch có đường trường hoặc mưa. Cả hai trên 50 phân khối nên cần bằng lái A1, phân biệt trong bài xe 50cc có cần bằng lái không. Hợp đồng ghi giá, cọc, giờ trả, mức xăng, tiêu hao so theo bài thuê xe máy tiết kiệm xăng Hà Nội. Khách quốc tế chuẩn bị hộ chiếu theo hướng dẫn trong bài [thuê xe 50cc cho người nước ngoài]({{ '/blog/thue-xe-50cc-cho-nguoi-nuoc-ngoai/' | relative_url }}). Hỏi tồn kho qua trang liên hệ trước ngày nhận.

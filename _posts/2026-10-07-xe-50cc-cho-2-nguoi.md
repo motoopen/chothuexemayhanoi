@@ -34,6 +34,8 @@ Khi chia xe cho đoàn, hãy tách riêng chiếc 50cc và hỏi cửa hàng v�
 
 Trong [yêu cầu thuê xe cho cả đoàn]({{ '/thue-xe-theo-nhom.html' | relative_url }}), ghi số người dự kiến trên từng xe, hành lý và số mũ cần mượn. Nếu chưa xác nhận được giới hạn của xe 50cc, hãy hỏi thêm phương án để một người đi riêng hoặc chuyển hành lý sang phương tiện khác rồi kiểm tra lại cách phân xe.
 
+Nếu đoàn có bốn người và nhiều hành lý, hãy [so chi phí hai xe máy với ô tô theo chuyến]({{ '/blog/nhom-4-nguoi-thue-xe-may-hay-o-to-ha-noi/' | relative_url }}) cho những chặng cả nhóm đi cùng nhau.
+
 ## Kiểm tra quy định hiện hành
 
 Việc chở người trên xe hai bánh có quy định riêng về số người được phép chở theo loại xe, và nội dung này được hướng dẫn trong các văn bản về an toàn giao thông. Trước khi lên chuyến hai người, nên tra lại quy định hiện hành trên trang chính thức của lực lượng cảnh sát giao thông tại địa chỉ https://www.csgt.vn , kể cả phần hỏi đáp về chở người trên xe máy. Đọc theo văn bản mới nhất, vì quy định được sửa theo từng đợt. Đây là mười phút đáng bỏ ra so với rủi ro bị dừng kiểm tra giữa chuyến.

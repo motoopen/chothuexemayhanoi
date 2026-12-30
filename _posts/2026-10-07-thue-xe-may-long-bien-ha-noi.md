@@ -26,7 +26,7 @@ Motoopen có cửa hàng ngay tại Long Biên, địa chỉ {{ site.data.site.c
 
 ## Chọn điểm nhận theo hướng qua cầu
 
-Câu hỏi đầu tiên của mọi kế hoạch ở Long Biên là: bạn cần qua cầu vào trung tâm hay ở lại phía bắc. Nếu lịch trình mỗi ngày gồm việc qua cầu, chọn điểm nhận ở phía đầu cầu thuận với hướng đi buổi sáng, để không phải chạy ngược trong dòng xe đông giờ. Nếu lịch trình chỉ trong quận, đi chợ và công việc quanh khu, nhận gần chỗ vào khung giữa trưa là hợp lý. Với khách ở xa chân cầu, gói giao xe tận nơi đáng cân nhắc vì khoảng cách trong quận khá rộng. Khi gọi qua trang [liên hệ]({{ '/lienhe.html' | relative_url }}), nói rõ bạn ở gần phía nào của quận để nhận tư vấn chuẩn.
+Câu hỏi đầu tiên của mọi kế hoạch ở Long Biên là: bạn cần qua cầu vào trung tâm hay ở lại phía bắc. Nếu lịch trình mỗi ngày gồm việc qua cầu, chọn điểm nhận ở phía đầu cầu thuận với hướng đi buổi sáng, để không phải chạy ngược trong dòng xe đông giờ. Nếu lịch trình chỉ trong quận, đi chợ và công việc quanh khu, nhận gần chỗ vào khung giữa trưa là hợp lý. Với khách ở xa chân cầu, gói giao xe tận nơi đáng cân nhắc vì khoảng cách trong quận khá rộng. Để [chọn điểm giao xe tại Long Biên]({{ '/blog/giao-nhan-xe-may-thue-long-bien-ha-noi/' | relative_url }}), hãy nói rõ bạn ở phía nào của quận và dự định đi qua cầu nào.
 
 ## Đã chọn đến cửa hàng thì cần gửi gì trước khi đi?
 

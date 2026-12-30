@@ -32,6 +32,8 @@ Ví dụ, bạn được báo không cần để lại tiền khi lấy xe nhưn
 
 Đến ngày nhận, kiểm tra dòng “đã thanh toán” trên phiếu tính tiền. Nếu xuất hiện thêm khoản bảo đảm, dùng [các câu hỏi về tiền cọc khi nhận xe]({{ '/coc-va-hoan-coc.html' | relative_url }}) để làm rõ mục đích, thời điểm hoàn và căn cứ tính tiền trước khi quyết định ký.
 
+Nếu tin đăng ghi không cọc nhưng người nhận đặt xe lại yêu cầu chuyển tiền giữ chỗ, hãy [đối chiếu nơi nhận đặt xe online]({{ '/blog/kiem-tra-noi-dat-xe-may-online/' | relative_url }}) và hỏi rõ khoản này có trừ vào tiền thuê hay không.
+
 ## Đọc kỹ hợp đồng về trách nhiệm hư hỏng và mất xe
 
 Đây là phần quan trọng nhất. Không cọc không có nghĩa là không trách nhiệm. Trong hầu hết hợp đồng không cọc, bạn vẫn chịu trách nhiệm đền bù nếu xe bị hư hại, mất phụ tùng hoặc mất trắng. Điều cần làm rõ là mức trách nhiệm ấy được quy định ra sao: có trần bảo hiểm từ phía cửa hàng không, thiệt hại nào được miễn, và cách tính giá trị bồi thường theo giá thị trường hay theo mức niêm yết riêng của cửa hàng.
