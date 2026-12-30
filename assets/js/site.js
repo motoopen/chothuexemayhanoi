@@ -3,6 +3,22 @@
   document.addEventListener('DOMContentLoaded', function () {
     document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('in'); });
 
+    // Give keyboard users a scroll stop only when a table actually overflows.
+    const tables = document.querySelectorAll('.blog-content table:not([tabindex])');
+    if (tables.length) {
+      function syncTables() {
+        tables.forEach(table => {
+          if (table.scrollWidth > table.clientWidth + 1) table.tabIndex = 0;
+          else table.removeAttribute('tabindex');
+        });
+      }
+      syncTables();
+      if ('ResizeObserver' in window) {
+        const sizeObserver = new ResizeObserver(syncTables);
+        tables.forEach(table => sizeObserver.observe(table));
+      } else window.addEventListener('resize', syncTables, {passive:true});
+    }
+
     if ('IntersectionObserver' in window) {
       const io = new IntersectionObserver(function (entries) {
         entries.forEach(function (entry) {
