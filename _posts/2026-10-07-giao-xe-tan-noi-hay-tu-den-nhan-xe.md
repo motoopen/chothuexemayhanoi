@@ -32,6 +32,12 @@ Giao xe tận nơi tỏa sáng với khách du lịch: bạn hạ cánh lúc khu
 
 Một tình huống nữa là giờ nhận lệch. Nếu chuyến bay của bạn đáp lúc 5 giờ sáng, nhiều cửa hàng không mở, nhưng dịch vụ giao xe đặt trước vẫn có thể bố trí người giao sớm. Đây là lúc phụ phí giao xe mua được sự chắc chắn cho lịch trình. Với khách ở homestay trong ngõ nhỏ, hãy mô tả trước điểm giao dễ tìm, vì xe máy vào ngõ sâu có lúc không tiện; chốt một mốc gần như đầu ngõ hoặc trước cửa hàng tiện lợi giúp hai bên đỡ mất thời gian chờ đợi và gọi lại.
 
+## Khi nào chờ ở khách sạn lại nhanh hơn tự đi lấy?
+
+Giả sử bạn cần 25 phút đi đến cửa hàng, trong khi bên giao dự kiến tới trong 40 phút. Nếu bạn còn mất 30 phút để nhận phòng và cất đồ, hai việc có thể diễn ra cùng lúc. Hẹn giao tại sảnh khi đó chỉ còn khoảng 10 phút chờ sau khi bạn xong việc.
+
+Ngược lại, nếu khách sạn yêu cầu bạn có mặt ở cổng suốt thời gian chờ, phép tính trên sẽ thay đổi. Trước khi chọn, hãy xem [cách hẹn giao xe ở nơi lưu trú]({{ '/giao-xe-khach-san.html' | relative_url }}), thống nhất cuộc gọi khi gần tới và dành thêm thời gian để kiểm tra xe.
+
 ## Khi nào tự đến nhận là tốt hơn
 
 Nếu bạn ở gần khu phố cổ, Ga Hà Nội hoặc các khu nhận xe tập trung, khoảng cách đi bộ ngắn khiến phụ phí giao xe trở nên thừa. Tự đến còn cho phép bạn chọn xe tại chỗ: ngồi thử, so vài chiếc, đổi nếu không ưng. Với người thuê dài hạn hoặc quen cửa hàng, sự kiểm soát này quan trọng hơn vài chục nghìn phụ phí. Cũng lưu ý hiện tượng ngược: một số nơi tính phí giao theo khoảng cách và theo giờ cao điểm, khiến lúc kẹt xe chi phí giao tăng lên; khi đó tự nhận vừa rẻ vừa nhanh hơn.

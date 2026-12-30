@@ -28,6 +28,12 @@ Mang nhiều hành lý đi cùng xe máy thuê là tình huống dễ xảy ra t
 
 Ít hành lý như một balo nhỏ thì dòng xe phổ thông nào cũng đủ, cốp xe để thêm mũ dự phòng. Hành lý cồng kềnh như va li hoặc thùng hàng thì nên chọn dòng xe ga có cốp rộng và sàn để rộng, hoặc hỏi trước xe có sẵn móc treo và dây buộc không. Một số điểm có dòng xe chuyên chở hàng, hỏi trực tiếp qua trang liên hệ khi đặt. Danh sách dòng xe hiện có nằm ở trang [các loại xe cho thuê]({{ '/loaixe.html' | relative_url }}), mức giá theo ngày tại trang bảng giá.
 
+## Đến trước giờ nhận phòng với hành lý quá cỡ
+
+Một túi đựng gậy golf hay thùng thiết bị dài khó xếp gọn ngay cả khi xe có cốp rộng. Trước chuyến đi, gửi kích thước kiện lớn nhất cho khách sạn, hỏi nơi giữ đồ có nhận kích cỡ đó không và có cần đặt trước hay trả phí riêng không.
+
+Nếu nơi ở chỉ nhận đồ từ đầu giờ chiều, hãy tính chi phí đưa cả người và hành lý về cùng một chuyến rồi [hẹn nhận xe sau khi vào phòng]({{ '/giao-xe-khach-san.html' | relative_url }}). Đi theo nhóm, có thể để một người lo thủ tục gửi đồ trong khi người đứng tên thuê ra gặp bên giao xe.
+
 ## Nguyên tắc sắp xếp đồ trên xe
 
 Đặt nặng ở dưới, nhẹ ở trên, và luôn buộc chặt bằng dây đàn hồi có móc, không dùng túi nilon buộc hờ. Đồ giá trị như giấy tờ và điện thoại để trong túi đeo người, không để trong cốp hoặc túi treo ngoài. Túi hai bên hông phải cân đối khối lượng, vì lệch một bên làm xe khó giữ trên đường ướt. Kiểm tra lại các mối buộc sau mỗi lần dừng nghỉ, kể cả khung đầu tiên rời điểm nhận. Nếu phải treo túi phía trước, treo thấp và sát cảng, không để đong đưa che đèn hoặc cản thao tác tay lái giữa chặng đường đông.

@@ -36,6 +36,12 @@ Thuê gần Ga Hà Nội hoặc các bến xe hợp lý khi bạn đến thành 
 
 Câu hỏi quyết định thực tế: điểm đến cuối của bạn ở Hà Nội là gì? Nếu là khách sạn, thuê gần khách sạn giảm tổng quãng đường đi bộ và số lần khuân hành lý. Nếu lịch trình của bạn là vào thành phố bằng tàu và ngay sáng hôm sau đã rời đi tiếp, thuê gần ga giữ chu kỳ gọn nhất.
 
+## So quãng đường lúc trả xe trước khi chọn chỗ lấy
+
+Bạn đến Hà Nội bằng tàu nhưng rời thành phố bằng xe khách đón tại nơi ở. Lấy xe gần ga giúp tiết kiệm một chặng khi vừa đến. Tuy nhiên, nếu phải trả lại ở ga, bạn sẽ phải quay về khách sạn để lấy vali trước giờ xe khách chạy.
+
+Thử vẽ hành trình ngày cuối từ điểm ăn trưa đến nơi trả xe, chỗ lấy hành lý và điểm lên xe khách. Nếu hai điểm cuối trùng nhau, hãy hỏi thêm về [việc giao nhận tại sảnh khách sạn]({{ '/giao-xe-khach-san.html' | relative_url }}). Chỉ chọn phương án này sau khi biết cả giờ lấy lại xe và phí lượt về.
+
 ## Các yếu tố nên hỏi song song vị trí
 
 Vị trí chỉ là một phần; khi chọn, hãy hỏi kèm: giờ nhận sớm nhất và trả muộn nhất, chính sách giao xe tận nơi nếu bạn đổi kế hoạch, khả năng đổi xe giữa chuyến, và kênh hỗ trợ khi sự cố. Các mức giá theo loại xe được niêm yết tại trang bảng giá cho thuê, và thông tin liên hệ các điểm nhận xe nằm tại trang liên hệ. Nếu bạn cân nhắc phương án giao tận nơi thay vì tự đến, đọc thêm bài về [giao xe tận nơi hay tự đến nhận]({{ '/blog/giao-xe-tan-noi-hay-tu-den-nhan-xe/' | relative_url }}) để so sánh chi phí theo tình huống của mình.

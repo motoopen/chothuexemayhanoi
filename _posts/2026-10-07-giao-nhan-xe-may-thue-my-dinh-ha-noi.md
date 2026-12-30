@@ -24,6 +24,12 @@ Mỹ Đình là khu trung tâm mới với nhiều khách sạn và tòa văn ph
 
 Nhận tại khách sạn tiện cho khách du lịch hoặc khách công tác ở gần các phố Mỹ Đình, Mễ Trì hoặc Đỗ Đình Thiện: xe giao tận sảnh, ký giấy tờ tại quầy lễ tân, khỏi tìm đường trong khu nhiều nút giao lớn. Phù hợp khi bạn mới đến và ngày đầu còn bận việc. Hỏi khách sạn trước về chỗ đỗ xe qua đêm, vì nhiều khách sạn trong khu chỉ có bãi gửi tính phí. Nếu không có chỗ để an toàn, cân nhận tại cửa hàng gần rồi tự tìm chỗ đỗ.
 
+## Đến bến xe Mỹ Đình hay đến khu Mỹ Đình?
+
+Nếu vé ghi Mỹ Đình, hãy hỏi nhà xe điểm xuống thực tế. Bạn có thể xuống tại bến rồi đi xe trung chuyển tới chỗ ở. Trong trường hợp đó, hãy dùng địa chỉ nơi bạn kết thúc chặng trung chuyển để hỏi giao xe, tránh để người giao chờ ở bến.
+
+Nếu muốn nhận ngay sau khi xuống xe khách, hãy [xem phạm vi có thể hẹn giao]({{ '/khu-vuc-phuc-vu.html' | relative_url }}) rồi gửi tên cổng và mốc phía ngoài bến. Khi gửi lịch, ghi rõ bạn muốn nhận ở bến hay tại khách sạn gần sân vận động để bên cho thuê tính đúng quãng đường.
+
 ## Nhận tại điểm hẹn giữa phố
 
 Điểm hẹn hợp khách công tác hoặc khách đang di chuyển: hẹn tại một góc phố dễ tìm như gần đầu đường lớn hoặc trước một quán quen. Ưu điểm là không mất giờ đến cửa hàng, và có thể nhận lúc đang đi giữa chừng. Nhược điểm là không có bàn giao đầy đủ: mũ, pin hoặc xăng phải kiểm nhanh tại chỗ theo checklist trong bài checklist nhận xe máy điện hoặc bản dành cho nhóm xăng trong bài checklist nhận xe 50cc. Trời mưa gần thì cân phần giao xe đường ướt trong bài [thuê xe máy điện mùa mưa]({{ '/blog/thue-xe-may-dien-mua-mua/' | relative_url }}).

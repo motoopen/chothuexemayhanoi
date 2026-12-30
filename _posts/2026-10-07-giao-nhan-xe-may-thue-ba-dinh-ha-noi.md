@@ -28,6 +28,12 @@ Ba Đình là khu tập trung nhiều cơ quan, bảo tàng và khách sạn, v�
 
 Nhận tại khách sạn tiện cho khách du lịch ở gần các phố Kim Mã, Giảng Võ hoặc Nguyễn Thái Học: xe giao tận sảnh, ký giấy tờ tại quầy lễ tân, khỏi tìm đường trong khu nhiều đoạn một chiều. Phù hợp khi bạn mới đến và ngày đầu còn đi tham quan bảo tàng hoặc dự lễ. Hỏi khách sạn trước về chỗ đỗ xe qua đêm, vì nhiều khách sạn trong khu chỉ có vỉa hè chật. Nếu không có chỗ để an toàn, cân nhận tại cửa hàng gần rồi tự tìm chỗ đỗ.
 
+## Hẹn theo cổng khi đi công tác ở Ba Đình
+
+Một địa chỉ trên giấy mời có thể dẫn tới cổng chính trong khi khách dự họp đi ra ở cổng bên. Trước khi tan họp, hỏi người phụ trách tên đường tại lối khách ra và vị trí được phép đứng chờ bên ngoài. Nếu khuôn viên có kiểm soát ra vào, bạn có thể chủ động đi bộ tới điểm hẹn công cộng gần đó.
+
+Dùng [thông tin khu vực giao xe ở Ba Đình]({{ '/khu-vuc-phuc-vu.html' | relative_url }}) để chuẩn bị lời nhắn. Ghi mốc giờ sau khi đã lấy lại hành lý và ra khỏi cổng. Nếu cuộc họp kéo dài, báo người giao trước giờ hẹn để chọn khung giờ khác.
+
 ## Nhận tại điểm hẹn giữa phố
 
 Điểm hẹn hợp khách công tác hoặc khách đang di chuyển: hẹn tại một góc phố dễ tìm như gần vòng xoay hoặc đầu phố lớn. Ưu điểm là không mất giờ đến cửa hàng, và có thể nhận lúc đang đi giữa các điểm tham quan. Nhược điểm là không có bàn giao đầy đủ: mũ, pin hoặc xăng phải kiểm nhanh tại chỗ theo checklist trong bài checklist nhận xe máy điện hoặc bản dành cho nhóm xăng trong bài checklist nhận xe 50cc. Trời mưa gần thì cân phần giao xe đường ướt trong bài [thuê xe máy điện mùa mưa]({{ '/blog/thue-xe-may-dien-mua-mua/' | relative_url }}).

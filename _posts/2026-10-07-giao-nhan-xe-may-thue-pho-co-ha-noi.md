@@ -26,6 +26,12 @@ Phố Cổ khác các khu khác một điểm then chốt: chỗ đỗ xe hiếm
 
 Tiện và phù hợp đa số khách du lịch ở homestay hoặc khách sạn trong khu: xe giao tận nơi, ký hợp đồng tại quầy lễ tân, khỏi kéo vali qua ngõ. Điểm phải kiểm trước: chỗ đỗ xe qua đêm. Hỏi khách sạn cụ thể: có sân trong không, có phải dắt xe qua ngõ hẹp không, và có tốn phí giữ xe quanh khu không. Nếu khách sạn không có chỗ đỗ an toàn, cân nhận tại cửa hàng gần khu để tiện sáng hôm sau lấy xe khỏi phải dắt xa.
 
+## Khi xe không vào được phố có khách sạn
+
+Nếu ở trong Phố Cổ, hãy hỏi lễ tân một câu cụ thể trước giờ hẹn. “Từ cửa khách sạn, em đi bộ theo hướng nào để ra chỗ có thể nhận xe lúc 19 giờ?” Lối ngắn nhất trên bản đồ có thể đi qua đoạn chỉ dành cho người đi bộ vào giờ đó.
+
+Sau khi [tra khu vực có thể hẹn giao xe]({{ '/khu-vuc-phuc-vu.html' | relative_url }}), gửi tên phố, số nhà và ảnh biển hiệu ở điểm gặp. Chọn thêm một điểm dự phòng ở đầu phố khác. Nếu mang vali, để một người trông đồ ở khách sạn trong lúc người đứng tên thuê đi nhận xe.
+
 ## Nhận tại điểm hẹn quanh khu
 
 Điểm hẹn hợp khách đang đi chơi dọc phố: hẹn tại đầu phố buôn, trước nhà thờ hoặc góc Hồ Gươm quen. Khỏi mất giờ vòng về cửa hàng, nhận trong vài phút. Đổi lại phần bàn giao gọn, phải tự rà nhanh theo mục chuẩn: mũ, phanh, lốp, đèn theo bài [kiểm tra phanh lốp xe 50cc]({{ '/blog/kiem-tra-phanh-lop-xe-50cc/' | relative_url }}) và bản đầy đủ trong bài checklist nhận xe 50cc. Chọn điểm hẹn chỗ rộng rãi có mái, tránh góc ngõ hẹp vì giao xe giữa dòng người đi bộ khó.

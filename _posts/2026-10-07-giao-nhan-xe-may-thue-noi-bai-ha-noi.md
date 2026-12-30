@@ -25,6 +25,12 @@ Nội Bài là khu sân bay phía bắc với đường cao tốc về trung tâ
 
 Nhận tại khách sạn tiện cho khách bay đêm hoặc khách công tác ở quanh khu Phú Minh hoặc các xã gần sân bay: xe giao tận sảnh, ký giấy tờ tại quầy lễ tân, khỏi tìm đường trong khu nhiều đường nhỏ. Phù hợp khi bạn mới đến và ngày đầu còn bận việc. Hỏi khách sạn trước về chỗ đỗ xe qua đêm, vì nhiều nhà nghỉ trong khu chỉ có vỉa hè hoặc sân rộng không mái che. Nếu không có chỗ để an toàn, cân nhận tại cửa hàng gần rồi tự tìm chỗ đỗ.
 
+## Chọn giờ gặp sau khi hạ cánh ở Nội Bài
+
+Giờ hạ cánh là mốc để bên cho thuê ước lượng lịch. Bạn còn phải ra khỏi máy bay, lấy hành lý và tìm lối ra. Nếu mang hành lý ký gửi, hãy hỏi trước cách báo lại giờ gặp khi chờ lâu ở băng chuyền. Khi đã ra ngoài, gửi tên nhà ga và ký hiệu cửa bạn đang đứng.
+
+Trước khi quyết định chờ ở sân bay, hãy [kiểm tra phương án giao nhận]({{ '/khu-vuc-phuc-vu.html' | relative_url }}) và xin xác nhận cụ thể về nơi được phép bàn giao, thời gian cùng chi phí hai lượt. Nếu chưa có điểm gặp phù hợp, bạn có thể về khách sạn cất hành lý rồi nhận xe trong thành phố.
+
 ## Nhận tại điểm hẹn giữa phố
 
 Điểm hẹn hợp khách công tác hoặc khách đang di chuyển về trung tâm: hẹn tại một góc phố dễ tìm như gần đầu đường lớn hoặc trước một quán quen. Ưu điểm là không mất giờ đến cửa hàng, và có thể nhận lúc đang đi giữa chừng. Nhược điểm là không có bàn giao đầy đủ: mũ, pin hoặc xăng phải kiểm nhanh tại chỗ theo checklist trong bài checklist nhận xe máy điện hoặc bản dành cho nhóm xăng trong bài [checklist nhận xe 50cc]({{ '/blog/checklist-nhan-xe-50cc/' | relative_url }}). Trời mưa gần thì cân phần giao xe đường ướt trong bài thuê xe máy điện mùa mưa.

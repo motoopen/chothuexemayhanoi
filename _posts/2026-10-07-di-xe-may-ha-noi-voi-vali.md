@@ -32,6 +32,12 @@ Vali cabin gọn có thể đặt giữa hai chân hoặc ghì sau, còn vali to
 
 Với vali to, gửi tại khách sạn hoặc điểm lưu hành lý trong phố rồi đi xe nhẹ là gọn nhất. Nhiều nơi cho thuê hỗ trợ giữ đồ, hỏi trước qua trang liên hệ, vì dịch vụ này không phải nơi nào cũng có, khung điều khoản dịch vụ đã nêu trong bài hợp đồng thuê xe máy cần có gì. Nếu di chuyển từ ga hoặc sân bay, cân phương án lấy xe sau khi đã để đồ, phần thuê gần sân bay đã có trong bài [thuê xe máy gần Nội Bài]({{ '/blog/thue-xe-may-noi-bai-ha-noi/' | relative_url }}).
 
+## Gửi vali xong mới kiểm xe ở sảnh
+
+Khi đến khách sạn, hãy hỏi lễ tân có nhận giữ vali trước giờ nhận phòng không. Nếu có, lấy thẻ giữ đồ hoặc lưu xác nhận, hỏi giờ lấy lại và giữ giấy tờ cần dùng bên mình. Làm xong bước này bạn sẽ rảnh tay để mở cốp, thử khóa và chụp tình trạng xe.
+
+Nếu trả phòng buổi sáng nhưng tối mới đi, hãy hỏi lại giờ kết thúc giữ đồ trong ngày. Hẹn trả xe trước lúc lấy vali để bạn có thể kiểm tra đồ bỏ quên trong cốp và đi tiếp bằng phương tiện đủ chỗ cho hành lý.
+
 ## Chở vali đúng cách nếu bắt buộc
 
 Vali nhỏ giữa hai chân, không để trên yên sau không buộc, vì rơi giữa đường là tai họa cho cả dòng xe phía sau. Chở hàng cản tầm nhìn bị xử phạt theo quy định hiện hành, phần trách nhiệm khi đi xe thuê đã nêu trong bài [thuê xe máy bị phạt giao thông]({{ '/blog/thue-xe-may-bi-phat-giao-thong/' | relative_url }}). Dây buộc hành lý cần nút thắt chắc, kiểm tra lại sau mỗi lần dừng.

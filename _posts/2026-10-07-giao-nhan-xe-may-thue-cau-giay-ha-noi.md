@@ -26,6 +26,12 @@ Cầu Giấy là khu rộng với nhiều khách sạn và chung cư, và bạn 
 
 Nhận tại khách sạn hợp khách du lịch ở gần đường Xuân Thủy hoặc Cầu Giấy: xe giao tận sảnh, ký giấy tờ ngay tại quầy, khỏi tìm đường trong khu đường một chiều nhiều. Phù hợp khi bạn mới đến và ngày đầu còn bận hội họp hoặc tham quan. Hỏi khách sạn trước về chỗ đỗ xe qua đêm, vì nhiều khách sạn nhỏ trong khu chỉ có vỉa hè. Nếu không có chỗ để an toàn, cân nhận tại cửa hàng gần rồi tự tìm chỗ đỗ.
 
+## Mẫu địa chỉ khi nhận xe ở văn phòng Cầu Giấy
+
+“Mình ở tòa (tên tòa), số (số nhà) phố Duy Tân, Cầu Giấy. Cổng khách nằm bên hông tòa nhà. Mình sẽ xuống sau khi kết thúc cuộc họp lúc 17 giờ. Anh chị có thể hẹn ở lối này hay cần chọn chỗ khác?”
+
+Thay các phần trong ngoặc bằng địa chỉ thực tế. Với cụm văn phòng dùng chung tầng hầm, gửi ảnh tên sảnh thay vì số tầng làm việc. Trước khi [hỏi phạm vi giao xe tại Cầu Giấy]({{ '/khu-vuc-phuc-vu.html' | relative_url }}), kiểm tra bảo vệ có cho dừng đủ lâu để xem xe và ký nhận hay chỉ cho đón trả khách.
+
 ## Nhận tại điểm hẹn giữa phố
 
 Điểm hẹn hợp khách công tác hoặc khách đang di chuyển giữa các quận: hẹn tại đầu một tuyến lớn dễ tìm như gần giao lộ, hoặc trước một quán quen. Ưu điểm là tiết kiệm giờ, và có thể nhận lúc đang đi làm hoặc đi chơi ghé qua. Nhược điểm là bàn giao gấp: mũ, pin hoặc xăng phải kiểm nhanh theo checklist trong bài checklist nhận xe máy điện hoặc bản dành cho nhóm xăng trong bài checklist nhận xe 50cc. Gặp hôm trời mưa thì cân thêm phần giao xe ướt trong bài [thuê xe máy điện mùa mưa]({{ '/blog/thue-xe-may-dien-mua-mua/' | relative_url }}).
