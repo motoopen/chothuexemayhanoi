@@ -34,6 +34,10 @@ Bạn có thể chống chân thoải mái trên một chiếc nhưng phải nh�
 
 Trong [công cụ chọn xe theo tầm chân]({{ '/chon-xe.html' | relative_url }}), đánh dấu ưu tiên dễ chống chân để chọn vài mẫu thử. Tại cửa hàng, mang đôi giày bạn sẽ dùng trong chuyến đi, nhờ nhân viên giữ xe thẳng trên nền phẳng và ngồi đúng chỗ bạn thấy thoải mái. So cả tầm với tay lái ở tư thế ấy.
 
+### Cao trên 1,80 m thì thử xe thế nào để biết có vướng đầu gối?
+
+Khi xe đã tắt máy và được giữ vững, ngồi ở vị trí thường lái, đặt chân đúng chỗ rồi xoay tay lái sang hai bên. Nếu tay lái chạm đầu gối hoặc bạn phải ngồi lùi sát chỗ người sau mới xoay được, hãy thử mẫu khác. Hai xe có yên cao tương tự vẫn có thể khác nhau về khoảng để chân.
+
 ## Bước hai: nghiêng xe hai bên
 
 Nghiêng xe sang trái rồi phải như lúc rẽ chậm: thấy chốt chống chân chắc và người không phải với vặn mới giữ được là ổn. Phải nhấc mông trượt sang một bên để chống là xe nặng hoặc yên cao quá. Thử thêm nhấc xe nhẹ khỏi chống: một tay nắm ghi đông, một tay giữ sau, nhấc được thoải mái là trọng lượng hợp bạn. Chọn theo trọng lượng chi tiết nằm trong bài cách chọn trọng lượng xe khi thuê, nguyên tắc chung cho cả hai bài là thân bạn phải điều khiển được xe trong mọi tư thế đứng.

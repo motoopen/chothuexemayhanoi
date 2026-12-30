@@ -48,6 +48,10 @@ Mũ bảo hiểm, găng và đồ mua sắm đều nên mang theo, vì bãi gử
 
 Qua đêm thì chọn bãi trông xe có bảng giá qua đêm rõ ràng, và chụp biển giá để đối chiếu lúc lấy, tránh bị cộng phí giờ cao điểm. Gửi dài giờ ở khu phố cổ thường chặt chỗ, nên hỏi trước chỗ bãi gần khách sạn ngay khi nhận phòng, và tính sẵn phương án gửi gần điểm thuê nếu bãi khu vực đầy.
 
+### Gửi xe qua đêm tính theo đêm hay theo lượt?
+
+Nếu ở hai đêm và mỗi tối đều lấy xe ra ngoài ăn, hãy hỏi bãi có thu thêm tiền khi quay lại không. Nếu bãi tính theo đêm, lấy đơn giá nhân hai rồi cộng các lượt phát sinh chưa nằm trong giá. Nếu tính theo lượt, đếm từng lần gửi và hỏi mốc chuyển sang giá qua đêm. Đừng cộng cả hai cách cho cùng một lần gửi.
+
 ## Khi lấy xe thấy hư hỏng
 
 Kiểm xe theo đúng bộ góc ảnh đã chụp lúc đỗ: vết mới do bãi gây thì báo ngay quản bãi để có ghi nhận, rồi gọi nơi thuê qua trang liên hệ, trình tự xử lý đã có trong bài xe thuê bị hỏng giữa đường, và phần phân định chi phí nằm trong bài chi phí hư hỏng khi thuê xe máy. Nếu xe mất trong bãi có trông xe, trình báo ngay quản bãi và báo nơi thuê, thủ tục mất giấy tờ kèm xe đã có trong bài [mất giấy tờ xe thuê]({{ '/blog/mat-giay-to-xe-thue/' | relative_url }}).
