@@ -28,6 +28,12 @@ Cốp lớn không phải lúc nào cũng đáng, và cốp nhỏ nhiều khi đ
 
 Chỉ một balo đeo lưng và mũ đội: gần như chiếc xe nào cũng đủ, cốp chỉ cần đựng được mũ khi đỗ. Cốp nhỏ 15 lít hoặc dưới tam giác của dòng phổ thông là đủ, khỏi cần dòng cốp lớn. Nếu lịch thuần nội thành ngắn, cân luôn xe điện mini gọn hơn, xem bài [thuê xe máy điện đi quãng ngắn]({{ '/blog/thue-xe-may-dien-di-quang-ngan/' | relative_url }}). Tiền chênh cho cốp lớn khi không dùng là tiền mất.
 
+## Thử chiếc túi thường mang theo trước khi chốt xe
+
+Một túi máy ảnh đáy vuông có thể vừa miệng cốp nhưng vướng phần nhô dưới yên. Hãy thử bằng chính chiếc túi đã xếp đồ. Đặt túi theo hai chiều, kiểm tra mép khóa kéo và dây đeo, rồi hạ yên nhẹ nhàng. Nếu phải dùng sức ép mới cài được khóa, lấy túi ra và thử xe khác.
+
+Lúc [lọc mẫu xe theo hành lý]({{ '/chon-xe.html' | relative_url }}), nhớ tính cả món sẽ mua dọc đường. Nếu bạn muốn cất mũ khi vào quán, thử xem mũ có vừa sau khi lấy túi ra không. Hai món dùng cốp ở hai thời điểm khác nhau đôi khi chỉ cần một khoang vừa phải.
+
 ## Mức hai: mũ thêm túi xách hoặc đồ mua
 
 Túi xách, máy ảnh, vài vật mua sắm mỗi ngày: cần cốp tầm 18 lít trở lên, đựng được mũ cùng túi cùng lúc. Vision và Air Blade ở mức vừa, so hai dòng trong bài [thuê Air Blade hay Vision]({{ '/blog/air-blade-va-vision-khi-thue/' | relative_url }}). Mức này là phổ biến nhất với khách du lịch, và cách xếp cốp an toàn đã tóm trong bài xe 50cc mang hành lý. Nhớ thử mũ và túi của bạn vào cốp thật tại quầy, không ước lượng.

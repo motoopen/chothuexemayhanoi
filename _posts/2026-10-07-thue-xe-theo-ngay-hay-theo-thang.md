@@ -36,6 +36,12 @@ Chu kỳ càng dài, điều khoản càng quan trọng. Với thuê ngày, tr�
 
 Về xăng và gửi xe, hai chu kỳ giống nhau: đều do khách chịu. Nhưng với gói tháng, bạn nên hỏi về gói bảo dưỡng kèm: nhiều nơi đồng ý thay dầu, siết dây xích, vệ sinh lọc gió miễn phí giữa kỳ cho khách tháng, một khoản giá trị đáng kể không nằm trên bảng giá niêm yết ban đầu.
 
+## Thêm một mốc giữa giá ngày và giá tháng
+
+Bạn cần xe từ 8 giờ ngày 5 đến 8 giờ ngày 19 cùng tháng. Hãy xin ba con số cho cùng mẫu xe và cùng nơi trả. Đó là giá tính theo 14 ngày lẻ, giá trọn hai tuần nếu có và số tiền thực sự phải trả nếu ký theo tháng nhưng giao xe lại ngày 19.
+
+Dùng [mẫu so giá cho kỳ hai tuần]({{ '/thue-xe-14-ngay.html' | relative_url }}) để ghi rõ giờ kết thúc. Với lựa chọn thuê tháng, nếu phải thanh toán đủ tháng thì lấy cả khoản đó chia cho 14 để biết chi phí trên mỗi ngày thực dùng. Chia cho 30 sẽ khiến phương án này trông rẻ hơn số tiền bạn thực sự bỏ ra cho chuyến đi.
+
 ## Chọn theo nhóm người thuê
 
 Sinh viên và người đi làm ổn định một nơi gần như luôn hợp với gói tháng. Người công tác theo dự án vài tuần nên hỏi gói tuần hoặc tháng ngắn trước khi lấy ngày lẻ. Du khách ở dưới mười ngày giữ thuê ngày cho linh hoạt đổi lịch trình. Với khách cần xe đón rời rác vài buổi một tuần, đôi khi kết hợp thuê ngày cuối tuần với đi taxi ngày thường lại rẻ hơn gói tháng nguyên; hãy tính tổng chi tiêu theo tuần thực tế của bạn. Cân nhắc thêm giữa các dòng xe tại trang [loại xe]({{ '/loaixe.html' | relative_url }}) trước khi chốt hợp đồng, vì điểm hòa vốn thay đổi theo giá trị xe.

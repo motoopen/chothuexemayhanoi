@@ -28,6 +28,12 @@ Chiều cao yên đúng là ngồi lên là biết, và bài này cho quy trình
 
 Ngồi lên xe, hai tay giữ ghi đông nhẹ, để chân rơi tự nhiên: ngón chân chạm đất ổn, gót chạm được là đạt, toàn bàn chạm là trọn vẹn. Không được ngóc người hoặc trượt sang bên để chạm: yên quá cao với bạn. Nhìn xuống thấy đầu gối cao ngang hoặc nhỉnh hơn mặt yên thì tư thế gò, xe này không hợp. Người thấp dưới một mét sáu nên bắt đầu từ nhóm 50cc và ga nhỏ, xem bài [thuê xe máy yên thấp Hà Nội]({{ '/blog/thue-xe-may-yen-thap-ha-noi/' | relative_url }}).
 
+## Vì sao hai xe có yên cao ngang nhau lại cho cảm giác khác?
+
+Bạn có thể chống chân thoải mái trên một chiếc nhưng phải nhích ra sát đầu yên khi thử chiếc còn lại. Hãy nhìn phần yên ngay dưới đùi. Phần này càng bè, hai chân càng phải mở rộng khi hạ xuống. Chiều cao ghi trên bảng thông số chỉ phản ánh một phần cảm giác đó.
+
+Trong [công cụ chọn xe theo tầm chân]({{ '/chon-xe.html' | relative_url }}), đánh dấu ưu tiên dễ chống chân để chọn vài mẫu thử. Tại cửa hàng, mang đôi giày bạn sẽ dùng trong chuyến đi, nhờ nhân viên giữ xe thẳng trên nền phẳng và ngồi đúng chỗ bạn thấy thoải mái. So cả tầm với tay lái ở tư thế ấy.
+
 ## Bước hai: nghiêng xe hai bên
 
 Nghiêng xe sang trái rồi phải như lúc rẽ chậm: thấy chốt chống chân chắc và người không phải với vặn mới giữ được là ổn. Phải nhấc mông trượt sang một bên để chống là xe nặng hoặc yên cao quá. Thử thêm nhấc xe nhẹ khỏi chống: một tay nắm ghi đông, một tay giữ sau, nhấc được thoải mái là trọng lượng hợp bạn. Chọn theo trọng lượng chi tiết nằm trong bài cách chọn trọng lượng xe khi thuê, nguyên tắc chung cho cả hai bài là thân bạn phải điều khiển được xe trong mọi tư thế đứng.

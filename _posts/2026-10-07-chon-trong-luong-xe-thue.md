@@ -28,6 +28,12 @@ Trọng lượng xe không ghi trên quảng cáo nhưng quyết định mỗi l
 
 Dắt xe đi một vòng quanh quầy bằng tay, không nổ máy: cảm nhận ngay khối xe khi xe tắt máy, tình huống thật khi hết xăng hoặc đẩy vào ngõ. Dắt xe quen thuộc có nghĩa là ngày thường bạn thoải mái. Phải ghì lấy đà hoặc đổi tay giữa quãng là xe nặng với bạn. Thử dắt lên một dốc nhỏ nếu quanh đó có, dốc làm nổi phần chênh trọng lượng nhanh hơn đường phẳng.
 
+## Thử đưa xe ra khỏi một chỗ đỗ giả định
+
+Ở nơi lưu trú, bạn có thể phải lùi xe khỏi hàng rồi mới quay đầu được. Hãy hỏi nhân viên chỗ trống có nền bằng phẳng để thử ngay tại cửa hàng. Khi xe đã tắt máy, nhờ họ đứng cạnh hỗ trợ, thử dắt lùi một đoạn ngắn rồi dừng ở vị trí định sẵn.
+
+Điều đáng ghi nhớ là lúc bạn cần đổi hướng có phải nhờ người khác đỡ xe hay không. Nếu thấy khó kiểm soát, dừng thử và nhờ nhân viên đưa xe về chỗ. Dùng [gợi ý chọn dòng xe]({{ '/chon-xe.html' | relative_url }}) để tìm thêm một mẫu gọn hơn rồi so trên cùng khoảng trống.
+
 ## Thử bằng quay đầu
 
 Chọn một lối hẹp gần quầy, quay xe 180 độ: xe nhẹ xoay bằng chốt bánh trước, xe nặng phải đập nhiều nhịp và chống chân giữa chừng. Đây là động tác bạn lặp mỗi ngày trong ngõ và chỗ đỗ, nên thử trước khi thuê. Bán kính vòng và khối xe cùng quyết định độ mệt của động tác, tiêu chí gọn cho phố đã có trong bài [thuê xe máy đi phố đông Hà Nội]({{ '/blog/thue-xe-may-di-pho-dong-ha-noi/' | relative_url }}). Quay thử hai lần là đủ biết.

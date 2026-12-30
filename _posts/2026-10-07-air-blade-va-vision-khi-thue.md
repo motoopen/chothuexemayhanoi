@@ -28,6 +28,12 @@ Air Blade và Vision cùng nhà Honda nhưng phục vụ hai cảm giác khác n
 
 Air Blade máy 125 đầm hơn, ga mở có lực và giữ tốc đường trường chắc. Vision 110 nhẹ và nhún, ga mềm kiểu phố. Ai có chặng đường trường trong lịch thì Air Blade cho tự tin mở ga, xem bài [thuê xe máy đi đường dài từ Hà Nội]({{ '/blog/thue-xe-may-di-duong-dai-tu-ha-noi/' | relative_url }}). Ai thuần nội thành thì phần máy của Vision đủ và nhẹ tay hơn, cân trong bài thuê xe máy đi phố đông Hà Nội.
 
+## Chọn Air Blade hay Vision cho một ngày ghé nhiều nơi?
+
+Hãy hình dung bạn ghé bốn cửa hàng, mỗi nơi chỉ khoảng mười phút. Bạn phải tìm chỗ đỗ, xuống xe, mở cốp lấy túi rồi đưa xe ra khỏi hàng bốn lần. Khi thử Air Blade và Vision, hãy lặp lại cùng một lượt thao tác trên từng xe với chiếc túi sẽ mang theo.
+
+Một người có thể thích xe dễ dắt ra khỏi chỗ hẹp, trong khi người khác ưu tiên cất vừa túi để rảnh tay khi vào cửa hàng. Ghi điều làm bạn mất công nhất rồi [chọn xe theo nhu cầu trong ngày]({{ '/chon-xe.html' | relative_url }}). Hỏi đúng đời xe còn sẵn vì bố trí khóa và cốp có thể khác chiếc bạn từng đi.
+
 ## Phanh và an toàn
 
 Air Blade có phanh đĩa trước, ăn sâu và chắc khi đường ướt, ưu thế thật nếu lịch có mưa hoặc đèo. Vision nhiều bản phanh cơ, đủ dùng phố nhưng kém đậm khi phanh gấp. Rà phanh theo chuẩn trong bài kiểm tra phanh lốp xe 50cc cho cả hai, và tiêu chí mùa mưa nằm trong bài [thuê xe máy mùa mưa loại nào]({{ '/blog/thue-xe-may-mua-mua-loai-nao/' | relative_url }}). Người mới lái an toàn hơn với phanh đĩa, hướng dẫn chọn trong bài thuê xe máy cho người mới lái Hà Nội.

@@ -30,6 +30,12 @@ Mũ bảo hiểm kèm xe thuê thường được coi là đồ cho không, như
 
 Kéo dây quai mạnh vài lần, cài then khóa và giật thử: khóa lỏng hoặc then trượt là loại bỏ ngay. Quai bị sờn chỉ ở một bên là dấu mũ từng chịu va chạm, và mọi dấu nứt vỏ ngoài cũng là dấu loại, tiêu chí đổi mũ hoặc đổi xe đã nêu trong bài [thuê xe máy Hà Nội uy tín]({{ '/blog/thue-xe-may-ha-noi-uy-tin/' | relative_url }}).
 
+## Cách chia mũ khi nhận nhiều xe cùng lúc
+
+Trước ngày đi, nhờ từng thành viên ghi cỡ trên chiếc mũ mình thường dùng nếu biết. Trong danh sách nhóm, ghi riêng từng người theo xe. Chẳng hạn, xe thứ nhất cần một mũ cỡ M và một cỡ L, xe thứ hai có một người mang mũ riêng. Gửi số lượng từng cỡ cho cửa hàng để hỏi khả năng chuẩn bị.
+
+Khi nhận xe, mỗi người thử đúng chiếc mũ mình sẽ đội và báo ngay nếu cần đổi cỡ. Nếu có đổi giữa hai xe, cập nhật danh sách theo dấu hiệu dễ nhận như màu hoặc mã mũ. Cách này đặc biệt hữu ích khi hai xe trả ở hai thời điểm khác nhau.
+
 ## Nhìn lõi và lớp đệm
 
 Nhấc lớp đệm trong nhìn lõi xốp: lõi còn nguyên và đàn hồi là đạt, lõi vụn hoặc móp là mũ đã hết tuổi. Mùi ẩm mốc nặng cũng là dấu nên đề nghị đổi mũ khác. Mũ đạt chuẩn mới hợp quy định hiện hành về thiết bị bảo hiểm, và đi mũ không đạt chuẩn là lỗi bị xử phạt, phần trách nhiệm khi đi xe thuê đã nêu trong bài [thuê xe máy bị phạt giao thông]({{ '/blog/thue-xe-may-bi-phat-giao-thong/' | relative_url }}).

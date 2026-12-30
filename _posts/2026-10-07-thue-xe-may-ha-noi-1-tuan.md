@@ -28,6 +28,12 @@ Thuê xe máy trọn một tuần là ngưỡng mà gói tuần rõ rệt rẻ h
 
 Bước đầu luôn là quy đổi: lấy mức gói tuần tại trang [bảng giá]({{ '/banggia.html' | relative_url }}) chia bảy, rồi so với mức giá ngày của cùng dòng xe. Con số chênh là khoản tiết kiệm thật mỗi ngày, nhưng chỉ có nghĩa khi bạn dùng xe gần đủ bảy ngày. Nếu lịch chỉ cần bốn ngày, so gói tuần với giá ngày nhân bốn và hỏi luôn phương án gói linh hoạt nếu có. Hỏi cụ thể dòng xe và khung dự kiến qua trang liên hệ để có mức chính xác.
 
+## Từ bảy lên mười bốn ngày, khoản nào cần tính lại?
+
+Giả sử bạn nhận lúc 10 giờ ngày 3 và trả lúc 10 giờ ngày 10 cùng tháng. Nếu lùi ngày trả sang ngày 17, thời gian giữ xe tăng từ bảy lên mười bốn ngày. Nếu xe vẫn ở chỗ bạn, hãy hỏi có phát sinh lượt bàn giao nào ở ngày 10 hay chỉ cập nhật hợp đồng.
+
+Để [dự tính tiền xe trong 14 ngày]({{ '/thue-xe-14-ngay.html' | relative_url }}), ghi riêng tiền của kỳ mới, phí giao lúc đầu và phí lấy xe ngày cuối. Cộng tiền gửi qua đêm cho đúng số đêm tăng thêm. Nếu tiền tuần đầu đã thanh toán, yêu cầu ghi số còn phải trả sau khi trừ khoản đó.
+
 ## Các khoản ngoài giá gói
 
 Tổng chi phí một tuần gồm nhiều phần ngoài giá thuê: tiền xăng cho bảy ngày di chuyển, phí gửi xe có phí quanh khu ở và nơi làm việc nếu không có chỗ an toàn, phí giao xe tận nơi nếu dùng, và các phụ phí phát sinh như trễ trả hoặc vượt phạm vi. Ước từng khoản theo lịch trình thật thay vì lấy mức chung chung. Kinh nghiệm chi tiết các khoản ngoài giá thuê nằm trong bài [thuê xe máy dài hạn Hà Nội]({{ '/blog/thue-xe-may-dai-han-ha-noi/' | relative_url }}).

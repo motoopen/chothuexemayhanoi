@@ -30,6 +30,12 @@ Tìm "thuê xe máy Hà Nội gần đây" thường nghĩa là bạn cần xe s
 
 Tuy vậy, gần không tự động đồng nghĩa với tốt. Một điểm thuê cách bạn hai km nhưng xe cũ, thủ tục mơ hồ hoặc không hỗ trợ khi xe hỏng giữa đường sẽ khiến bạn tốn nhiều thời gian hơn khoảng cách bạn cố tiết kiệm.
 
+## Kiểm tra ghim gần nhất có đúng nơi nhận xe không
+
+Khi tìm trên điện thoại, hãy mở phần địa chỉ của kết quả trước khi bấm chỉ đường. Nếu định tới Motoopen, đối chiếu đủ số 114, tên đường Nguyễn Văn Cừ và khu vực Long Biên. Một kết quả có tên dịch vụ giống nhau hoặc chỉ hiện tên khu vực chưa đủ để xác định cửa hàng.
+
+Mở [bản đồ điểm nhận của Motoopen]({{ '/chi-duong-nhan-xe.html' | relative_url }}) rồi kiểm tra điểm xuất phát có đang là vị trí hiện tại hay vẫn là địa chỉ khách sạn đã tìm hôm qua. Nếu ghim nhận qua tin nhắn khác với địa chỉ cửa hàng, hãy gọi 0857 255 868 để hỏi đó là điểm giao riêng hay cần sửa lại nơi hẹn.
+
 ## Bốn tiêu chí quan trọng hơn khoảng cách
 
 Trước khi quyết định theo vị trí, hãy đánh giá điểm thuê theo bốn tiêu chí:

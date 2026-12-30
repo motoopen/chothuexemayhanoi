@@ -28,6 +28,12 @@ Wave và Sirius là hai dòng xe số gọn được thuê nhiều, và khác bi
 
 Wave ga nhẹ và máy êm kiểu Honda, lên số mượt, hợp người quen Honda từ trước. Sirius ga đậm hơn chút và máy đanh, cho cảm giác chắc khi mở ga trên đường trường ngắn. Hai dòng cùng nhóm 110 nên sức mạnh gần nhau, nhưng tay quen dòng nào sẽ thấy dòng kia lạ trong buổi đầu. Cách chắc nhất: chạy thử cả hai tại quầy mười phút, tay bạn chọn thay vì lý trí.
 
+## Đi Wave quen rồi, có nên chuyển sang Sirius cho chuyến này?
+
+Nếu bạn thường đi Wave nhưng cửa hàng còn Sirius đúng ngày, hãy thử chiếc Sirius trước khi đổi lịch. Khi xe tắt máy và được giữ chắc, đặt chân lên vị trí gác chân, xem mũi giày có dễ tiếp cận cần số và bàn đạp phanh không. Nhờ nhân viên chỉ cách nhận biết vị trí số trên đúng mẫu đang thử.
+
+Sau đó kiểm tra chỗ để áo mưa và thao tác dắt xe khi mang balô. Nếu cả hai xe đều sẵn, chọn xe số trong [bảng lọc theo thói quen người lái]({{ '/chon-xe.html' | relative_url }}) rồi thử lại hai mẫu với cùng đôi giày. Cảm giác quen tay của bạn quan trọng hơn ý kiến của người đi cùng về kiểu dáng.
+
 ## Yên, tư thế và chiều cao
 
 Wave yên thấp và tư thế ngồi gọn, hợp người thấp, xem nhóm yên thấp trong bài [thuê xe máy yên thấp Hà Nội]({{ '/blog/thue-xe-may-yen-thap-ha-noi/' | relative_url }}). Sirius yên nhỉnh hơn chút và ghi đông rộng, người cao thoáng hơn. Chở hai người thì Sirius dài hơn nhịp, cân tải theo bài xe 50cc cho 2 người. Ngồi thử cả hai với tư thế thật của bạn, kể cả mũ đội, trước khi quyết.

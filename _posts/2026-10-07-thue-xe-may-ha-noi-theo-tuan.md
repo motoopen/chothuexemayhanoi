@@ -31,6 +31,12 @@ Gói tuần là giá trọn cho một chu kỳ khoảng bảy ngày, thường k
 
 Ngoài giá gốc, gói tuần có thể gồm hoặc không gồm phụ kiện: mũ bảo hiểm, áo mưa, chi phí giao nhận đầu và cuối kỳ. Hỏi rõ từng khoản để so sánh công bằng giữa các bên.
 
+## Khi nào nên hỏi giá tuần thứ hai ngay từ đầu?
+
+Nếu lịch công tác chỉ chắc chắn trong bảy ngày nhưng bạn có thể ở lại thêm một tuần, hãy hỏi hai phương án ngay khi đặt. Một là thuê bảy ngày rồi xin nối tiếp nếu còn xe. Hai là giữ xe suốt hai tuần và thỏa thuận trước cách tính khi kết thúc sớm. Với mỗi phương án, hỏi ngày cuối cùng có thể báo thay đổi.
+
+Hãy [so lịch thuê một tuần và hai tuần]({{ '/thue-xe-14-ngay.html' | relative_url }}) trước khi quyết định. Nếu việc đổi xe giữa kỳ khiến bạn mất một buổi làm việc, hãy hỏi thêm liệu có thể giữ đúng biển số sang tuần thứ hai và cần xác nhận từ lúc nào.
+
 ## Khi nào gói tuần thực sự có lợi
 
 Gói tuần có lợi khi ba điều kiện cùng đúng. Một, bạn dùng xe đủ mật độ trong bảy ngày: đi làm, đi học hàng ngày hoặc lịch trình dày các điểm. Hai, thời điểm trả của bạn rơi vào đúng chu kỳ tuần, không lệch nhiều ngày lẻ, vì ba đến bốn ngày lẻ cộng thêm có khi xấp xỉ một gói tuần mà bạn không được ưu đãi. Ba, bạn không có kế hoạch rời Hà Nội giữa tuần; nếu có, hãy hỏi trước về hoàn trả sớm, vì một số gói tuần không hoàn phần còn lại. Quy trình và các loại gói được mô tả tại [thủ tục]({{ '/thutuc.html' | relative_url }}).

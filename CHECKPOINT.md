@@ -17,6 +17,7 @@
 | 10 | 2026-12-30 | Đặt xe và tính chi phí. 12 bài giữ URL. M001, M002, M003, M004, M005, M009, M010, M011, M012, M013, M014, M015 | seo/moto-12-3012 | Kiểm tra nguồn, tối đa một link mỗi đoạn và tám link mỗi bài. Xem Jekyll Build Check trên PR. |
 | 11 | 2026-12-30 | Điểm hẹn giao trả và hành lý. 18 bài giữ URL. M019, M020, M021, M022, M023, M024, M025, M026, M027, M028, M029, M030, M031, M032, M066, M067, M068, M069 | seo/moto-30-3012 | Kiểm tra nguồn, tối đa một link mỗi đoạn và tám link mỗi bài. Xem Jekyll Build Check trên PR. |
 | 12 | 2026-12-30 | Khách sạn, tiền cọc và đổi lịch. 12 bài giữ URL. M070, M071, M072, M081, M082, M083, M084, M085, M087, M088, M089, M090 | seo/moto-42-3012 | Kiểm tra nguồn, tối đa một link mỗi đoạn và tám link mỗi bài. Xem Jekyll Build Check trên PR. |
+| 13 | 2026-12-30 | Chọn xe, thuê nhóm, công tác, kỳ thuê và điểm nhận. 18 bài giữ URL. M034, M035, M036, M037, M038, M039, M040, M044, M045, M046, M052, M053, M060, M061, M062, M063, M076, M077 | seo/moto-60-3012 | Kiểm tra nguồn, tối đa một link mỗi đoạn và tám link mỗi bài. Xem Jekyll Build Check trên PR. |
 
 ## Restore
 ```bash
