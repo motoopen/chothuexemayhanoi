@@ -1,0 +1,36 @@
+name: Sitewide regression check
+on:
+  push:
+    branches: [qa/site-wide-regression-48]
+permissions:
+  contents: read
+  pages: read
+jobs:
+  screen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ./_site
+      - name: Check generated documents and rebuild reports in the runner only
+        run: |
+          set -euo pipefail
+          python3 scripts/check_site_links.py _site
+          python3 scripts/check_blog_quality.py _site
+          python3 scripts/schema_snapshot.py compare _site qa/schema-baseline.json
+          mkdir -p checks
+          python3 scripts/build_master_matrix.py _site | tee checks/matrix.log
+          cp MASTER-SEO-MATRIX.csv KEYWORD-MATRIX.csv INTERNAL-LINK-MAP.csv checks/
+          npm install --prefix "$RUNNER_TEMP/a11y" --ignore-scripts --no-audit --no-fund axe-core@4.10.3
+          cp "$RUNNER_TEMP/a11y/node_modules/axe-core/axe.min.js" checks/
+          cp -r _site checks/chothuexemayhanoi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: built-site-and-checks
+          path: checks/
+          retention-days: 1
