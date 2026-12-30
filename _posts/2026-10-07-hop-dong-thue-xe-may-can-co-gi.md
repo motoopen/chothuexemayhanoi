@@ -34,6 +34,21 @@ Ví dụ, phòng hành chính làm thủ tục thuê hai xe cho hai kỹ thuật
 
 Khi [chuẩn bị thuê xe cho nhân viên]({{ '/thue-xe-doanh-nghiep.html' | relative_url }}), lập một dòng cho mỗi biển số, người được sử dụng, thời gian nhận và đầu mối trả xe. Nếu giữa chuyến có đổi ca, hãy xin xác nhận trước khi chuyển xe cho đồng nghiệp và cập nhật lại dòng tương ứng. Giữ một bản để người phụ trách đối chiếu lúc thu hồi.
 
+## Đổi nhân viên sử dụng xe giữa kỳ, cần ghi lại gì?
+
+Khi một nhân viên kết thúc công tác sớm, hãy gửi đề nghị đổi người cho bên cho thuê trước khi giao chìa khóa. Ghi rõ biển số, người đang sử dụng, người dự kiến tiếp nhận và thời điểm đổi. Hỏi xem cần bổ sung giấy tờ gì và có cần đưa xe về cửa hàng hay không. Chỉ tiến hành sau khi bên cho thuê đồng ý với phương án cụ thể.
+
+Sau khi được chấp thuận, hai nhân viên có thể dùng mẫu ghi chú nội bộ dưới đây để tránh bỏ sót đồ khi giao ca.
+
+| Mục đối chiếu | Nội dung cần lưu |
+| --- | --- |
+| Thời điểm | Ngày, giờ thực tế và nơi giao xe |
+| Tình trạng | Số km, mức nhiên liệu, ảnh các vết xước đã có |
+| Đồ đi kèm | Số chìa khóa, mũ, giấy tờ và vé gửi xe còn giữ |
+| Việc còn mở | Lịch kiểm tra xe, khoản đã ứng và người theo dõi tiền cọc |
+
+Nếu ca trước kết thúc lúc 17 giờ nhưng người sau đến lúc 18 giờ, ghi rõ ai giữ xe và chìa khóa trong khoảng đó. Khi [lên lịch xe cho nhiều ca]({{ '/blog/tinh-so-xe-may-thue-theo-ca/' | relative_url }}), dành riêng thời gian cho hai người cùng kiểm tra và xác nhận bàn giao.
+
 ## Mô tả tình trạng xe khi giao
 
 Đây là mục quan trọng nhất: hợp đồng nên mô tả biển số, loại xe, màu xe, số km hiện tại, mức xăng hoặc pin khi giao, và các vết xước có sẵn nếu có. Mục này giúp bạn không bị quy vết xước cũ vào mình khi trả xe, và nếu có tranh chấp, cả hai đều đối chiếu được bằng văn bản. Khi nhận xe, bạn kiểm thêm theo checklist trong bài [checklist nhận xe 50cc]({{ '/blog/checklist-nhan-xe-50cc/' | relative_url }}) rồi mới ký.

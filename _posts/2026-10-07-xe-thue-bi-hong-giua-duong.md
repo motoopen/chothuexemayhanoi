@@ -46,6 +46,14 @@ Với lỗi không tự xử được, gọi ngay nơi thuê qua trang liên h�
 
 Trước và sau khi sửa, chụp lại tình trạng xe và hóa đơn, cùng vị trí hỏng. Ảnh lúc nhận xe là căn cứ cho thấy hỏng phát sinh trong kỳ thuê do mòn hay do va chạm, xem cách lưu ảnh trong bài chụp ảnh xe trước khi thuê. Với hỏng do tai nạn hoặc va chạm, đọc thêm thứ tự xử lý trong bài [xe thuê bị tai nạn phải làm gì]({{ '/blog/xe-thue-bi-tai-nan-phai-lam-gi/' | relative_url }}).
 
+## Khi nào nên hỏi về xe thay trong lúc kiểm tra?
+
+Nếu xe đã được tiếp nhận để kiểm tra và bạn còn lịch phải đi, hãy hỏi khi nào cửa hàng có thể báo kết quả lần đầu. Phân biệt giờ báo tình trạng với giờ lấy lại xe. Ví dụ, cửa hàng hẹn gọi lại lúc 14 giờ trong khi bạn phải rời đi lúc 14 giờ 15. Hãy hỏi về phương án di chuyển ngay khi bàn giao để còn thời gian tự thu xếp.
+
+Bạn có thể nhắn “Em cần đi làm lúc 14 giờ 15. Nếu xe chưa sử dụng lại được trước giờ đó, bên mình có xe thay phù hợp không? Em có thể nhận ở đâu, cần ký thêm gì và chi phí trong thời gian chờ được tính thế nào?”
+
+Nếu có xe thay, đối chiếu biển số hai xe, giờ giao nhận, mức nhiên liệu và cách xử lý khoản cọc đang giữ. Nếu chưa có xác nhận, chủ động đặt phương tiện khác cho chặng gấp. Với lịch bảo dưỡng đã biết trước, bạn có thể [ước tính thời gian và chi phí đi lại khi thuê dài hạn]({{ '/blog/thue-xe-may-dai-han-ha-noi/' | relative_url }}) từ đầu tháng.
+
 ## Nếu phải bỏ xe giữa kỳ
 
 Nếu xe hỏng nặng không sửa nhanh được, hỏi nơi thuê về cách trả xe: họ có thể cử người lấy xe và bạn trả phần chặng chưa dùng theo tỷ lệ, hoặc đổi xe khác giao tận nơi. Chốt mọi thỏa thuận này bằng tin nhắn có thời gian, và giữ cào vé hoặc hóa đơn đi lại phát sinh để đối chiếu khi tất toán. Đừng bỏ xe ở chỗ vắng không báo ai, vì xe mất giữa kỳ sẽ quy trách nhiệm về bạn.

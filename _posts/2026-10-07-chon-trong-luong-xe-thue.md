@@ -34,6 +34,14 @@ Dắt xe đi một vòng quanh quầy bằng tay, không nổ máy: cảm nhận
 
 Điều đáng ghi nhớ là lúc bạn cần đổi hướng có phải nhờ người khác đỡ xe hay không. Nếu thấy khó kiểm soát, dừng thử và nhờ nhân viên đưa xe về chỗ. Dùng [gợi ý chọn dòng xe]({{ '/chon-xe.html' | relative_url }}) để tìm thêm một mẫu gọn hơn rồi so trên cùng khoảng trống.
 
+## Nhà trọ trong ngõ hẹp, cần đo những chỗ nào?
+
+Đo khoảng trống thực tế khi cổng mở như mọi ngày. Đặt thước từ mép cánh cửa hoặc bản lề nhô ra đến vật cản phía đối diện. Đo lại ở độ cao tay lái và gương vì bệ tường thấp, hộp điện và song cửa có thể nằm ở những vị trí khác nhau. Ghi riêng từng số đo vào ảnh chụp lối vào.
+
+Nếu phải rẽ ngay sau cổng, đo thêm khoảng từ ngưỡng cửa đến bức tường trước mặt và chiều rộng lối rẽ. Một chiếc xe đi lọt cổng theo đường thẳng vẫn có thể vướng đuôi khi quay ngang. Nhớ tính cả chỗ bạn đứng bên cạnh để dắt xe ra vào.
+
+Khi xem xe, đối chiếu khoảng cách giữa hai mép ngoài của gương và hai đầu tay lái với số đo ở cùng độ cao. Có thể dùng băng dính giấy đánh dấu hình góc rẽ trên nền phẳng rộng, rồi thử dắt xe vào và lùi ra khi tắt máy. Nếu phải nhấc đuôi xe mỗi lần quay, hãy thử chiếc khác trước khi quyết định.
+
 ## Thử bằng quay đầu
 
 Chọn một lối hẹp gần quầy, quay xe 180 độ: xe nhẹ xoay bằng chốt bánh trước, xe nặng phải đập nhiều nhịp và chống chân giữa chừng. Đây là động tác bạn lặp mỗi ngày trong ngõ và chỗ đỗ, nên thử trước khi thuê. Bán kính vòng và khối xe cùng quyết định độ mệt của động tác, tiêu chí gọn cho phố đã có trong bài [thuê xe máy đi phố đông Hà Nội]({{ '/blog/thue-xe-may-di-pho-dong-ha-noi/' | relative_url }}). Quay thử hai lần là đủ biết.
