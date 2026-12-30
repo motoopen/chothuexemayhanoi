@@ -70,3 +70,5 @@ Ví dụ, lịch chiều còn hai điểm nhưng một người muốn nghỉ sa
 Trong [mẫu thuê xe theo nhóm]({{ '/thue-xe-theo-nhom.html' | relative_url }}), ghi số xe thực sự cần, dòng xe từng người quen, số người đi trên mỗi chiếc và số mũ. Dòng “mẫu có thể thay” chỉ nên bao gồm các lựa chọn đã được người lái đồng ý.
 
 Khi nhận báo giá, gửi lại bảng phân công cho từng cặp. Riêng nhóm đi bằng phương tiện khác cần biết địa chỉ, cửa vào và giờ gặp. Đảm bảo họ cũng nhận được thông báo nếu đoàn đổi nơi ăn trưa hoặc bỏ một điểm tham quan.
+
+Nếu đoàn đi xa trung tâm, hãy [thống nhất điểm dừng và cách liên lạc khi đi ngoại thành]({{ '/blog/thue-xe-may-nhom-di-ngoai-thanh-ha-noi/' | relative_url }}) để người đi sau không phải cố bám theo.
