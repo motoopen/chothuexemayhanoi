@@ -32,7 +32,7 @@ Nhìn gai ở chính giữa, hai vai lốp, và phần sát mép: gai mòn chín
 
 ## Khi nào cần nhờ kỹ thuật viên kiểm tra thay vì tự đoán?
 
-Nếu thấy vết phồng, vật cắm trên bề mặt hoặc lốp có vẻ xuống hơi, hãy chỉ đúng bánh và vị trí cho người giao. Một bức ảnh giúp mô tả dấu hiệu, còn áp suất cần được đo bằng dụng cụ và đối chiếu với thông số phù hợp cho chiếc xe. Dùng tay ấn không cho bạn số đo đáng tin cậy.
+Khi hỏi về [lịch kiểm tra và bảo dưỡng xe]({{ '/bao-duong-xe-thue.html' | relative_url }}), hãy ghi lại ngày kiểm tra lốp gần nhất nếu cửa hàng có thông tin. Nếu thấy vết phồng, vật cắm trên bề mặt hoặc lốp có vẻ xuống hơi, hãy chỉ đúng bánh và vị trí cho người giao. Một bức ảnh giúp mô tả dấu hiệu, còn áp suất cần được đo bằng dụng cụ và đối chiếu với thông số phù hợp cho chiếc xe. Dùng tay ấn không cho bạn số đo đáng tin cậy.
 
 Hãy hỏi “Bên mình có thể cho người kiểm tra bánh sau và báo kết quả trước khi giao không?” Nếu chưa thể xác định xe đủ điều kiện sử dụng, hãy hoãn nhận hoặc xin xem chiếc khác. Ghi lại tình trạng còn chờ kiểm tra trên phiếu để người giao sau biết việc nào chưa xong.
 
@@ -56,7 +56,7 @@ Chụp cận hai lốp ngay lúc nhận, kèm ảnh bốn góc xe theo thói que
 
 Non dần giữa cung thì ghé trạm bơm sớm, bơm theo áp suất ghi trên thành lốp, và kiểm tra dằm nếu có. Nổ lốp thì kéo lề, không phanh gấp, và gọi nơi thuê qua trang liên hệ theo trình tự trong bài [xe thuê bị hỏng giữa đường]({{ '/blog/xe-thue-bi-hong-giua-duong/' | relative_url }}), phần chi phí đã phân trong bài chi phí hư hỏng khi thuê xe máy.
 
-Trước các cung núi như Ba Vì hay Tam Đảo, chuẩn bị lốp còn kỹ hơn: gai sâu, đủ hơi, và không có vá cũ gần vai lốp, vì dốc ướt là điều kiện khắc nhất cho lốp yếu, phần chuẩn bị cung núi đã trình bày trong bài [thuê xe máy Hà Nội đi Ba Vì]({{ '/blog/thue-xe-may-ha-noi-di-ba-vi/' | relative_url }}) và bài thuê xe máy Hà Nội đi Tam Đảo. Với hành trình dài nhiều ngày, mang theo bộ bơm mini và bơm lại mỗi sáng trước khi xuất phát, vì lốp non dần qua đêm ở nhiệt độ thấp dễ gây cảm giác xe nặng từ ngày thứ hai, và nên đổi lịch chạy cung núi nếu mưa đêm hôm trước.
+Trước các cung núi như Ba Vì hay Tam Đảo, chuẩn bị lốp còn kỹ hơn: gai sâu, đủ hơi, và không có vá cũ gần vai lốp, vì dốc ướt là điều kiện khắc nhất cho lốp yếu, phần chuẩn bị cung núi đã trình bày trong bài thuê xe máy Hà Nội đi Ba Vì và bài thuê xe máy Hà Nội đi Tam Đảo. Với hành trình dài nhiều ngày, mang theo bộ bơm mini và bơm lại mỗi sáng trước khi xuất phát, vì lốp non dần qua đêm ở nhiệt độ thấp dễ gây cảm giác xe nặng từ ngày thứ hai, và nên đổi lịch chạy cung núi nếu mưa đêm hôm trước.
 
 Bước kiểm tra lốp nằm trong chuỗi rà phanh, đèn, còi và chụp ảnh lúc nhận xe, được tóm lược trong phần [các bước kiểm tra khi nhận xe]({{ '/huongdan.html' | relative_url }}) cho người dùng xe dài ngày.
 

@@ -32,6 +32,8 @@ Khi bạn đang ở Gia Lâm nhưng sẽ đi vào trung tâm Hà Nội, hãy th�
 
 Bạn có thể [xem lối tới 114 Nguyễn Văn Cừ]({{ '/chi-duong-nhan-xe.html' | relative_url }}) và gửi ghim cho người đưa mình đi. Nếu định tự đến xem hai dòng xe rồi mới chọn, hãy hỏi trước mẫu nào còn đúng khung giờ và báo rõ bạn sẽ đến lấy để cửa hàng không sắp xếp giao trùng.
 
+Nếu chọn nhận tại khu đô thị thay vì đến cửa hàng, hãy [hẹn theo đúng tòa và cổng vào ở Gia Lâm]({{ '/blog/giao-nhan-xe-may-thue-gia-lam-ha-noi/' | relative_url }}) để người giao không phải tìm từ cổng chính.
+
 ## Né khung giờ dòng xe chở hàng
 
 Khu vực phía bắc cầu có nhịp riêng: từ rất sớm đến giữa sáng, dòng xe chở hàng qua các tuyến cầu tạo mật độ cao, và cuối chiều dòng xe từ trung tâm về đông đúc. Nếu định nhận xe buổi sáng sớm gần đầu cầu, hỏi trước điểm nhận có thuận ra vào không, vì quanh khu vực này giờ sớm tấp nập xe hàng. Nếu buộc nhận cuối chiều, ưu tiên điểm nằm đường nhỏ nhiều lối ra. Khung giữa trưa là lúc đường thoáng nhất trong ngày, phù hợp kế hoạch nhận xe nhẹ nhàng. Kinh nghiệm của cửa hàng về khung giờ địa phương là nguồn tin đáng tin nhất.

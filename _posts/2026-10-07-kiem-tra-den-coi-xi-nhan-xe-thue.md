@@ -32,7 +32,7 @@ Bật chế độ pha rồi ngó đèn trước có sáng đều hai bên không
 
 ## Nhờ người giao cùng quan sát phía sau
 
-Một người ngồi ở vị trí điều khiển khó quan sát trọn cụm đèn sau. Khi xe đứng yên tại nơi bàn giao, hãy đề nghị nhân viên phối hợp kiểm tra từng bên rồi báo cụ thể đèn nào sáng, đèn nào chập chờn. Nếu nghe một tiếng báo trên bảng đồng hồ, vẫn cần nhìn tín hiệu bên ngoài.
+Một người ngồi ở vị trí điều khiển khó quan sát trọn cụm đèn sau. Khi xe đứng yên tại nơi bàn giao, hãy đề nghị nhân viên phối hợp kiểm tra từng bên rồi báo cụ thể đèn nào sáng, đèn nào chập chờn. Nếu cần [hẹn kiểm tra và bảo dưỡng xe thuê]({{ '/bao-duong-xe-thue.html' | relative_url }}), hãy ghi rõ vị trí đèn gặp vấn đề để người tiếp nhận kiểm tra lại. Nếu nghe một tiếng báo trên bảng đồng hồ, vẫn cần nhìn tín hiệu bên ngoài.
 
 Bạn có thể ghi trên phiếu “Đã kiểm hai xi nhan trước, phía sau bên phải cần kiểm tra lại”. Yêu cầu xử lý phần còn nghi ngờ rồi kiểm tra lại trước khi nhận. Nếu đổi xe, ghi biển số mới và thực hiện lại trên chiếc thay thế.
 
@@ -56,7 +56,7 @@ Xe điện đèn gọn dễ cháy mạch, thử đủ hai chế độ, phần đ
 
 Đèn hoặc xi nhan hỏng giữa đường thì giảm tốc, ra hiệu bằng tay khi rẽ, và ghé điểm dừng an toàn. Gọi nơi thuê qua trang liên hệ theo trình tự trong bài [xe thuê bị hỏng giữa đường]({{ '/blog/xe-thue-bi-hong-giua-duong/' | relative_url }}), phần chi phí đã phân trong bài chi phí hư hỏng khi thuê xe máy. Trả đúng giờ, khung phụ phí nằm trong bài phí trả xe muộn thuê xe máy.
 
-Trường hợp nhận xe vào buổi tối hôm trước cho sáng sớm đi, hãy thử đèn ngay tại điểm nhận chứ đừng đợi sáng, vì đèn là thứ duy nhất bạn không thử được khi trời đã sáng, phần kinh nghiệm nhận xe sớm đã trình bày trong bài [thuê xe máy Hà Nội nhận xe sớm]({{ '/blog/thue-xe-may-ha-noi-nhan-xe-som/' | relative_url }}), và các dòng xe điện cần kiểm thêm đèn pha tự động. Nếu định đi nhiều đêm liên tiếp, mang theo một cuộn băng chống nước nhỏ, vì mưa đêm là nguyên nhân phổ biến khiến giắc đèn lỏng và đèn chớp tắt giữa chừng. Với xe chạy đường dài nhiều ngày, nên đề nghị nơi thuê cho đổi xe ngay trong ngày đầu nếu đèn pha đã ngả vàng, vì ánh ngả vàng làm tầm nhìn thực tế ngắn hơn thấy.
+Trường hợp nhận xe vào buổi tối hôm trước cho sáng sớm đi, hãy thử đèn ngay tại điểm nhận chứ đừng đợi sáng, vì đèn là thứ duy nhất bạn không thử được khi trời đã sáng, phần kinh nghiệm nhận xe sớm đã trình bày trong bài thuê xe máy Hà Nội nhận xe sớm, và các dòng xe điện cần kiểm thêm đèn pha tự động. Nếu định đi nhiều đêm liên tiếp, mang theo một cuộn băng chống nước nhỏ, vì mưa đêm là nguyên nhân phổ biến khiến giắc đèn lỏng và đèn chớp tắt giữa chừng. Với xe chạy đường dài nhiều ngày, nên đề nghị nơi thuê cho đổi xe ngay trong ngày đầu nếu đèn pha đã ngả vàng, vì ánh ngả vàng làm tầm nhìn thực tế ngắn hơn thấy.
 
 Ngoài đèn và còi, phần kiểm tra phanh, lốp cùng việc chụp ảnh tình trạng xe lúc bàn giao được gom lại trong [quy trình nhận xe và ký hợp đồng]({{ '/huongdan.html' | relative_url }}) mà bạn có thể xem trước.
 
