@@ -53,6 +53,14 @@ Khách cần xe mỗi sớm trong tuần, chẳng hạn đi ca sáng cố địn
 
 Với lịch đi làm sớm kéo dài nhiều tháng, bạn có thể xem chi tiết [dịch vụ thuê xe theo tháng]({{ '/' | relative_url }}) để giữ một xe cố định thay vì đặt lại mỗi tuần.
 
+## Tàu hoặc máy bay bị hoãn, giữ lịch nhận xe thế nào?
+
+Báo ngay khi biết mình sẽ lỡ hẹn. Nếu chưa có giờ đến mới, hãy hẹn một mốc báo lại. Ví dụ, bạn đã hẹn nhận xe lúc 7 giờ ở khách sạn nhưng đến 6 giờ tàu vẫn dừng ở ga dọc đường. Bạn có thể nhắn “Em chưa về tới Hà Nội. Anh chị cho em xin lùi lịch 7 giờ. Em sẽ báo lại lúc 6 giờ 30. Nếu sáng nay còn khung giao khác, anh chị cho em biết giúp.”
+
+Khi tàu chạy lại, cộng thêm thời gian xuống tàu, lấy hành lý và đi đến khách sạn. Nếu đi máy bay, nên tính từ lúc ra khỏi nhà ga đến điểm hẹn. Giờ hạ cánh dự kiến có thể cách khá xa giờ bạn sẵn sàng nhận xe.
+
+Trước khi lên đường, xem [cách đổi lịch nhận xe]({{ '/doi-lich-huy-xe.html' | relative_url }}) và hỏi cửa hàng xem còn giữ được xe đến mấy giờ, tiền thuê tính từ mốc nào và có khoản phí nào thay đổi. Chỉ coi lịch mới đã chốt khi hai bên cùng xác nhận.
+
 ## Kết luận
 
 Nhận xe sớm không mất thời gian khi bạn đặt trước hôm trước, chọn giao tận nơi cho khung trước bảy giờ, và chuẩn bị giấy tờ cọc từ tối. Kiểm tra xe theo checklist ngắn nhưng đủ, lưu số hỗ trợ rồi mới khởi hành. Làm đúng các bước, buổi sáng của bạn bắt đầu đúng giờ với chiếc xe đã sẵn sàng.

@@ -54,6 +54,14 @@ Nhiều điểm nhận xe về đóng cửa sau giờ hành chính, nên nếu c
 
 Nếu bạn ở Hà Nội dài ngày rồi mới trả xe ở nơi khác, hãy rà điều khoản trả xe ngay khi tham khảo [thuê xe dài hạn theo tháng]({{ '/' | relative_url }}), vì điều khoản gói dài có thể khác gói ngày.
 
+## Chuyển khách sạn giữa chuyến, nên trả xe ở đâu?
+
+Nếu bạn chuyển từ khách sạn A sang B, hãy tính từ nơi lấy hành lý đến điểm khởi hành tiếp theo. Ví dụ, bạn đã gửi vali ở A sau khi trả phòng và tối đi tàu. Trả xe ở B có thể khiến bạn phải quay lại A lấy đồ rồi mới ra ga. Khi đó, hãy hỏi xem có thể trả ở A lúc lấy vali không.
+
+Nếu hành lý đã chuyển hết sang B và bạn còn ở thêm một đêm, hãy hỏi lễ tân B về vị trí được phép dừng xe để bàn giao. Gửi cửa hàng ghim bản đồ đúng cổng và hỏi phí nhận xe tại B trước khi đổi hẹn. Bạn có thể tham khảo [cách hẹn giao xe tại khách sạn]({{ '/giao-xe-khach-san.html' | relative_url }}) nếu tòa nhà có lối xuống hầm riêng.
+
+Bạn có thể nhắn “Em nhận xe ở A, xin đổi điểm trả sang cổng chính B lúc 17 giờ thứ Sáu. Anh chị xác nhận giúp em địa chỉ, người nhận và tổng phí sau khi đổi.” Giữ lịch cũ đến khi có xác nhận mới. Đừng tự để chìa khóa ở quầy lễ tân.
+
 ## Kết luận
 
 Trả xe khác điểm cần xác nhận danh sách điểm hợp lệ, phí chặng chuyển, khung giờ và thủ tục hoàn cọc từ xa. So phí chuyển với chi phí tự vòng về trước khi chốt, và chuẩn bị sẵn bằng chứng hiện trạng cùng biên nhận khi trả. Làm đủ các bước, phương án một chiều trở thành lựa chọn tiết kiệm thời gian thật sự thay vì nguồn phí bất ngờ.

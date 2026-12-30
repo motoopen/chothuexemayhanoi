@@ -32,6 +32,14 @@ Hãy đặt biên nhận cọc cạnh biên bản trả xe. Ghi lại ba số ri
 
 Khi số tiền chưa khớp, dùng [mẫu đề nghị kiểm tra khoản hoàn]({{ '/coc-va-hoan-coc.html' | relative_url }}) để ghi ngày trả, mã đơn và phần chênh lệch. Ví dụ “Biên bản có ghi tôi đã trả phí giao xe tại sảnh. Nhờ cửa hàng kiểm tra giúp dòng phí cùng tên trong bảng hoàn cọc.” Giữ bản gốc để đối chiếu nếu cần.
 
+## Người thân chuyển cọc hộ, ai nhận lại tiền?
+
+Hãy chốt người nhận tiền hoàn với cửa hàng trước khi chuyển cọc. Chẳng hạn, chị chuyển tiền từ tài khoản của chị, còn em đứng tên thuê và trực tiếp trả xe. Nếu chị muốn nhận lại tiền vào tài khoản ban đầu, hãy ghi rõ điều đó trong tin nhắn đặt xe để em biết cần đối chiếu với ai lúc bàn giao.
+
+Nếu hai người muốn tiền về tài khoản của em, hãy hỏi trước “Chị em là người chuyển cọc, em là người thuê. Bên mình có nhận yêu cầu hoàn cho em không? Nếu được thì chị em cần xác nhận bằng cách nào và vào lúc nào?” Chờ câu trả lời trước khi chọn tài khoản chuyển tiền. Nếu người thân còn đứng ra đặt xe, xem thêm [cách đặt xe hộ người thân]({{ '/blog/dat-thue-xe-may-ho-nguoi-than/' | relative_url }}).
+
+Khi trả xe, đối chiếu tên người nhận, số tiền và mã giao dịch. Nếu chị đang ở trên máy bay hoặc chưa thể kiểm tra tài khoản, em nên lưu xác nhận bàn giao và hẹn giờ đối chiếu lại. Chỉ gửi thông tin cần thiết qua kênh riêng của cửa hàng.
+
 ## Hỏi mức cọc theo dòng xe
 
 Mức cọc thường tỷ lệ với giá trị xe, nên dòng số phổ thông có mức thấp, xe ga và xe máy điện cao hơn tùy dòng. Lấy mức cụ thể theo dòng xe định thuê tại trang [bảng giá]({{ '/banggia.html' | relative_url }}) và hỏi thêm qua trang liên hệ. Với khách định thuê nhiều ngày, hỏi mức cọc có khác theo thời gian thuê không, vì một số nơi giữ cao hơn cho gói dài.

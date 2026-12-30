@@ -23,6 +23,7 @@
 | 16 | 2026-12-30 | 5 cẩm nang trong /blog/ • M047, M048, M049, M050, M051 | seo/moto-90-3012 | Đã kiểm tra nội dung, FAQ, đường dẫn, sitemap nguồn. Collection guides giữ nguyên schema cũ. |
 | 17 | 2026-12-30 | Lô 4 • M055, M056, M058, M059, M064 | seo/moto-95-3012 | 5 cẩm nang, giữ schema. Kiểm tra URL, độ dài, FAQ và liên kết. |
 | 18 | 2026-12-30 | Lô 4 • M073, M074, M114, M119, M120 | seo/moto-100-3012 | 5 cẩm nang, giữ schema. Kiểm tra URL, độ dài, FAQ và liên kết. |
+| 19 | 2026-12-30 | M075 → M032, M086 → M081, M091 → M004 | seo/moto-103-3012 | Bổ sung 3 tình huống trên URL cũ, giữ nguyên schema và đường dẫn. Còn 17 mục HOLD. |
 
 ## Restore
 ```bash
