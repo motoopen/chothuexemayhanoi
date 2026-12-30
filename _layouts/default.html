@@ -18,7 +18,15 @@ css_in_head: true
   <meta property="og:description" content="{% if page.description %}{{ page.description | strip_html | strip_newlines }}{% elsif page.excerpt %}{{ page.excerpt | strip_html | strip_newlines | truncate: 160 }}{% else %}{{ site.description | strip_html | strip_newlines }}{% endif %}">
   <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
   <meta property="og:url" content="{{ page.url | absolute_url }}">
-  {% if page.image %}
+  {% assign article_cover = site.data.article_covers[page.url] %}
+  {% if article_cover %}
+  <meta property="og:image" content="{{ article_cover.src | absolute_url }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="600">
+  <meta property="og:image:alt" content="{{ article_cover.alt | escape }}">
+  <meta name="twitter:image" content="{{ article_cover.src | absolute_url }}">
+  <meta name="twitter:image:alt" content="{{ article_cover.alt | escape }}">
+  {% elsif page.image %}
   <meta property="og:image" content="{{ page.image | absolute_url }}">
   {% elsif site.social_image %}
   <meta property="og:image" content="{{ site.social_image }}">
