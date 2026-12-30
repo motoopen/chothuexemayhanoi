@@ -32,6 +32,12 @@ Nếu bạn gia hạn thuê lần thứ ba trở lên trong tuần, hoặc lịc
 
 Hỏi cửa hàng giá gói ngày, gói tuần và gói tháng cho cùng dòng xe, rồi quy ra giá trên một ngày cho từng gói. Chú ý các khoản đi kèm: gói dài ngày có gồm bảo dưỡng định kỳ giữa kỳ không, có giảm giá khi trả trước không, và có phụ phí gì khi kết thúc sớm hơn dự kiến. Các khoản ngoài giá thuê thường gặp được nói rõ trong bài [thuê xe máy dài hạn Hà Nội]({{ '/blog/thue-xe-may-dai-han-ha-noi/' | relative_url }}). Hỏi trực tiếp qua trang liên hệ để có mức chính xác theo dòng xe bạn đang dùng.
 
+## Đợt làm việc kéo dài nhưng ngày về chưa chắc chắn
+
+Khi dự án dự kiến kết thúc vào ngày thứ mười hai nhưng có thể kéo tới ngày thứ mười sáu, hãy hỏi tiền thuê ở cả hai mốc. Thêm phương án 14 ngày rồi gia hạn hai ngày nếu cần. Ba con số này cho biết bạn sẽ trả thêm bao nhiêu khi lịch thay đổi sát ngày về.
+
+Khi [gửi lịch thuê hai tuần dự kiến]({{ '/thue-xe-14-ngay.html' | relative_url }}), hãy ghi ngày nhóm sẽ chốt lịch về. Nếu ngày đó muộn hơn hạn cần báo gia hạn, hỏi trước có thể trả xe hiện tại rồi nhận xe khác cho hai ngày cuối không. Tính cả thời gian và chi phí đổi xe vào phương án dự phòng.
+
 ## Điều khoản cần đọc kỹ khi ký gói dài
 
 Với gói tuần hoặc tháng, hợp đồng thường dài hơn và có thêm mục về bảo dưỡng, sự cố và trách nhiệm hư hỏng. Rà kỹ phần nào do cửa hàng lo, phần nào do bạn chịu, kể cả khi xe hỏng giữa đường hoặc cần thay lốp giữa kỳ. Chụp hiện trạng xe chi tiết khi nhận, kể cả vỏ và phụ tùng, vì hợp đồng dài ngày dễ phát sinh tranh luận hơn gói ngày. Điều khoản chung khi ký nằm ở trang [thủ tục thuê xe]({{ '/thutuc.html' | relative_url }}).

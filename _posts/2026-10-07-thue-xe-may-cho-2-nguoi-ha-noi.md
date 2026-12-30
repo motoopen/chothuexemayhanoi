@@ -28,6 +28,12 @@ Chở hai người đổi hẳn yêu cầu với xe thuê: tải, yên và cốp
 
 Tải tối đa ghi trên tem xe gồm cả thân xe và đồ, nên phần người và hành lý phải vừa phần còn lại. Hai người lớn vừa khít trên dòng ga nhỏ, thoải mái trên dòng ga lớn. Khi gọi đặt qua trang liên hệ, nói thẳng hai người đi và cân nặng tổng để nơi chọn đúng dòng. Nhóm tải đã tóm trong bài xe 50cc cho 2 người và [xe máy điện chở 2 người]({{ '/blog/xe-may-dien-cho-2-nguoi-khi-thue/' | relative_url }}) nếu bạn cân xe điện, pin tụ nhanh hơn khi chở đôi.
 
+## Người ngồi sau còn bao nhiêu chỗ trên yên?
+
+Trước tiên hãy hỏi cửa hàng xác nhận xe phù hợp cho hai người và tổng tải dự kiến. Khi thử tại chỗ có nhân viên hỗ trợ, người lái ngồi đúng tư thế thường dùng. Lúc đó mới nhìn phần yên còn lại, nhất là khi xe có thùng đồ hoặc tựa lưng chiếm một phần phía sau.
+
+Người đi cùng cần có chỗ ngồi riêng và đặt được cả hai chân lên gác chân dành cho khách. Nếu đầu gối vướng người lái hoặc phải ngồi lệch để tránh đồ, hãy thử mẫu khác. Chọn mục hai người trong [bảng gợi ý xe đi đôi]({{ '/chon-xe.html' | relative_url }}) rồi so lại trên chiếc thực tế.
+
 ## Chọn theo chiều rộng yên
 
 Yên hẹp khiến người sau trượt về trước mỗi lần phanh, mỏi cả hai. Chọn dòng yên dài phẳng, ưu tiên ga lớn và ga trung như trong bài thuê xe ga Hà Nội và [thuê xe Air Blade Hà Nội]({{ '/blog/thue-xe-air-blade-ha-noi/' | relative_url }}). Ngồi thử hai người ngay tại quầy: người sau ngồi rồi chân chống được thoải, hai người không chen khớp gối. Nếu người sau cao, yên ngắn làm tư thế gò, đổi dòng lớn hơn thay vì chịu.

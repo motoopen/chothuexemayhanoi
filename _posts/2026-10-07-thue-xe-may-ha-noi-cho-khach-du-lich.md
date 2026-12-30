@@ -28,6 +28,12 @@ Khách du lịch đến Hà Nội thường muốn tự mình chạy vòng phố
 
 Lịch trình trong phố cũ và quanh hồ: dòng xe nhỏ gọn là đủ, dễ luồn các phố đông và đổ vào chỗ để xe hẹp. Lịch trình ghé các điểm ven xa hơn như vùng đồi phía tây hoặc làng nghề các huyện: nên chọn dòng xe ga phổ thông êm hơn cho chặng dài. Nếu đi nhóm đông, đặt trước số lượng xe cùng loại qua trang liên hệ để điểm nhận chuẩn bị đủ, kể cả mũ bảo hiểm nhiều kích cỡ. Danh sách dòng xe hiện có nằm ở trang [các loại xe cho thuê]({{ '/loaixe.html' | relative_url }}), mức giá theo ngày tại trang bảng giá.
 
+## Đi cùng lịch trình nhưng có cần thuê cùng số ngày?
+
+Ví dụ, bốn người đến Hà Nội sáng thứ Sáu, hai người khác nhập đoàn vào trưa thứ Bảy. Nếu cần hai xe cho ngày đầu và thêm một xe từ ngày sau, hãy hỏi khả năng nhận làm hai đợt. So phí giao thêm một lượt với chi phí giữ chiếc thứ ba từ hôm trước.
+
+Đi một mình, bạn chỉ cần chốt xe và lịch của mình. Với đoàn, hãy [lập danh sách xe theo nhóm]({{ '/thue-xe-theo-nhom.html' | relative_url }}) kèm người nhận từng chiếc và thời điểm trả. Nếu một người về sớm, xác nhận trước xe nào trả trước và ai sẽ có mặt để đối chiếu khoản cọc của chiếc đó.
+
 ## Xe số hay xe điện cho khách lần đầu
 
 Khách chưa quen xe số của Việt Nam nên cân nhắc dòng xe ga hoặc xe máy điện, vì vận hành đơn giản và nhẹ hơn trên phố đông. Nhóm câu hỏi về xe điện, pin và sạc nằm trong bài [cho thuê xe máy điện Hà Nội]({{ '/blog/cho-thue-xe-may-dien-ha-noi/' | relative_url }}). Với khách quốc tế, hỏi trước về loại xe có dễ làm quen không, vì cấu tạo một số dòng khác với mẫu ở nước ngoài. Chạy thử vòng ngắn quanh điểm nhận trước khi nhận chính thức để chắc tay lái đã hợp với xe.

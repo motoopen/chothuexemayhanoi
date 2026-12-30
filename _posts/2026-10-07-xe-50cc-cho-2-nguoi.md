@@ -28,6 +28,12 @@ Nhiều khách hỏi xe 50cc chở được hai người không, và câu trả 
 
 Hai người lớn cộng lại là tải gần gấp đôi so với thiết kế thoải mái của dòng 50cc. Hệ quả: xe lên dốc yếu hẳn, phanh phải ăn sớm hơn, xăng tiêu nhiều hơn và máy nóng nhanh trên chặng dài. Với chặng ngắn trong phố, phẳng và tốc chậm, xe vẫn xoay xở được. Nhưng với dốc dài, đường nhanh hoặc chặng trên mười lăm cây số, tải hai người làm chuyến đi vất và tiềm rủi ro. Cân quãng và tải trước, rồi mới quyết định giữ dòng 50cc hay đổi dòng lớn hơn. Mức giá so giữa các dòng nằm ở trang [bảng giá]({{ '/banggia.html' | relative_url }}).
 
+## Ghép cặp trong đoàn có người muốn đi xe 50cc
+
+Khi chia xe cho đoàn, hãy tách riêng chiếc 50cc và hỏi cửa hàng về mẫu xe thực tế. Cần xác nhận số người được phép chở, tải trọng theo hướng dẫn của nhà sản xuất và điều kiện sử dụng của bên cho thuê. Đừng mặc định cứ có yên dài và hai mũ là có thể bố trí hai người.
+
+Trong [yêu cầu thuê xe cho cả đoàn]({{ '/thue-xe-theo-nhom.html' | relative_url }}), ghi số người dự kiến trên từng xe, hành lý và số mũ cần mượn. Nếu chưa xác nhận được giới hạn của xe 50cc, hãy hỏi thêm phương án để một người đi riêng hoặc chuyển hành lý sang phương tiện khác rồi kiểm tra lại cách phân xe.
+
 ## Kiểm tra quy định hiện hành
 
 Việc chở người trên xe hai bánh có quy định riêng về số người được phép chở theo loại xe, và nội dung này được hướng dẫn trong các văn bản về an toàn giao thông. Trước khi lên chuyến hai người, nên tra lại quy định hiện hành trên trang chính thức của lực lượng cảnh sát giao thông tại địa chỉ https://www.csgt.vn , kể cả phần hỏi đáp về chở người trên xe máy. Đọc theo văn bản mới nhất, vì quy định được sửa theo từng đợt. Đây là mười phút đáng bỏ ra so với rủi ro bị dừng kiểm tra giữa chuyến.

@@ -28,6 +28,12 @@ Motoopen có cửa hàng ngay tại Long Biên, địa chỉ {{ site.data.site.c
 
 Câu hỏi đầu tiên của mọi kế hoạch ở Long Biên là: bạn cần qua cầu vào trung tâm hay ở lại phía bắc. Nếu lịch trình mỗi ngày gồm việc qua cầu, chọn điểm nhận ở phía đầu cầu thuận với hướng đi buổi sáng, để không phải chạy ngược trong dòng xe đông giờ. Nếu lịch trình chỉ trong quận, đi chợ và công việc quanh khu, nhận gần chỗ vào khung giữa trưa là hợp lý. Với khách ở xa chân cầu, gói giao xe tận nơi đáng cân nhắc vì khoảng cách trong quận khá rộng. Khi gọi qua trang [liên hệ]({{ '/lienhe.html' | relative_url }}), nói rõ bạn ở gần phía nào của quận để nhận tư vấn chuẩn.
 
+## Đã chọn đến cửa hàng thì cần gửi gì trước khi đi?
+
+Điểm nhận của Motoopen ở 114 Nguyễn Văn Cừ, Long Biên, Hà Nội. Nếu có người đưa bạn tới, hãy gửi cho họ cùng một ghim với người trực tiếp thuê. Trước khi xuất phát, xác nhận giờ tới và mẫu xe muốn xem để tránh tình huống một người chờ tại cửa hàng còn bên giao xe lại đang tới khách sạn.
+
+Bạn có thể [mở chỉ đường tới 114 Nguyễn Văn Cừ]({{ '/chi-duong-nhan-xe.html' | relative_url }}) từ vị trí thực tế của mình. Nếu dự định trả xe tại đây rồi đi tiếp bằng taxi, dành thêm thời gian đối chiếu xe và nhận lại đồ trước khi đặt chuyến tiếp theo.
+
 ## Né khung giờ đặc thù của quận
 
 Hai khung giờ cần lưu ý: từ rất sớm đến khoảng giữa sáng, dòng xe chở hàng từ khu chợ đầu mối qua các tuyến cầu tạo mật độ cao; và cuối chiều, dòng xe từ trung tâm về phía bắc qua cầu đông. Nếu bạn định nhận xe buổi sáng sớm quanh khu vực gần chợ, hãy hỏi trước điểm nhận có thuận ra vào không, vì quanh chợ giờ này tấp nập nhất. Nếu buộc nhận cuối chiều, ưu tiên điểm nằm đường nhỏ và hỏi cửa hàng hướng ra cầu ít đông. Kinh nghiệm địa phương của cửa hàng là nguồn tin đáng tin nhất, nên hỏi thẳng khung giờ họ khuyên.

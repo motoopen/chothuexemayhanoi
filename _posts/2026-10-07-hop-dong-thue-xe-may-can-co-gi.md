@@ -28,6 +28,12 @@ Hợp đồng là căn cứ để đối chiếu khi nhận và trả xe, nên m
 
 Hợp đồng nên ghi đầy đủ họ tên, số giấy tờ và số điện thoại của người thuê, kèm thông tin bên cho thuê và người giao xe. Nếu bạn thuê cho người khác đi, tên người thực sự cầm xe cũng phải ghi vào hợp đồng, vì khi có sự cố, bên cho thuê đối chiếu theo đúng người được ghi. Khách lần đầu nên đọc thêm phần thủ tục trong bài thủ tục thuê xe máy và danh sách giấy tờ cần mang trong bài [thuê xe máy Hà Nội cần giấy tờ gì]({{ '/blog/thue-xe-may-ha-noi-can-giay-to-gi/' | relative_url }}).
 
+## Người ký thay mặt công ty có trực tiếp sử dụng xe không?
+
+Ví dụ, phòng hành chính làm thủ tục thuê hai xe cho hai kỹ thuật viên. Người ký hợp đồng, người nhận chìa khóa và người sử dụng có thể là ba người khác nhau. Hãy hỏi cửa hàng có chấp nhận cách bố trí đó không và cần ghi những ai trên hợp đồng hoặc phụ lục.
+
+Khi [chuẩn bị thuê xe cho nhân viên]({{ '/thue-xe-doanh-nghiep.html' | relative_url }}), lập một dòng cho mỗi biển số, người được sử dụng, thời gian nhận và đầu mối trả xe. Nếu giữa chuyến có đổi ca, hãy xin xác nhận trước khi chuyển xe cho đồng nghiệp và cập nhật lại dòng tương ứng. Giữ một bản để người phụ trách đối chiếu lúc thu hồi.
+
 ## Mô tả tình trạng xe khi giao
 
 Đây là mục quan trọng nhất: hợp đồng nên mô tả biển số, loại xe, màu xe, số km hiện tại, mức xăng hoặc pin khi giao, và các vết xước có sẵn nếu có. Mục này giúp bạn không bị quy vết xước cũ vào mình khi trả xe, và nếu có tranh chấp, cả hai đều đối chiếu được bằng văn bản. Khi nhận xe, bạn kiểm thêm theo checklist trong bài [checklist nhận xe 50cc]({{ '/blog/checklist-nhan-xe-50cc/' | relative_url }}) rồi mới ký.
