@@ -47,9 +47,8 @@ css_in_head: true
   <meta name="twitter:description" content="Thuê xe máy dài hạn Hà Nội: cọc nhẹ, giao nhận tận nơi. Thuê ngày/tuần/tháng.">
   <meta name="twitter:image" content="https://i.postimg.cc/brsmsj5N/IMG-5215.jpg">
 
-    <link rel="stylesheet" href="/chothuexemayhanoi/assets/css/home.css">
-  <link rel="stylesheet" href="/chothuexemayhanoi/assets/css/shared-shell.css">
-  <link rel="stylesheet" href="/chothuexemayhanoi/assets/css/apple.css">
+    {% include theme-styles.html %}
+
   {% include home/schema.html %}
   
 </head>
@@ -146,27 +145,8 @@ css_in_head: true
     </div>
   </div>
 
-  {% include footer.html %}
-
-  <div class="bottom-appbar" role="navigation" aria-label="Liên hệ nhanh">
-    <nav>
-      <a href="https://motoopen.github.io/chothuexemayhanoi/" id="bab-home"><i class="fa-solid fa-house"></i><span>Trang
-          chủ</span></a>
-      <a href="tel:0857255868"><i class="fa-solid fa-phone"></i><span>Gọi</span></a>
-      <a href="https://zalo.me/0857255868" target="_blank" rel="noopener"><i class="fa-solid fa-comment-dots"></i><span>Zalo</span></a>
-      <a href="https://maps.app.goo.gl/2icTBTxAToyvKTE78" target="_blank" rel="noopener"><i class="fa-solid fa-location-dot"></i><span>Bản đồ</span></a>
-    </nav>
-  </div>
-
-  <script src="/chothuexemayhanoi/assets/js/home-ui.js"></script>
-
-  <script src="/chothuexemayhanoi/assets/js/bottom-appbar.js"></script>
-
-  <script src="/chothuexemayhanoi/assets/js/hero-pricing.js"></script>
-
-  <script src="/chothuexemayhanoi/assets/js/contact-links.js"></script>
+  {% include theme-footer.html rental=true %}
 
   <script src="/chothuexemayhanoi/assets/js/pwa.js"></script>
-    <script defer src="{{ '/motoai_v39_modelfirst_nomarkdown_nolink.js' | relative_url }}"></script>
 </body>
 </html>

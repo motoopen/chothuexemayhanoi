@@ -447,8 +447,8 @@ body #drawer {padding-top:calc(16px + env(safe-area-inset-top))}
 body #drawer .drawer-header img {width:38px; height:38px}
 #lb-close {border:none; background:transparent; color:inherit; margin-left:auto; min-height:44px; min-width:44px; padding:0; font-size:1.8rem}
 body #mta-header {background:#262521}
-body #mta-root {--m-blue:var(--lb-red)}
-body #mta-root #mta-card {border-radius:9px}
+body :is(#mta-root,#lb-chat-entry) {--m-blue:var(--lb-red)}
+body :is(#mta-root,#lb-chat-entry) #mta-card {border-radius:9px}
 body #mta-card .bar .actions {align-items:center}
 body .bottom-appbar {
   border:0; border-top:1px solid var(--hairline); background:var(--surface)!important;
@@ -460,8 +460,8 @@ body .bottom-appbar a i {font-size:1.06rem}
 body .bottom-appbar a[href^="tel:"] {color:var(--accent)}
 body .bottom-appbar a.active {color:var(--text)}
 body .bottom-appbar a:focus-visible {outline-offset:-4px}
-body #mta-root #mta-bubble {width:46px; height:46px; background:#262522; box-shadow:0 2px 12px #0002; font-size:0}
-body #mta-root #mta-bubble::before {content:""; width:21px; height:21px; background:center / contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' fill='none' stroke='white' stroke-width='1.8' stroke-linejoin='round'%3E%3Cpath d='M21 11a9 9 0 0 1-12 8.5L3 21l1.5-5A9 9 0 1 1 21 11Z'/%3E%3Cpath d='M8 11h1m2 0h1m2 0h1'/%3E%3C/svg%3E")}
+body :is(#mta-root,#lb-chat-entry) :is(#mta-bubble,#lb-chat-action) {width:46px; height:46px; background:#262522; box-shadow:0 2px 12px #0002; font-size:0}
+body :is(#mta-root,#lb-chat-entry) :is(#mta-bubble,#lb-chat-action)::before {content:""; width:21px; height:21px; background:center / contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' fill='none' stroke='white' stroke-width='1.8' stroke-linejoin='round'%3E%3Cpath d='M21 11a9 9 0 0 1-12 8.5L3 21l1.5-5A9 9 0 1 1 21 11Z'/%3E%3Cpath d='M8 11h1m2 0h1m2 0h1'/%3E%3C/svg%3E")}
 body.long-bien #miniApp {display:none!important}
 body.long-bien #main.container {margin:0; padding:var(--lb-height) 0 0!important; max-width:none; width:100%}
 .lb-cover {
@@ -587,13 +587,13 @@ a.lb-more {color:inherit}
 }
 @media (max-width:780px) {
   html {scroll-padding-bottom:calc(78px + env(safe-area-inset-bottom))}
-  body:has(#mta-bubble) .bottom-appbar nav {padding-right:20%}
-  body:has(.bottom-appbar) #mta-root {right:0; width:20%; bottom:env(safe-area-inset-bottom,0px)!important; z-index:1510}
-  body:has(.bottom-appbar) #mta-root #mta-bubble {width:100%; height:58px; border-radius:0; box-shadow:none; background:none; color:var(--text); flex-direction:column; gap:3px}
-  body:has(.bottom-appbar) #mta-root #mta-bubble::before {width:18px; height:18px; filter:brightness(.1)}
-  body.dark:has(.bottom-appbar) #mta-root #mta-bubble::before {filter:none}
-  body:has(.bottom-appbar) #mta-root #mta-bubble::after {content:"Chat"; font-size:.78rem; font-weight:600}
-  body:has(.bottom-appbar) #mta-root:has(#mta-card.open) {z-index:3000}
+  body:has(:is(#mta-bubble,#lb-chat-action)) .bottom-appbar nav {padding-right:20%}
+  body:has(.bottom-appbar) :is(#mta-root,#lb-chat-entry) {right:0; width:20%; bottom:env(safe-area-inset-bottom,0px)!important; z-index:1510}
+  body:has(.bottom-appbar) :is(#mta-root,#lb-chat-entry) :is(#mta-bubble,#lb-chat-action) {width:100%; height:58px; border-radius:0; box-shadow:none; background:none; color:var(--text); flex-direction:column; gap:3px}
+  body:has(.bottom-appbar) :is(#mta-root,#lb-chat-entry) :is(#mta-bubble,#lb-chat-action)::before {width:18px; height:18px; filter:brightness(.1)}
+  body.dark:has(.bottom-appbar) :is(#mta-root,#lb-chat-entry) :is(#mta-bubble,#lb-chat-action)::before {filter:none}
+  body:has(.bottom-appbar) :is(#mta-root,#lb-chat-entry) :is(#mta-bubble,#lb-chat-action)::after {content:"Chat"; font-size:.78rem; font-weight:600}
+  body:has(.bottom-appbar) :is(#mta-root,#lb-chat-entry):has(#mta-card.open) {z-index:3000}
   body .bottom-appbar nav a {font-size:.75rem}
   body .bottom-appbar nav a.active {background:none}
 }
@@ -837,8 +837,69 @@ body footer.premium.app-footer :focus-visible {outline-color:var(--footer-accent
   html, body, body *,body *::before,body *::after {scroll-behavior:auto!important; transition:none!important; animation:none!important}
 }
 @media print {
-  .lb-progress,.lb-switch,.lb-actions,.lb-fares,.lb-toc,#mta-root {display:none!important}
+  .lb-progress,.lb-switch,.lb-actions,.lb-fares,.lb-toc,:is(#mta-root,#lb-chat-entry) {display:none!important}
   .lb-photo {display:none}
   .lb-cover {min-height:0; padding:0}
   #lb-fleet {grid-auto-flow:row; grid-template-columns:repeat(3,minmax(0,1fr)); overflow:visible}
+}
+
+/* Same Long Biên theme on the legacy service templates and the blog layout. */
+#lb-chat-entry {position:fixed; right:16px; bottom:calc(16px + env(safe-area-inset-bottom)); z-index:1510}
+#lb-chat-action {display:flex; align-items:center; justify-content:center; border:none; border-radius:50%; padding:0}
+#lb-chat-action[aria-busy=true] {cursor:progress; opacity:.65}
+#lb-chat-entry [role=status]:not(:empty) {position:absolute; bottom:100%; right:8px; padding:12px; width:min(280px,85vw); background:var(--text); color:var(--bg); border-radius:5px; font-size:.94rem}
+body #mta-root {z-index:1510}
+body #mta-root:has(#mta-card.open) {z-index:3000}
+body.lb-page #main {width:100%; max-width:none; margin:0; padding:var(--lb-height) 0 0!important}
+body.lb-page .breadcrumb-nav {padding:16px 20px 0; max-width:var(--maxw); margin:0 auto; line-height:1.6; font-size:.94rem; color:var(--muted)}
+.lb-page .breadcrumb-nav a,.lb-page :is(.mapp-text,.mapp-list) a:not(.mapp-btn),.lb-service-intro a {color:var(--accent); text-decoration:underline; text-underline-offset:3px}
+.lb-page .lb-page-title {font-size:clamp(2.3rem,4.1vw,5.4rem); line-height:1.1; font-weight:740; letter-spacing:-.046em; color:inherit; margin:.48em 0 0; max-width:10em; text-wrap:balance}
+.lb-page .lb-cover {background:#f4e9d8}
+.lb-page .lb-photo::after {background:linear-gradient(90deg,#fbf3e8c9 0%,#fbf3e898 35%,transparent 50%)}
+.lb-page .lb-service-intro {display:grid; grid-template-columns:minmax(0,1.6fr) minmax(0,1fr); gap:5vw; padding:26px var(--lb-gutter); border-bottom:1px solid var(--hairline)}
+.lb-service-intro p {margin:0; line-height:1.6; color:var(--muted)}
+.lb-service-intro summary {min-height:44px; padding:10px 0; font-weight:650}
+.lb-service-intro nav {display:flex; flex-wrap:wrap; gap:16px}
+.lb-service-intro a {display:inline-flex; align-items:center; min-height:44px}
+.lb-page #main > :is(.mapp-wrap,.page-guides,.mapp-card,.rental-guide) {max-width:var(--maxw); width:calc(100% - 2 * var(--lb-gutter)); margin:32px auto; padding-inline:0}
+.lb-page #main > :is(.page-guides,.mapp-card) {padding:clamp(18px,3vw,34px)}
+.lb-page #main .mapp-card {backdrop-filter:none; box-shadow:none!important; padding:clamp(18px,3.5vw,42px); background:var(--surface)}
+.lb-page #main .mapp-h2 {font-size:clamp(1.42rem,2.2vw,2rem); letter-spacing:-.032em; line-height:1.2; color:var(--text)}
+.lb-page #main :is(.mapp-text,.mapp-list,.mapp-qa div) {line-height:1.7}
+.lb-page #main .mapp-qa div {padding-top:.6rem; color:var(--muted)}
+.lb-page .mapp-qa {border:0; border-top:1px solid var(--hairline); border-radius:0; box-shadow:none!important; padding:12px 0; background:none}
+.lb-page #main .mapp-qa summary {padding-block:.5rem; line-height:1.5; font-weight:650}
+.lb-page #main .mapp-table-wrap {background:var(--bg); max-width:100%}
+.lb-page .mapp-table thead th {background:#252521!important; color:white!important}
+.lb-page .mapp-table th:first-child {position:sticky; left:0; background:var(--surface-2); text-align:left}
+.lb-page #main a.mapp-btn {max-width:100%; white-space:normal; text-align:center}
+.lb-reading-page #main h1,body .post-hero-title {font-size:clamp(2rem,3.7vw,3.65rem)!important; line-height:1.13; letter-spacing:-.045em; text-wrap:balance}
+.lb-reading-page .mapp-head .mapp-logo {display:none}
+.lb-reading-page #main h1::before,body .post-hero-title::before,.blog-heading h1::before,.taxonomy-heading h1::before {
+  content:""; display:block; width:24px; height:16px; margin:0 0 18px 4px; transform:skew(-29deg);
+  background:linear-gradient(90deg,var(--accent) 0 24%,transparent 24% 37%,var(--accent) 37% 61%,transparent 61% 74%,var(--accent) 74%);
+}
+.lb-page .contact-grid {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:32px}
+.contact-form .form-group {margin-bottom:16px}
+.contact-form label {display:block; font-weight:600; margin-bottom:6px}
+.contact-form .form-control {display:block; width:100%; max-width:100%; padding:12px; border:1px solid var(--muted); background:var(--bg); color:var(--text); font-size:1rem; border-radius:5px}
+.contact-form .btn-submit {display:inline-flex; gap:10px; align-items:center; background:var(--lb-red); border:0; border-radius:5px; padding:12px 18px; min-height:46px; color:white; font-weight:600}
+.contact-form .form-status {font-size:.94rem; line-height:1.55}
+.contact-form .form-status.is-error {color:var(--accent); font-weight:650}
+.contact-info-list {list-style:none; padding:0; margin:0}
+.contact-info-list li {display:flex; gap:14px; margin-bottom:18px; line-height:1.55; overflow-wrap:anywhere}
+.contact-info-list i {width:22px; flex:none; color:var(--accent); margin-top:4px; text-align:center}
+.contact-info-list a {text-decoration:underline; text-underline-offset:3px}
+.map-responsive {aspect-ratio:16/9; border-radius:6px; overflow:hidden; border:1px solid var(--hairline)}
+.map-responsive iframe {display:block; width:100%; height:100%; border:0}
+@media(max-width:800px) {
+  .lb-page .lb-page-title {font-size:clamp(1.91rem,8vw,3.55rem); max-width:100%}
+  .lb-page .lb-cover {background:var(--bg)}
+  .lb-page .lb-service-intro {grid-template-columns:1fr; gap:9px; padding-block:20px}
+  .lb-page .contact-grid {grid-template-columns:minmax(0,1fr); gap:20px}
+  .lb-page #main > :is(.mapp-wrap,.page-guides,.mapp-card,.rental-guide) {width:100%; margin:18px auto 24px}
+  .lb-page #main .mapp-card {border:0!important; border-radius:0!important; padding:24px var(--lb-gutter)}
+  .lb-page #main .mapp-head {align-items:flex-start; gap:12px}
+  .lb-page .mapp-head .mapp-logo {max-width:40px; height:auto}
+  .lb-page .mapp-actions {flex-wrap:wrap}
 }

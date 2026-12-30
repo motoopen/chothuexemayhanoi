@@ -35,18 +35,13 @@ css_in_head: true
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#000000">
   <link rel="preload" href="{{ '/assets/vendor/fontawesome/fa-solid-900-subset.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
   <link id="fa-css" rel="stylesheet" href="{{ '/assets/vendor/fontawesome/icons.css' | relative_url }}">
-  <link rel="stylesheet" href="{{ '/assets/css/home.css' | relative_url }}">
-  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
-  <link rel="stylesheet" href="{{ '/assets/css/shared-shell.css' | relative_url }}">
-  <link rel="stylesheet" href="{{ '/assets/css/apple.css' | relative_url }}">
+  {% include theme-styles.html %}
 </head>
 <body class="{{ page.body_class | default: '' }}">
   {% include header.html %}
 
   {{ content }}
 
-  {% include footer.html %}
-  {% include bottom-appbar.html %}
-  <script defer src="{{ '/assets/js/site.js' | relative_url }}"></script>
+  {% include theme-footer.html %}
 </body>
 </html>

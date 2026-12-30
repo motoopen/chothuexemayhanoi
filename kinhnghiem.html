@@ -31,7 +31,6 @@ css_in_head: true
   <link rel="preload" href="/chothuexemayhanoi/assets/vendor/fontawesome/fa-solid-900-subset.woff2" as="font" type="font/woff2" crossorigin>
   <link id="fa-css" rel="stylesheet" href="/chothuexemayhanoi/assets/vendor/fontawesome/icons.css">
 
-
   <meta property="og:locale" content="vi_VN">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Motoopen">
@@ -51,7 +50,6 @@ css_in_head: true
   <!-- ================== KẾT THÚC THAY ĐỔI META TWITTER ================== -->
   <meta name="twitter:image" content="https://i.postimg.cc/brsmsj5N/IMG-5215.jpg">
 
-  
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -138,15 +136,14 @@ css_in_head: true
 }
 </script>
   
-  <link rel="stylesheet" href="/chothuexemayhanoi/assets/css/pages/kinhnghiem.css">
-  <link rel="stylesheet" href="/chothuexemayhanoi/assets/css/shared-shell.css">
-  <link rel="stylesheet" href="/chothuexemayhanoi/assets/css/apple.css">
+  {% include theme-styles.html %}
+
 </head>
 
-<body>
+<body class="lb-page lb-reading-page">
   {% include header.html %}
 
-  <button class="toc-fab" id="tocFab" type="button" title="Mục lục (H2)" aria-label="Mở mục lục" aria-controls="tocDrawer">≡</button>
+  <button class="toc-fab" id="tocFab" data-toc="tips" type="button" title="Mục lục (H2)" aria-label="Mở mục lục" aria-controls="tocDrawer" aria-expanded="false">≡</button>
   <nav class="toc-drawer" id="tocDrawer" aria-label="Mục lục (H2)">
     <h4>📚 Mục lục</h4>
     <div id="tocList"></div>
@@ -282,27 +279,8 @@ css_in_head: true
     </div>
   </div>
 
-  {% include footer.html %}
-
-  <div class="bottom-appbar" role="navigation" aria-label="Bottom app bar">
-    <nav>
-      <a href="https://motoopen.github.io/chothuexemayhanoi/" id="bab-home"><i class="fa-solid fa-house"></i><span>Trang
-          chủ</span></a>
-      <a href="tel:0857255868"><i class="fa-solid fa-phone"></i><span>Gọi</span></a>
-      <a href="https://zalo.me/0857255868" target="_blank" rel="noopener"><i class="fa-solid fa-comment-dots"></i><span>Zalo</span></a>
-      <a href="https://maps.app.goo.gl/2icTBTxAToyvKTE78" target="_blank" rel="noopener"><i class="fa-solid fa-location-dot"></i><span>Bản đồ</span></a>
-    </nav>
-  </div>
-
-  <script src="/chothuexemayhanoi/assets/js/ux-polish.js"></script>
-
-  <script src="/chothuexemayhanoi/assets/js/pages/kinhnghiem-page-ui.js"></script>
-
-
-
-  <script src="/chothuexemayhanoi/assets/js/pages/banggia-contact-links.js"></script>
+  {% include theme-footer.html rental=true %}
 
   <script src="/chothuexemayhanoi/assets/js/pwa.js"></script>
-<script defer src="https://motoopen.github.io/chothuexemayhanoi/motoai_v39_modelfirst_nomarkdown_nolink.js"></script>
 </body>
 </html>

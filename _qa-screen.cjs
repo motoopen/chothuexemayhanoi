@@ -54,8 +54,34 @@ const site=fs.readdirSync('_site',{recursive:true}).filter(x=>x.endsWith('.html'
       const name=p.replaceAll('/','_').replace('.html','');
       await inspect(name);
       await snap(name);
-      const state=await page.evaluate(()=>[document.querySelectorAll('.footer-rental-grid a').length,document.querySelectorAll('#mta-bubble').length,document.querySelectorAll('.bottom-appbar a').length,document.querySelectorAll('#tocList a').length,getComputedStyle(document.body).getPropertyValue('--lb-red')]);
+      const state=await page.evaluate(()=>[document.querySelectorAll('.footer-rental-grid a').length,document.querySelectorAll('#lb-chat-action, #mta-bubble').length,document.querySelectorAll('.bottom-appbar a').length,document.querySelectorAll('#tocList a').length,getComputedStyle(document.body).getPropertyValue('--lb-red')]);
       check('ui-'+name,state);
+      if(await page.locator('.lb-picker').count()){
+        await page.locator('[data-plan=week]').click({timeout:2200});
+        check('choice-'+name,await page.locator('#hminiPrice').textContent());
+        await page.evaluate(()=>scrollTo(0,0));
+      }
+      if(['index','dichvu','blog_xe-ga-hay-xe-so_index','dat-xe','faq','banggia','lienhe','kinhnghiem','dieukhoansudung','blog_index','404'].includes(name))await axe(name);
+      if(['index','dichvu','blog_xe-ga-hay-xe-so_index','dat-xe'].includes(name)) {
+        await page.locator('#lb-chat-action').click({timeout:2300});
+        await wait(450);
+        check('chat-'+name,await page.evaluate(()=>[document.querySelector('#mta-card')?.className,document.querySelectorAll('#lb-chat-action,#mta-bubble').length]));
+        await page.keyboard.press('Escape');
+        await page.locator('#hamburger').click({timeout:2500});
+        check('open-'+name,await page.locator('#drawer').getAttribute('aria-hidden'));
+        await page.keyboard.press('Escape');
+        await page.locator('#toggle-dark-mobile').click({timeout:2500});await wait(320);
+        check('dark-'+name,await page.evaluate(()=>document.body.classList.contains('dark')));
+        await page.locator('#toggle-dark-mobile').click({timeout:2500});
+      }
+    }
+    for(const w of [320,768,1024,1366]){
+      await viewport(w,890);
+      for(const path of ['dichvu.html','banggia.html','gioithieu.html','lienhe.html','blog/index.html','dat-xe.html','index.html']){
+        await page.goto(url+path,{waitUntil:'domcontentloaded'});await wait(110);
+        await inspect(w+'-'+path);
+        if(['dichvu.html','banggia.html','index.html'].includes(path))await snap(w+'-'+path.split('.')[0]);
+      }
     }
   }catch(e){check('error',e.message)}
   fs.writeFileSync('screens/results.json',JSON.stringify(report));
