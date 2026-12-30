@@ -26,6 +26,12 @@ Trễ giờ trả xe là cách nhanh nhất để hóa đơn thuê tăng ngoài 
 
 Mỗi cửa hàng có cách tính khác: một số cho vài phút đến nửa giờ ân hạn, số khác tính phụ phí từ phút trễ đầu tiên, và có nơi trễ quá ngưỡng nào đó thì tính trọn thêm một ngày. Hỏi rõ cả ba mức này ngay lúc ký hợp đồng, đừng chờ tới lúc gần trễ mới hỏi. Ghi lại khung trả đã chốt và các mức phụ phí vào điện thoại để đối chiếu nhanh. Điều khoản khung giờ nằm ở trang thủ tục thuê xe, mức giá các gói nằm ở trang [bảng giá]({{ '/banggia.html' | relative_url }}).
 
+## Đã báo trễ, giờ trả nào đang được áp dụng?
+
+Bạn hẹn trả lúc 17 giờ. Lúc 16 giờ 20 bạn nhắn xin lùi đến 18 giờ và thấy tin đã được đọc. Hãy kiểm tra xem người nhận xe có xác nhận chờ tới 18 giờ tại đúng điểm cũ và có nói rõ chi phí cho giờ phát sinh hay chưa.
+
+Nếu mới nhận được câu “để mình kiểm tra”, hãy gọi lại khi đã dừng ở nơi phù hợp. Bạn có thể [soạn yêu cầu đổi giờ trả]({{ '/doi-lich-huy-xe.html' | relative_url }}) và đề nghị trả lời ngay trong cuộc trò chuyện cũ để giữ đủ diễn biến. Nếu cửa hàng chỉ có thể đợi đến 17 giờ 30, hãy thỏa thuận phương án khả thi trước khi thay đổi kế hoạch.
+
 ## Chốt khung dư thời gian từ đầu
 
 Nguyên nhân gốc của trả trễ là đặt khung sát nút. Khi ký, hãy chốt khung trả dư thêm nửa tiếng tới một tiếng so với kế hoạch dự kiến, kể cả khi bạn tự tin đúng giờ. Phần dư này thường không đổi giá thuê, nhưng cứu bạn khỏi phụ phí trễ khi có vướng nhỏ cuối lịch như kẹt xe hoặc tìm chỗ gửi xe. Với khách hay trễ, kinh nghiệm chuẩn bị khung giao nhận nằm trong bài [thuê xe máy Hà Nội giao tận nơi]({{ '/blog/thue-xe-may-ha-noi-giao-tan-noi/' | relative_url }}).

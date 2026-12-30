@@ -28,6 +28,12 @@ Khi thuê xe máy, giấy tờ tùy thân bạn dùng để thuê phụ vào vi�
 
 Với khách Việt Nam, thẻ căn cước công dân là giấy tờ chuẩn nhất: bên cho thuê ghi lại số, chụp ảnh hoặc giữ bản photo để đối chiếu khi trả xe. Hộ chiếu Việt Nam cũng dùng được khi bạn không mang theo căn cước, ví dụ khi đi công tác xa mới mất ví. Một số nơi còn nhận giấy phép lái xe làm giấy tờ kèm theo, nhưng nên hỏi trước qua trang [liên hệ]({{ '/lienhe.html' | relative_url }}) để biết họ nhận loại nào.
 
+## Kiểm tra biên nhận nếu có giấy tờ đi kèm
+
+Khi làm thủ tục, hãy hỏi giấy tờ nào cần xuất trình để đối chiếu và giấy tờ nào được đề nghị để lại. Nếu chỉ xuất trình rồi nhận lại ngay, kiểm tra xem trên hợp đồng có đánh dấu nhầm vào mục đang giữ giấy tờ hay không. Nhờ sửa dòng đó trước khi ký.
+
+Nếu có bàn giao giấy tờ, hãy đối chiếu tên người giao, loại giấy, người nhận và cách nhận lại trên biên nhận. Khi [kiểm tra các khoản và giấy tờ cần hoàn trả]({{ '/coc-va-hoan-coc.html' | relative_url }}), đánh dấu từng mục ngay tại chỗ. Nếu còn phải dùng hộ chiếu để nhận phòng, hãy hỏi phương án khác trước khi đặt xe.
+
 ## Khách nước ngoài dùng hộ chiếu
 
 Khách nước ngoài nên dùng hộ chiếu gốc kèm thị thực hoặc tờ khai nhập cảnh còn hiệu lực, vì bên cho thuê cần thông tin đầy đủ để xác minh. Hộ chiếu không có cũng nên photo sẵn trang thông tin để trình nhanh, nhưng bản gốc vẫn cần khi ký hợp đồng. Danh sách giấy tờ cho khách nước ngoài nằm trong bài [thuê xe máy Hà Nội cho người nước ngoài]({{ '/blog/thue-xe-may-ha-noi-cho-nguoi-nuoc-ngoai/' | relative_url }}), và phần thủ tục chung nằm trong bài thủ tục thuê xe máy.

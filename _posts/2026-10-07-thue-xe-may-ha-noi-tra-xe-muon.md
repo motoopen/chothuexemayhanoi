@@ -30,6 +30,12 @@ Kế hoạch kéo dài hơn dự kiến là chuyện thường gặp, và lúc �
 
 Ngay lúc ký, hỏi rõ ba điểm về thời gian: giờ đóng cửa điểm nhận ngày thường và cuối tuần, mức phụ phí tính theo giờ khi trả trễ, và ngưỡng nào thì bị tính thêm trọn một ngày. Một số nơi cho vài giờ ân hạn, số khác tính từng giờ bắt đầu từ phút trễ đầu tiên. Biết trước các mức này giúp bạn chủ động kéo lịch hoặc thương lượng gia hạn thay vì bị tính giá bị động. Điều khoản chung nằm ở trang [thủ tục thuê xe]({{ '/thutuc.html' | relative_url }}), mức giá ngày nằm ở trang bảng giá.
 
+## Báo cho ai khi sắp quá giờ trả xe?
+
+Nếu nhận ở khách sạn, người từng giao xe cho bạn chưa chắc là người đến lấy lại. Hãy dùng đầu mối ghi trên phiếu thuê để báo thay đổi. Với Motoopen, bạn có thể gọi 0857 255 868 trong giờ hoạt động từ 9 giờ đến 21 giờ. Nếu dự kiến về sau giờ đóng cửa, hãy liên hệ từ sớm để hỏi phương án bàn giao.
+
+Dùng [mẫu tin nhắn báo giờ về mới]({{ '/doi-lich-huy-xe.html' | relative_url }}) để gửi kèm biển số, giờ hẹn cũ, thời điểm sớm nhất có thể tới và vị trí trả xe. Nhờ xác nhận ai sẽ nhận lại chìa khóa. Chỉ gửi xe ở bãi hoặc nhờ lễ tân giữ hộ khi đã thống nhất cách bàn giao với cửa hàng.
+
 ## Báo sớm thay vì báo muộn
 
 Khi thấy lịch có nguy cơ trễ, gọi ngay cho cửa hàng thay vì chờ tới sát giờ trả. Báo sớm giúp bạn hai chuyện: giữ được chiếc xe đang định xếp lịch cho khách sau, và thương lượng giá gia hạn theo mức rẻ hơn thay vì phụ phí trễ tính sau. Lưu số hotline từ lúc nhận xe để không lo tìm cách liên hệ lúc vội. Với khách hay trễ vì tính chất công việc, nên hỏi trước chính sách gia hạn linh hoạt cho các lần sau.
