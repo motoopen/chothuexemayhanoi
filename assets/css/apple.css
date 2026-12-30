@@ -506,7 +506,7 @@ a.lb-more {color:inherit}
 }
 .lb-caption {color:#cbc7be; font-size:.67rem; letter-spacing:.13em; margin-bottom:10px}
 .lb-picker {display:flex; gap:3px; max-width:310px; padding:3px; border:1px solid #ffffff40; border-radius:6px}
-.lb-picker button {flex:1; border:0; min-height:44px; background:none; color:inherit; font-weight:600; font-size:.94rem; border-radius:4px; transition:color .2s,background .2s}
+.lb-picker button {flex:1; border:0; min-height:44px; background:none; color:inherit; font-weight:600; font-size:.94rem; border-radius:4px; transition:none}
 .lb-picker [aria-pressed=true] {color:#22211e; background:#faf6ee}
 .lb-fares :focus-visible {outline-color:#ffac90}
 .lb-quote, .lb-location {min-width:0; border-left:1px solid #ffffff38; padding-left:3vw}
