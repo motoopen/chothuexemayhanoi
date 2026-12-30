@@ -904,3 +904,14 @@ body.lb-page .breadcrumb-nav {padding:16px 20px 0; max-width:var(--maxw); margin
   .lb-page .mapp-head .mapp-logo {max-width:40px; height:auto}
   .lb-page .mapp-actions {flex-wrap:wrap}
 }
+
+/* Defer rendering below the home page fold. Remember measured sizes on scroll. */
+@media screen {
+  .long-bien #faq,
+  .long-bien .sx-rev,
+  .long-bien .mapp-steps,
+  .long-bien footer.app-footer {
+    content-visibility: auto;
+    contain-intrinsic-block-size: auto 600px;
+  }
+}

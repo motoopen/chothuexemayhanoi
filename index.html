@@ -17,8 +17,8 @@ css_in_head: true
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1C1C1E">
 
-  <link rel="preload" as="image" media="(max-width: 559px)" fetchpriority="high"
-        imagesrcset="{% include mobile-cover-srcset.html %}" imagesizes="100vw">
+  <link rel="preload" as="image" type="image/avif" media="(max-width: 559px)" fetchpriority="high"
+        imagesrcset="{% include mobile-cover-srcset.html format='avif' %}" imagesizes="100vw">
   <link rel="manifest" href="/chothuexemayhanoi/manifest.json">
 
   <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
@@ -58,6 +58,8 @@ css_in_head: true
 <body class="long-bien">
   {% include header.html %}
 
+  {% comment %}Remove repeated indentation in the main content only. Exclude the head and JSON-LD from whitespace changes.{% endcomment %}
+  {% capture home_main %}
   <main id="main" class="container" role="main">
     {% include home/hero.html %}
     <section id="mapp" class="mapp-wrap" aria-label="Thuê xe máy tháng Hà Nội">
@@ -135,6 +137,8 @@ css_in_head: true
     </section>
     {% include page-guides.html key="home" %}
   </main>
+  {% endcapture %}
+  {{ home_main | replace: '        ', ' ' | replace: '    ', ' ' | replace: '  ', ' ' | replace: '  ', ' ' | replace: '  ', ' ' }}
 
   <div id="miniApp" style="position:fixed; right: max(16px, env(safe-area-inset-right)); bottom:92px; z-index:var(--z-fab);">
     <button id="miniAppToggle" type="button" class="contact-fab" title="Liên hệ nhanh" aria-label="Mở liên hệ nhanh" aria-controls="miniAppSheet" aria-expanded="false"><i class="fa-solid fa-phone"></i></button>
@@ -149,6 +153,6 @@ css_in_head: true
 
   {% include theme-footer.html rental=true %}
 
-  <script src="/chothuexemayhanoi/assets/js/pwa.js"></script>
+  <script defer src="/chothuexemayhanoi/assets/js/pwa.js"></script>
 </body>
 </html>

@@ -1,1 +1,5 @@
-{{ '/assets/images/brand/long-bien-560.webp' | relative_url }} 560w, {{ '/assets/images/brand/long-bien-768.webp' | relative_url }} 768w, {{ '/assets/images/brand/long-bien-900.webp' | relative_url }} 900w
+{%- assign widths = '560,768,900' | split: ',' -%}
+{%- assign extension = include.format | default: 'webp' -%}
+{%- for width in widths -%}
+  {{ '/assets/images/brand/long-bien-' | append: width | append: '.' | append: extension | relative_url }} {{ width }}w{% unless forloop.last %}, {% endunless %}
+{%- endfor -%}
