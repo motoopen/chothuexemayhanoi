@@ -32,7 +32,7 @@ Kim xăng là điểm cãi nhau nhỏ nhất nhưng phổ biến nhất lúc nh�
 
 ## Ghi mức xăng thế nào khi đồng hồ nằm giữa hai vạch?
 
-Nếu kim nằm giữa vạch một phần tư và một nửa, ghi đúng khoảng nhìn thấy thay vì làm tròn lên. Với màn hình điện tử, ghi số vạch sáng trên tổng số vạch, chẳng hạn “3 trên 6, ảnh đồng hồ 09 giờ 12”. Không tự quy đổi vạch sang lít nếu chưa có căn cứ cho chiếc xe đó.
+Nếu kim nằm giữa vạch một phần tư và một nửa, ghi đúng khoảng nhìn thấy vào [phiếu giao nhận]({{ '/bien-ban-giao-nhan.html' | relative_url }}) thay vì làm tròn lên. Với màn hình điện tử, ghi số vạch sáng trên tổng số vạch, chẳng hạn “3 trên 6, ảnh đồng hồ 09 giờ 12”. Không tự quy đổi vạch sang lít nếu chưa có căn cứ cho chiếc xe đó.
 
 Trên phiếu giao nhận, tách dòng quan sát lúc lấy xe khỏi thỏa thuận khi trả. Nếu hai bên đồng ý trả cùng mức hiển thị, ghi rõ cách đối chiếu đó. Lúc trả, ghi kết quả vào cột bên cạnh để giữ nguyên số liệu ban đầu.
 
@@ -54,7 +54,7 @@ Xe số đời cũ bình nhỏ và kim khó đọc, nên dùng công tơ mét đ
 
 ## Cạn giữa chặng và trả xe
 
-Cạn giữa đường thì dùng bản đồ tìm trạm gần nhất, không chạy tới hết bình vì hao bơm và chết máy giữa dòng. Trả xe đúng quy ước đã chốt, và nếu có lệch, chốt bù bằng tiền mặt với biên nhận, nguyên tắc tất toán đã nêu trong bài tiền cọc thuê xe máy Hà Nội, còn trễ giờ thì khung tính trong bài [phí trả xe muộn thuê xe máy]({{ '/blog/phi-tra-xe-muon-thue-xe-may/' | relative_url }}).
+Cạn giữa đường thì dùng bản đồ tìm trạm gần nhất, không chạy tới hết bình vì hao bơm và chết máy giữa dòng. Trả xe đúng quy ước đã chốt, và nếu có lệch, chốt bù bằng tiền mặt với biên nhận, nguyên tắc tất toán đã nêu trong bài tiền cọc thuê xe máy Hà Nội, còn trễ giờ thì khung tính trong bài phí trả xe muộn thuê xe máy.
 
 Trường hợp nơi thuê tính gói nhiên liệu trả về rỗng, hãy tính sẵn trạm xăng gần điểm trả trong bản đồ, vì chạy lòng vòng tìm trạm lúc trả làm bạn dễ trễ giờ hẹn, và khung phụ phí trễ đã trình bày trong bài phí trả xe muộn thuê xe máy, còn các khoản phí giao nhận tính thêm nằm trong bài [phí giao xe thuê xe máy Hà Nội]({{ '/blog/phi-giao-xe-thue-xe-may-ha-noi/' | relative_url }}). Với xe điện, nguyên tắc nhiên liệu là phần trăm pin, và nên sạc về đúng mức đã chốt trong hợp đồng thay vì cố về đầy, vì sạc lâu ở điểm trả cũng làm bạn trễ giờ hẹn.
 

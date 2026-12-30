@@ -56,6 +56,8 @@ Một thói quen nhỏ phòng tránh nữa: dùng móc chìa loại có dây cu�
 
 Ngay lúc ký hợp đồng, bạn có thể hỏi cách xử lý khi mất chìa cùng các mục khác trên [trang thủ tục thuê xe]({{ '/thutuc.html' | relative_url }}), để khi có sự cố đã biết trước cần gọi ai.
 
+Khi nhận xe, hãy hỏi người giao [cách dùng loại khóa trên chiếc xe đó]({{ '/blog/chon-xe-thue-khoa-smartkey-hay-khoa-co/' | relative_url }}) và ghi lại số chìa hoặc điều khiển được bàn giao.
+
 ## Kết luận
 
 Mất chìa thì lục kỹ, báo ngay nơi thuê, và đợi phương án của họ trước khi đục hay kéo xe. Lưu bằng chứng các khoản phát sinh, và rèn thói quen cất chìa một chỗ để khỏi lặp lại.

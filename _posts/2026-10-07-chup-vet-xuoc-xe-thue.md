@@ -38,7 +38,7 @@ Ghi các mã này cạnh dòng mô tả trong [biên bản giao nhận xe]({{ '/
 
 ## Góc ba: mốp trước và đầu xe
 
-Mốp trước là vùng hay xước nhất vì mỗi lần đổ là một lần cấn, chụp thẳng và chụp nghiêng cho nổi vết. Kèm cả tay ga và gương, vì hai chi tiết này dễ lệch khi đổ. Nếu xe thuê có sẵn vết, chụp cận riêng từng vết, cách đối chiếu vết cũ mới đã trình bày trong bài [chụp ảnh xe trước khi thuê]({{ '/blog/chup-anh-xe-truoc-khi-thue/' | relative_url }}).
+Mốp trước là vùng hay xước nhất vì mỗi lần đổ là một lần cấn, chụp thẳng và chụp nghiêng cho nổi vết. Kèm cả tay ga và gương, vì hai chi tiết này dễ lệch khi đổ. Nếu xe thuê có sẵn vết, chụp cận riêng từng vết, rồi giữ các ảnh này để [đối chiếu khi trả xe]({{ '/blog/checklist-tra-xe-may-thue/' | relative_url }}).
 
 ## Góc bốn: phần đuôi và cốp
 

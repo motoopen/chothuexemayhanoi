@@ -34,6 +34,8 @@ Một tấm ngang thân xe cho biết kiểu yên và vị trí giá chở đồ
 
 Trong [mẫu hỏi ảnh xe thực tế]({{ '/anh-xe-thuc-te.html' | relative_url }}), ghi rõ bạn muốn xem chiếc Wave dự kiến nhận cho ngày đi cụ thể. Nếu xe vừa quay về từ chuyến khác, hãy đề nghị xác nhận lại tình trạng sau khi kiểm tra. Không dùng ảnh chụp xa để kết luận về phanh hay áp suất lốp.
 
+Nếu cửa hàng còn cả hai mẫu xe số, bạn có thể [so Wave với Sirius]({{ '/blog/xe-wave-va-sirius-khi-thue/' | relative_url }}) rồi đề nghị xem ảnh đúng chiếc dự kiến nhận.
+
 ## Hành trình ngõ xấu và đường trũng
 
 Wave có khung chắc, treo cứng chịu sốc, và gầm cao nên hợp ngõ xấu, đường trũng sau mưa, hoặc khu ngoại thành còn ổ gà. Xe ga và xe điện gầm thấp dễ cạ gầm trên cùng loại đường. Nếu lịch của bạn có chặng vào khu dân cư cũ hoặc chợ buổi sáng, Wave tự tin hơn. Nguyên tắc lái đường ướt dùng chung cho mọi xe nằm trong bài [thuê xe máy điện mùa mưa]({{ '/blog/thue-xe-may-dien-mua-mua/' | relative_url }}).

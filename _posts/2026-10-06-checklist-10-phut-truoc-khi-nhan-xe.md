@@ -46,6 +46,8 @@ Ba nhóm này ảnh hưởng trực tiếp đến cảm giác lái:
 
 Nếu có điểm nào khiến bạn không yên tâm, nên hỏi ngay trước khi rời nơi nhận xe.
 
+Nếu chưa quen núm xoay trên xe, hãy [so sánh thao tác mở khóa cơ và khóa thông minh]({{ '/blog/chon-xe-thue-khoa-smartkey-hay-khoa-co/' | relative_url }}) rồi tự thử mở cốp trước mặt người giao.
+
 ## 3. Làm quen với khóa, cốp và bảng đồng hồ
 
 Mỗi dòng xe có cách bố trí hơi khác nhau. Trước khi đi, hãy thử:

@@ -32,7 +32,7 @@ Chụp lại đủ các góc như bộ ảnh nhận xe để hai bộ đối chi
 
 ## Dùng cột trả để khép lại từng mục trên phiếu nhận
 
-Đặt bản ghi lúc nhận bên cạnh phiếu đang điền. Chẳng hạn, nếu cột nhận có hai mũ và một chìa, ghi số đã giao lại vào cột trả ngay sau khi người nhận đếm xong. Nếu một mũ đã được đổi giữa kỳ, ghi dấu hiệu nhận biết chiếc thay thế và thời điểm đổi.
+Mở lại [phiếu giao nhận xe]({{ '/bien-ban-giao-nhan.html' | relative_url }}) đã lập lúc lấy xe và đối chiếu từng dòng với cột trả. Chẳng hạn, nếu cột nhận có hai mũ và một chìa, ghi số đã giao lại vào cột trả ngay sau khi người nhận đếm xong. Nếu một mũ đã được đổi giữa kỳ, ghi dấu hiệu nhận biết chiếc thay thế và thời điểm đổi.
 
 Trước khi rời đi, xem lại các dòng còn trống. Khoản nào cần đối chiếu sau thì ghi rõ người liên hệ và thời gian phản hồi dự kiến. Chụp đầy đủ cả hai cột, ngày giờ và phần xác nhận của hai bên. Mở lại ảnh ngay tại chỗ để chắc rằng đọc được chữ viết tay.
 
@@ -58,7 +58,7 @@ Lau khô người xe để vết mới cũ hiện rõ lúc đối chiếu, và g
 
 ## Bảy: đối chiếu hợp đồng và quẹt hết điều khoản
 
-Đi từng dòng hợp đồng: thời gian, nhiên liệu, phụ phí giao nhận nếu thuê giao tận nơi, khung phí đã nêu trong bài [phí giao xe thuê xe máy Hà Nội]({{ '/blog/phi-giao-xe-thue-xe-may-ha-noi/' | relative_url }}), và điều kiện hoàn cọc. Trả khác điểm thuê thì đối chiếu thêm quy trình trong bài trả xe khác điểm Hà Nội.
+Đi từng dòng hợp đồng: thời gian, nhiên liệu, phụ phí giao nhận nếu thuê giao tận nơi, khung phí đã nêu trong bài phí giao xe thuê xe máy Hà Nội, và điều kiện hoàn cọc. Trả khác điểm thuê thì đối chiếu thêm quy trình trong bài trả xe khác điểm Hà Nội.
 
 ## Tám: nhận biên nhận trả xe và hoàn cọc
 

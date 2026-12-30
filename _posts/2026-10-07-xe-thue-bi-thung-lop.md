@@ -56,6 +56,8 @@ Mưa và đêm nhân đôi rủi ro khi đứng lề, nên dựng xe dưới má
 
 Kiểm gai lốp và vết vá cũ ngay tại điểm nhận theo checklist trong bài [checklist 10 phút trước khi nhận xe]({{ '/blog/checklist-10-phut-truoc-khi-nhan-xe/' | relative_url }}), và bơm đủ áp suất ghi trên thành lốp trước mỗi chặng dài. Lốp non hơi là điều kiện để đinh ghim và dằm ăn sâu, nên bơm đều ngày một lần khi đi nhiều ngày. Với hành trình nhiều ngày liên tiếp, mỗi sáng nhìn kỹ thành lốp tìm vết nứt tóc hoặc côn trinh cắm lởm chờ rơi, vì một chiếc đinh nằm trong lốp nhiều ngày sẽ mở đường cho thủng đúng lúc bạn ở xa nhất. Nếu hành trình có chặng núi, đề nghị nơi thuê xe có lốp còn dày gai, vì lốp mòn trượt trên dốc ướt gấp nhiều lần đường phố.
 
+Khi nhận chiếc xe tiếp theo, bạn có thể dùng [danh sách các điểm cần quan sát trên lốp]({{ '/blog/kiem-tra-lop-xe-may-thue/' | relative_url }}) để chỉ rõ chỗ muốn nhờ nhân viên kiểm tra.
+
 ## Báo sự cố khi trả xe
 
 Kể cả đã vá xong và chạy tốt, vẫn kể lại sự cố khi trả để nơi thuê kiểm lốp đó, vì lốp vá không đúng kỹ thuật là nguy cơ tiềm ẩn cho khách sau. Phần quy trình trả xe và đối chiếu đã trình bày trong bài [trả xe khác điểm Hà Nội]({{ '/blog/tra-xe-khac-diem-ha-noi/' | relative_url }}), và nếu sự cố làm trễ giờ trả, khung phụ phí nằm trong bài phí trả xe muộn thuê xe máy.

@@ -42,7 +42,7 @@ Với hợp đồng dài hạn, bạn sẽ là người sử dụng xe nhiều n
 
 ### Xếp lịch bảo dưỡng thế nào để không lỡ ca làm?
 
-Khi nhận xe thuê nhiều tháng, chụp số km trên đồng hồ và hỏi cửa hàng mốc kiểm tra tiếp theo của chính chiếc xe đó. Nếu cửa hàng hẹn theo ngày, đặt nhắc lịch trước ngày hẹn. Nếu hẹn theo số km, ghi chỉ số sau tuần đi làm đầu tiên để ước tính khi nào cần liên hệ.
+Để [lên lịch bảo dưỡng xe thuê]({{ '/bao-duong-xe-thue.html' | relative_url }}) trong thời gian thuê nhiều tháng, hãy chụp số km trên đồng hồ và hỏi cửa hàng mốc kiểm tra tiếp theo của chính chiếc xe đó. Nếu cửa hàng hẹn theo ngày, đặt nhắc lịch trước ngày hẹn. Nếu hẹn theo số km, ghi chỉ số sau tuần đi làm đầu tiên để ước tính khi nào cần liên hệ.
 
 Ví dụ, từ số hiện tại đến mốc cửa hàng đã dặn còn 300 km. Nếu tuần vừa rồi bạn đi 120 km, sau hai tuần tương tự sẽ chỉ còn khoảng 60 km. Bạn có thể đặt lời nhắc vào cuối tuần thứ hai để liên hệ sớm hơn chuyến công tác tiếp theo. Đây chỉ là ví dụ tính thời gian, mỗi xe cần theo mốc đã được xác nhận riêng.
 

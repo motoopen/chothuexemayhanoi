@@ -38,6 +38,8 @@ Sau khi kiểm tra giấy tờ, khách có thể mở [mẫu yêu cầu thuê xe
 
 Tin nhắn này giúp hỏi tên mẫu, dung tích và kiểu truyền động. Nếu được đề xuất xe thay thế, hãy yêu cầu thông tin tương tự cho chiếc mới. Ở bước hỏi xe còn trống, chưa cần gửi ảnh toàn bộ hộ chiếu vào cuộc trò chuyện.
 
+Nếu đón bạn từ sân bay, hãy gửi [hướng dẫn chọn giờ nhận xe sau khi hạ cánh ở Nội Bài bằng tiếng Anh]({{ '/blog/noi-bai-airport-to-hanoi-motorbike-pickup/' | relative_url }}) để hai người thống nhất lịch trước khi đặt.
+
 ## Chọn loại xe dễ lái với người mới
 
 Khách chưa quen đường Hà Nội nên chọn xe nhẹ, nhỏ gọn và dễ cân bằng: dòng 50cc hoặc xe điện mini là nhóm phổ biến nhất với khách nước ngoài, tham khảo bài thuê xe 50cc cho người nước ngoài và bài [thuê xe máy điện cho người nước ngoài]({{ '/blog/thue-xe-may-dien-cho-nguoi-nuoc-ngoai/' | relative_url }}). Khi nhận, kiểm xe kỹ theo checklist trong bài checklist nhận xe 50cc, và hỏi rõ chỗ giữ xe qua đêm gần chỗ ở.

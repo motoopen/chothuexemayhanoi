@@ -42,6 +42,8 @@ Chụp bốn góc toàn thân xe: trước, sau, trái, phải, đứng cách xe
 
 Sau bốn ảnh toàn thân, chụp sát các điểm dễ va: hai bên hông, tay lái, gương, ốp xe, và ghi rõ biển số. Ảnh biển số cùng một khung với thân xe giúp khớp đúng chiếc xe trong hợp đồng, xem các mục nên ghi trong bài [hợp đồng thuê xe máy cần có gì]({{ '/blog/hop-dong-thue-xe-may-can-co-gi/' | relative_url }}). Nếu đã có vết xước sẵn, chụp riêng từng vết và nhắc người giao xe xác nhận cùng lúc.
 
+Với hai vết sát nhau, hãy [đặt mã cho từng ảnh vết xước]({{ '/blog/chup-vet-xuoc-xe-thue/' | relative_url }}) để lúc trả xe dễ tìm lại ảnh toàn cảnh và ảnh cận tương ứng.
+
 ## Chụp đồng hồ và phụ kiện
 
 Chụp số km trên đồng hồ, mức xăng hoặc pin trên bảng, và toàn bộ phụ kiện đi kèm: mũ, áo mưa, khóa, sạc theo xe điện. Đây là các khoản hay bị trừ cọc nhất, xem phần cọc trong bài [tiền cọc thuê xe máy Hà Nội]({{ '/blog/tien-coc-thue-xe-may-ha-noi/' | relative_url }}), nên có ảnh gốc để đối chiếu. Với xe điện, thêm ảnh tình trạng pin lúc nhận, kèm các câu hỏi sạc trong bài sạc xe máy điện khi thuê.

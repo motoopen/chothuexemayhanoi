@@ -36,6 +36,8 @@ Khi bạn cần kiểm tra chỗ để túi hoặc kiểu khóa, một ảnh ch�
 
 Bạn có thể [xem ảnh mẫu rồi soạn yêu cầu riêng]({{ '/anh-xe-thuc-te.html' | relative_url }}) và ghi khung giờ đã hẹn. Nếu cửa hàng chưa phân xe, hãy hỏi khi nào có thể xác nhận. Khi đến, kiểm tra lại đúng chiếc được giao và thử đồ thật. Ảnh giúp chọn mẫu để xem, còn độ vừa của chiếc túi phụ thuộc cả hình dạng đáy và phần nắp yên.
 
+Nếu đang cân nhắc đổi sang xe khác, hãy [so Vision với Air Blade]({{ '/blog/air-blade-va-vision-khi-thue/' | relative_url }}) theo tư thế ngồi và lượng đồ bạn cần mang mỗi ngày.
+
 ## Giấy tờ và điều khoản khi thuê Vision
 
 Vì là xe ga phổ thông, thuê Vision cần giấy phép lái xe hạng phù hợp theo quy định hiện hành; khách nước ngoài cần giấy phép lái quốc tế hoặc bằng lái Việt Nam được cấp cho người nước ngoài. Hợp đồng thuê nên ghi rõ biển số, mức xăng khi nhận, tiền cọc và các vết trầy có sẵn, kèm bộ ảnh chụp hai bên xe. Quy trình chuẩn bị giấy tờ và kiểm tra xe được tóm tắt trong bài [thuê xe máy Hà Nội lần đầu]({{ '/blog/thue-xe-may-ha-noi-lan-dau/' | relative_url }}). Trước khi đi, bạn cũng nên xem nhanh danh sách các dòng xe hiện có tại trang loại xe và so mức giá từng dòng tại bảng giá cho thuê để chắc chắn Vision vẫn sẵn và hợp túi tiền.

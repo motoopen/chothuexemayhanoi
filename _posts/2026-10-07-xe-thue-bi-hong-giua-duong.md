@@ -54,6 +54,8 @@ Bạn có thể nhắn “Em cần đi làm lúc 14 giờ 15. Nếu xe chưa s�
 
 Nếu có xe thay, đối chiếu biển số hai xe, giờ giao nhận, mức nhiên liệu và cách xử lý khoản cọc đang giữ. Nếu chưa có xác nhận, chủ động đặt phương tiện khác cho chặng gấp. Với lịch bảo dưỡng đã biết trước, bạn có thể [ước tính thời gian và chi phí đi lại khi thuê dài hạn]({{ '/blog/thue-xe-may-dai-han-ha-noi/' | relative_url }}) từ đầu tháng.
 
+Nếu cửa hàng đề nghị giao chiếc khác, hãy [đối chiếu mẫu xe thay thế]({{ '/blog/doi-mau-xe-da-dat-truoc-khi-nhan/' | relative_url }}) và ghi riêng thời điểm trả chiếc cũ, nhận chiếc mới.
+
 ## Nếu phải bỏ xe giữa kỳ
 
 Nếu xe hỏng nặng không sửa nhanh được, hỏi nơi thuê về cách trả xe: họ có thể cử người lấy xe và bạn trả phần chặng chưa dùng theo tỷ lệ, hoặc đổi xe khác giao tận nơi. Chốt mọi thỏa thuận này bằng tin nhắn có thời gian, và giữ cào vé hoặc hóa đơn đi lại phát sinh để đối chiếu khi tất toán. Đừng bỏ xe ở chỗ vắng không báo ai, vì xe mất giữa kỳ sẽ quy trách nhiệm về bạn.

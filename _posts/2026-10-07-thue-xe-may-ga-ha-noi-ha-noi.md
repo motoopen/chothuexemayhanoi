@@ -30,6 +30,8 @@ Hãy thử nhập hành trình từ cửa ga mà bạn dự kiến đi ra đến
 
 Mở [chỉ đường từ ga đến điểm nhận xe]({{ '/chi-duong-nhan-xe.html' | relative_url }}) sau khi ra đúng cổng. Nếu tàu đến trước 9 giờ, hãy hỏi giờ có thể làm thủ tục trước khi đi. Giờ tàu cập ga và giờ bạn có mặt ở cửa hàng nên được ghi riêng khi đặt xe.
 
+Nếu hai bên đứng ở hai lối ra khác nhau, hãy [xác nhận cửa ga và điểm giao xe]({{ '/blog/giao-nhan-xe-may-thue-ga-ha-noi-ha-noi/' | relative_url }}) bằng tên đường cùng ảnh biển hiệu ngay trước mặt.
+
 ## Nhận tại điểm hẹn trên tuyến di chuyển
 
 Nếu lịch trình của bạn đã bắt đầu từ sáng sớm, hẹn nhận xe tại một điểm giữa tuyến như gần đầu phố lớn hay cạnh một quán quen sẽ đỡ vòng đi lại. Ưu điểm là gọn giờ, nhược điểm là bàn giao gấp, nên kiểm nhanh theo checklist trong bài checklist nhận xe máy điện hoặc bản dành cho nhóm xăng trong bài [checklist nhận xe 50cc]({{ '/blog/checklist-nhan-xe-50cc/' | relative_url }}). Gặp hôm mưa thì cân phần giao xe ướt trong bài thuê xe máy điện mùa mưa.
