@@ -62,6 +62,20 @@ STATIC_PAGES = {
 }
 
 
+
+def guide_matrix():
+    # Cẩm nang dùng collection riêng để giữ nguyên danh sách bài có schema.
+    entries = []
+    for path in sorted((ROOT / "_guides").glob("*.md")):
+        fm, body = read_post(path)
+        url = fm["permalink"]
+        refs = [("/blog/", url, fm["title"], "guide-index", 0)]
+        for n, para in enumerate(re.split(r"\n\s*\n", body), 1):
+            for anchor, target, _ in LIQUID_LINK.findall(para):
+                refs.append((url, target, anchor, "content", n))
+        entries.append((fm, url, refs))
+    return entries
+
 def read_post(path: Path):
     text = path.read_text(encoding="utf-8")
     m = re.match(r"---\n(.*?)\n---\n(.*)", text, re.S)
@@ -155,6 +169,12 @@ def main():
                     links.append((url, href, anchor, placement, 0))
                     if placement == "hub-box":
                         inbound[href] += 1
+
+    guides = guide_matrix()
+    for _, _, refs in guides:
+        links.extend(refs)
+        for _, target, *_ in refs:
+            inbound[target] += 1
 
     for source in STATIC_PAGES:
         file = built_file(source)
@@ -291,6 +311,16 @@ def main():
             "Trạng thái": "reviewed",
             "Kết quả QA": "PASS" if facts.get("exists") and facts.get("canonical") == BASE + url and facts.get("h1") == 1 else "FAIL",
         })
+
+    for fm, url, refs in guides:
+        facts = page_facts(url)
+        ok = facts.get("canonical") == BASE + url and facts.get("h1") == 1 and len(refs) <= 9
+        rows.append(dict(zip(rows[0], [BASE + url, "guide", fm["title"], fm["primary_keyword"], "",
+            "informational", fm["topic"], "guides", f"{len(refs)-1} / {inbound[url]}", len(fm["qa"]),
+            facts.get("schema", ""), facts.get("canonical", ""), facts.get("robots", ""), "P2", "",
+            "published", "PASS" if ok else "FAIL"])))
+        kw_rows.append(dict(zip(kw_rows[0], [fm["primary_keyword"], BASE + url, "supporting", fm["topic"],
+            BASE + fm["topic_url"], "informational", "", fm["guide_id"], ""])))
 
     with open(ROOT / "MASTER-SEO-MATRIX.csv", "w", newline="", encoding="utf-8-sig") as fh:
         w = csv.DictWriter(fh, fieldnames=list(rows[0].keys()))

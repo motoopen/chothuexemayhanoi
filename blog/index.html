@@ -35,6 +35,17 @@ permalink: /blog/
     </div>
   </section>
 
+  <section class="blog-list" aria-label="Cẩm nang thuê xe">
+    <h2>Cẩm nang thuê xe theo tình huống</h2>
+    {% assign guides = site.guides | sort: "guide_id" %}
+    {% for guide in guides %}
+    <article class="blog-item">
+      <h3><a class="blog-title-link" href="{{ guide.url | relative_url }}">{{ guide.title | escape }}</a></h3>
+      <p class="blog-excerpt">{{ guide.description | escape }}</p>
+    </article>
+    {% endfor %}
+  </section>
+
   <section class="blog-list" aria-label="Bài viết mới nhất">
     {% if site.posts.size == 0 %}
       <p>Chưa có bài viết nào.</p>

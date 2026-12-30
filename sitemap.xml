@@ -25,4 +25,7 @@
   </url>
 {% endfor %}
 
+{% for guide in site.guides %}
+  <url><loc>{{ guide.url | absolute_url }}</loc><lastmod>{{ guide.date | date: "%Y-%m-%d" }}</lastmod></url>
+{% endfor %}
 </urlset>

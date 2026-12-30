@@ -19,6 +19,7 @@
 | 12 | 2026-12-30 | Khách sạn, tiền cọc và đổi lịch. 12 bài giữ URL. M070, M071, M072, M081, M082, M083, M084, M085, M087, M088, M089, M090 | seo/moto-42-3012 | Kiểm tra nguồn, tối đa một link mỗi đoạn và tám link mỗi bài. Xem Jekyll Build Check trên PR. |
 | 13 | 2026-12-30 | Chọn xe, thuê nhóm, công tác, kỳ thuê và điểm nhận. 18 bài giữ URL. M034, M035, M036, M037, M038, M039, M040, M044, M045, M046, M052, M053, M060, M061, M062, M063, M076, M077 | seo/moto-60-3012 | Kiểm tra nguồn, tối đa một link mỗi đoạn và tám link mỗi bài. Xem Jekyll Build Check trên PR. |
 | 14 | 2026-12-30 | Chỉ đường, hỗ trợ, bàn giao, bảo dưỡng và khách quốc tế. 20 bài giữ URL. M078, M079, M092, M093, M094, M095, M097, M098, M099, M100, M101, M102, M103, M105, M106, M107, M108, M111, M112, M113 | seo/moto-80-3012 | Kiểm tra nguồn, tối đa một link mỗi đoạn và tám link mỗi bài. Xem Jekyll Build Check trên PR. |
+| 15 | 2026-12-30 | 5 cẩm nang trong /blog/ • M006, M007, M008, M033, M043 | seo/moto-85-3012 | Đã kiểm tra nội dung, FAQ, đường dẫn, sitemap nguồn. Collection guides giữ nguyên schema cũ. |
 
 ## Restore
 ```bash
