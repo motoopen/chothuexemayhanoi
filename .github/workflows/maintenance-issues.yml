@@ -1,0 +1,41 @@
+name: Motoopen Maintenance Incidents
+on:
+  workflow_run:
+    workflows: [Motoopen Maintenance Audit]
+    types: [completed]
+    branches: [main]
+permissions: {}
+concurrency:
+  group: maintenance-incidents
+  cancel-in-progress: false
+jobs:
+  sync:
+    if: >-
+      vars.MAINTENANCE_ISSUES == 'approved' &&
+      github.event.workflow_run.event == 'schedule' &&
+      github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.head_repository.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      actions: read
+      issues: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          sparse-checkout: scripts/maintenance
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ github.event.workflow_run.id }}
+          pattern: maintenance-{health,seo}
+          path: ${{ runner.temp }}/reports
+      - run: python -I scripts/maintenance/incidents.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPORTS: ${{ runner.temp }}/reports
+          SOURCE_RUN: ${{ github.event.workflow_run.id }}
+          SOURCE_SHA: ${{ github.event.workflow_run.head_sha }}

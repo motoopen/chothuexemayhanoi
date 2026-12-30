@@ -1,0 +1,94 @@
+name: Motoopen Maintenance Safe Fix
+on:
+  workflow_dispatch:
+    inputs:
+      confirm:
+        description: 'Type PROPOSE for an allowlisted draft PR'
+        required: true
+        type: string
+permissions: {}
+concurrency:
+  group: maintenance-fix
+  cancel-in-progress: false
+jobs:
+  verify:
+    if: github.ref == 'refs/heads/main' && inputs.confirm == 'PROPOSE' && vars.MAINTENANCE_FIX == 'approved' && vars.MAINTENANCE_KILL == 'off'
+    permissions:
+      contents: read
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    outputs:
+      digest: ${{ steps.prepare.outputs.digest }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.3'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          gem install jekyll:3.10.0 kramdown-parser-gfm:1.1.0 --no-document
+          python -m pip install -r scripts/maintenance/requirements.txt
+          python -B -m unittest discover -s scripts/maintenance
+      - id: prepare
+        env:
+          MAINTENANCE_FIX: ${{ vars.MAINTENANCE_FIX }}
+        run: python -B scripts/maintenance/fix.py "$RUNNER_TEMP/proposal"
+      - if: steps.prepare.outputs.digest != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: proposal
+          path: ${{ runner.temp }}/proposal/fix.patch
+          retention-days: 1
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: verification
+          path: |
+            ${{ runner.temp }}/proposal/base.txt
+            ${{ runner.temp }}/proposal/*-audit
+          retention-days: 14
+  propose:
+    needs: verify
+    if: needs.verify.outputs.digest != '' && vars.MAINTENANCE_FIX == 'approved' && vars.MAINTENANCE_KILL == 'off'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: proposal
+          path: ${{ runner.temp }}/patch
+      - name: Validate and commit exactly the verified patch
+        env:
+          DIGEST: ${{ needs.verify.outputs.digest }}
+        run: |
+          set -euo pipefail
+          cd "$GITHUB_WORKSPACE"
+          patch="$RUNNER_TEMP/patch/fix.patch"
+          test "$(sha256sum "$patch" | cut -d' ' -f1)" = "$DIGEST"
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          git apply --index "$patch"
+          git diff --cached --check
+          git diff --cached --name-only | awk '!/^([a-z0-9-]+\.html|sitemap\.xml)$/ || /^(index|404)\.html$/ {exit 1} END {if(NR<1||NR>3)exit 1}'
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Maintenance proposal from $GITHUB_SHA"
+      - name: Create separate draft only
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)" = "$GITHUB_SHA"
+          branch="maintenance/verified-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          gh auth setup-git
+          git push origin "HEAD:refs/heads/$branch"
+          gh pr create --draft --base main --head "$branch" --title "Verified maintenance proposal $GITHUB_RUN_ID" \
+            --body "Base $GITHUB_SHA. Review diff, schema lock, regression artifacts and rerun required checks before any merge."
