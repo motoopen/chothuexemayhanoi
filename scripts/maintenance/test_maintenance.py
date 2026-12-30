@@ -1,5 +1,6 @@
 """Synthetic fixtures only. Run with unittest discover -s scripts/maintenance."""
 
+import hashlib
 import importlib.util
 import shutil
 import subprocess
@@ -144,6 +145,9 @@ class Fixtures(unittest.TestCase):
         src = policy["assets"][0]["src"]
         policy["assets"] = []
         self.page("cars.html", f'<img alt="Car" width="50" height="50" src="{src}">')
+        (self.site / "index.html").write_text(
+            '<title>Fixture home</title><meta name="description" content="Fixture"><h1>Welcome</h1>'
+        )
         (self.site / "scripts").mkdir()
         (self.site / "scripts/run_qa.sh").write_text(
             'set -eu\ngrep -q "Car.jpg" "$1/cars.html"\n'
@@ -170,7 +174,12 @@ class Fixtures(unittest.TestCase):
             out = Path(temp)
             with (
                 patch("fix.ROOT", self.site),
-                patch.dict(CFG, fix=policy),
+                patch.dict(
+                    CFG,
+                    fix=policy,
+                    home_title="Fixture home",
+                    home_description_sha256=hashlib.sha256(b"Fixture").hexdigest(),
+                ),
                 patch.dict(
                     "os.environ",
                     MAINTENANCE_FIX="approved",

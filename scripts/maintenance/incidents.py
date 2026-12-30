@@ -1,5 +1,6 @@
 """Write only bot-owned P0/P1 tickets. No site text in issue Markdown."""
 
+import hashlib
 import json
 import os
 import re
@@ -23,6 +24,31 @@ def api(endpoint, payload=None):
     )
 
 
+def grouped(rows):
+    groups = {}
+    for row in rows:
+        if row["priority"] not in ("P0", "P1") or not re.fullmatch(
+            "[0-9a-f]{20}", row["id"]
+        ):
+            continue
+        label = row.get("type", "")
+        if not re.fullmatch(r"[a-z0-9-]+", label):
+            yield row
+            continue
+        key = (row["priority"], label)
+        groups.setdefault(key, []).append(row)
+    for (severity, label), items in groups.items():
+        active = [x for x in items if x["status"] != "resolved"]
+        yield {
+            "id": hashlib.sha256((severity + ":" + label).encode()).hexdigest()[:20],
+            "type": label,
+            "priority": severity,
+            "count": len(active),
+            "status": "open" if active else "resolved",
+            "examples": [x["id"] for x in active[:5]],
+        }
+
+
 def sync(data, existing, link, send):
     mode = "seo" if data["mode"] == "regression" else data["mode"]
     if mode not in ("health", "seo"):
@@ -35,12 +61,13 @@ def sync(data, existing, link, send):
         and "pull_request" not in i
     }
     changes = 0
-    for row in data["issues"]:
+    for row in grouped(data["issues"]):
         if row["priority"] not in ("P0", "P1") or not re.fullmatch(
             "[0-9a-f]{20}", row["id"]
         ):
             continue
         title = prefix + row["id"]
+        summary = f"{row['priority']} · {row.get('type', 'incident')} · {row.get('count', 1)} active · IDs {', '.join(row.get('examples', [row['id']]))}"
         item = index.get(title)
         resolved = row["status"] == "resolved"
         if not item and not resolved:
@@ -48,7 +75,7 @@ def sync(data, existing, link, send):
                 "",
                 {
                     "title": title,
-                    "body": f"{row['priority']} · See audit artifact for ID {row['id']}\n\n{link}",
+                    "body": f"{summary}\n\n{link}",
                 },
             )
             index[title] = {"state": "open"}
@@ -57,7 +84,7 @@ def sync(data, existing, link, send):
                 "/" + str(int(item["number"])),
                 {
                     "state": "closed" if resolved else "open",
-                    "body": f"Latest verification · {link}",
+                    "body": f"{summary}\n\nLatest verification · {link}",
                 },
             )
         else:

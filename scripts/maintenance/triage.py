@@ -17,7 +17,11 @@ def eligible(policy, data, sha):
     return any(
         row["status"] != "resolved"
         and (
-            (row["type"] == "case" and "image-case" in policy["discover"])
+            (
+                row["type"] == "missing-asset"
+                and "unique-image-path" in policy["discover"]
+            )
+            or (row["type"] == "case" and "image-case" in policy["discover"])
             or (
                 row["type"] == "sitemap-url"
                 and "sitemap-landing" in policy["discover"]

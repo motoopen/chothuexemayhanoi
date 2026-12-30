@@ -1,4 +1,5 @@
 name: Motoopen Maintenance Audit
+run-name: Motoopen ${{ inputs.module || (github.event.schedule == '17 */6 * * *' && 'health') || (github.event.schedule == '37 18 * * *' && 'seo') || (github.event_name == 'schedule' && 'deep') || 'regression' }}
 on:
   schedule:
     - cron: "17 */6 * * *"
@@ -65,27 +66,49 @@ jobs:
             (cd _reference && jekyll build --safe -d "$RUNNER_TEMP/before")
           fi
           jekyll build --safe -d "$RUNNER_TEMP/site"
-      - if: contains(fromJSON('["all","deep","browser","lighthouse"]'), env.MODE)
+      - name: Detect visual changes
+        id: visual
+        if: env.MODE == 'regression'
+        run: |
+          if ! diff -qr "$RUNNER_TEMP/before" "$RUNNER_TEMP/site" > "$RUNNER_TEMP/changed"; then
+            echo 'flag=--visual' >> "$GITHUB_OUTPUT"
+          fi
+      - if: steps.visual.outputs.flag != '' || contains(fromJSON('["all","deep","browser","lighthouse"]'), env.MODE)
         name: Install browser tools
         run: |
           python -m pip install playwright==1.55.0
           python -m playwright install --with-deps chromium
-          npm install --prefix "$RUNNER_TEMP/lh" @lhci/cli@0.15.1
+          if [[ "$MODE" != regression ]]; then
+            npm install --prefix "$RUNNER_TEMP/lh" @lhci/cli@0.15.1
+          fi
           echo "$RUNNER_TEMP/lh/node_modules/.bin" >> "$GITHUB_PATH"
       - if: env.MODE != 'health'
         name: Synthetic tests
         run: python -m unittest discover -v -s scripts/maintenance
-      - if: github.event_name == 'schedule' && env.MODE != 'deep'
+      - if: github.event_name == 'schedule'
         uses: actions/cache@v4
         with:
-          path: ${{ runner.temp }}/history
+          path: ${{ runner.temp }}/${{ env.MODE == 'deep' && 'weekly' || 'history' }}
           key: maintenance-history-v1-${{ env.MODE }}-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: maintenance-history-v1-${{ env.MODE }}-
-      - name: Dry run
+      - name: Keep weekly trend cache warm between scheduled runs
+        if: github.event_name == 'schedule' && env.MODE == 'seo'
+        uses: actions/cache/restore@v4
+        with:
+          path: ${{ runner.temp }}/weekly
+          key: maintenance-history-v1-deep-read-${{ github.run_id }}
+          restore-keys: maintenance-history-v1-deep-
+      - name: V2 audit and regression gate
+        env:
+          VISUAL: ${{ steps.visual.outputs.flag }}
         run: |
           set -euo pipefail
-          python scripts/maintenance/run.py "$MODE" --site "$RUNNER_TEMP/site" \
-            --before "$RUNNER_TEMP/before" --history "$RUNNER_TEMP/history/issues.json" \
+          state=history
+          if [[ "$MODE" == deep ]]; then state=weekly; fi
+          flags=()
+          if [[ "$VISUAL" == --visual ]]; then flags+=(--visual); fi
+          python scripts/maintenance/run.py "$MODE" "${flags[@]}" --site "$RUNNER_TEMP/site" \
+            --before "$RUNNER_TEMP/before" --history "$RUNNER_TEMP/$state/issues.json" \
             --out "$RUNNER_TEMP/report"
       - name: Verify schema lock
         if: always() && env.MODE != 'health'
@@ -97,3 +120,11 @@ jobs:
           path: ${{ runner.temp }}/report
           retention-days: 14
           if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        if: github.event_name == 'schedule' && env.MODE != 'health'
+        with:
+          name: trends-${{ env.MODE }}
+          path: |
+            ${{ runner.temp }}/report/timeline.json
+            ${{ runner.temp }}/report/trends.html
+          retention-days: 90

@@ -283,6 +283,9 @@ def scan(site, report, deep=False):
                         "Review home CTA",
                     )
         page["links"] = sorted(links)
+        page["context_links"] = sorted(
+            {urljoin(u, a.get("href")) for a in main.iter("a") if a in internal}
+        )
         for i, p in enumerate(doc.iter("p")):
             count = sum(a in internal for a in p.iter("a"))
             if count > 1:

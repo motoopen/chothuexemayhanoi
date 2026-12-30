@@ -1,0 +1,325 @@
+{
+  "sha": "5e9ba3386a9dadaa5c3b9ad57aada21f3ff1a4e5",
+  "checked": "2026-12-30T16:25:48+00:00",
+  "counts": {
+    "P0": 0,
+    "P1": 0,
+    "P2": 13,
+    "P3": 710
+  },
+  "seed": 0,
+  "lighthouse": [
+    {
+      "url": "https://motoopen.github.io/chothuexemayhanoi/blog/",
+      "scores": {
+        "performance": 82,
+        "accessibility": 96,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "largest-contentful-paint": 3753.6777000000006,
+        "cumulative-layout-shift": 0.005348524775256928,
+        "total-blocking-time": 0
+      }
+    },
+    {
+      "url": "https://motoopen.github.io/chothuexemayhanoi/blog/danh-muc/",
+      "scores": {
+        "performance": 97,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "largest-contentful-paint": 2256.5710999999997,
+        "cumulative-layout-shift": 0,
+        "total-blocking-time": 0
+      }
+    },
+    {
+      "url": "https://motoopen.github.io/chothuexemayhanoi/blog/air-blade-va-vision-khi-thue/",
+      "scores": {
+        "performance": 95,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "largest-contentful-paint": 2403.1524,
+        "cumulative-layout-shift": 0,
+        "total-blocking-time": 0
+      }
+    },
+    {
+      "url": "https://motoopen.github.io/chothuexemayhanoi/anh-xe-thuc-te.html",
+      "scores": {
+        "performance": 95,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "largest-contentful-paint": 2629.6979999999994,
+        "cumulative-layout-shift": 0.005348524775256928,
+        "total-blocking-time": 0
+      }
+    },
+    {
+      "url": "https://motoopen.github.io/chothuexemayhanoi/",
+      "scores": {
+        "performance": 82,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "largest-contentful-paint": 4220.587799999999,
+        "cumulative-layout-shift": 0,
+        "total-blocking-time": 35
+      }
+    }
+  ],
+  "browser": [
+    {
+      "url": "https://motoopen.github.io/chothuexemayhanoi/",
+      "width": 320,
+      "faults": {},
+      "screenshot": ""
+    },
+    {
+      "url": "https://motoopen.github.io/chothuexemayhanoi/",
+      "width": 375,
+      "faults": {},
+      "screenshot": ""
+    },
+    {
+      "url": "https://motoopen.github.io/chothuexemayhanoi/",
+      "width": 390,
+      "faults": {},
+      "screenshot": ""
+    },
+    {
+      "url": "https://motoopen.github.io/chothuexemayhanoi/",
+      "width": 430,
+      "faults": {},
+      "screenshot": ""
+    },
+    {
+      "url": "https://motoopen.github.io/chothuexemayhanoi/",
+      "width": 768,
+      "faults": {},
+      "screenshot": ""
+    },
+    {
+      "url": "https://motoopen.github.io/chothuexemayhanoi/",
+      "width": 1024,
+      "faults": {},
+      "screenshot": ""
+    },
+    {
+      "url": "https://motoopen.github.io/chothuexemayhanoi/",
+      "width": 1366,
+      "faults": {},
+      "screenshot": ""
+    },
+    {
+      "url": "https://motoopen.github.io/chothuexemayhanoi/",
+      "width": 1920,
+      "faults": {},
+      "screenshot": ""
+    },
+    {
+      "url": "https://motoopen.github.io/chothuexemayhanoi/blog/",
+      "width": 320,
+      "faults": {},
+      "screenshot": ""
+    },
+    {
+      "url": "https://motoopen.github.io/chothuexemayhanoi/blog/",
+      "width": 375,
+      "faults": {},
+      "screenshot": ""
+    },
+    {
+      "url": "https://motoopen.github.io/chothuexemayhanoi/blog/",
+      "width": 390,
+      "faults": {},
+      "screenshot": ""
+    },
+    {
+      "url": "https://motoopen.github.io/chothuexemayhanoi/blog/",
+      "width": 430,
+      "faults": {},
+      "screenshot": ""
+    },
+    {
+      "url": "https://motoopen.github.io/chothuexemayhanoi/blog/",
+      "width": 768,
+      "faults": {},
+      "screenshot": ""
+    },
+    {
+      "url": "https://motoopen.github.io/chothuexemayhanoi/blog/",
+      "width": 1024,
+      "faults": {},
+      "screenshot": ""
+    },
+    {
+      "url": "https://motoopen.github.io/chothuexemayhanoi/blog/",
+      "width": 1366,
+      "faults": {},
+      "screenshot": ""
+    },
+    {
+      "url": "https://motoopen.github.io/chothuexemayhanoi/blog/",
+      "width": 1920,
+      "faults": {},
+      "screenshot": ""
+    },
+    {
+      "url": "https://motoopen.github.io/chothuexemayhanoi/anh-xe-thuc-te.html",
+      "width": 320,
+      "faults": {},
+      "screenshot": ""
+    },
+    {
+      "url": "https://motoopen.github.io/chothuexemayhanoi/anh-xe-thuc-te.html",
+      "width": 375,
+      "faults": {},
+      "screenshot": ""
+    },
+    {
+      "url": "https://motoopen.github.io/chothuexemayhanoi/anh-xe-thuc-te.html",
+      "width": 390,
+      "faults": {},
+      "screenshot": ""
+    },
+    {
+      "url": "https://motoopen.github.io/chothuexemayhanoi/anh-xe-thuc-te.html",
+      "width": 430,
+      "faults": {},
+      "screenshot": ""
+    },
+    {
+      "url": "https://motoopen.github.io/chothuexemayhanoi/anh-xe-thuc-te.html",
+      "width": 768,
+      "faults": {},
+      "screenshot": ""
+    },
+    {
+      "url": "https://motoopen.github.io/chothuexemayhanoi/anh-xe-thuc-te.html",
+      "width": 1024,
+      "faults": {},
+      "screenshot": ""
+    },
+    {
+      "url": "https://motoopen.github.io/chothuexemayhanoi/anh-xe-thuc-te.html",
+      "width": 1366,
+      "faults": {},
+      "screenshot": ""
+    },
+    {
+      "url": "https://motoopen.github.io/chothuexemayhanoi/anh-xe-thuc-te.html",
+      "width": 1920,
+      "faults": {},
+      "screenshot": ""
+    },
+    {
+      "url": "https://motoopen.github.io/chothuexemayhanoi/blog/danh-muc/",
+      "width": 320,
+      "faults": {},
+      "screenshot": ""
+    },
+    {
+      "url": "https://motoopen.github.io/chothuexemayhanoi/blog/danh-muc/",
+      "width": 375,
+      "faults": {},
+      "screenshot": ""
+    },
+    {
+      "url": "https://motoopen.github.io/chothuexemayhanoi/blog/danh-muc/",
+      "width": 390,
+      "faults": {},
+      "screenshot": ""
+    },
+    {
+      "url": "https://motoopen.github.io/chothuexemayhanoi/blog/danh-muc/",
+      "width": 430,
+      "faults": {},
+      "screenshot": ""
+    },
+    {
+      "url": "https://motoopen.github.io/chothuexemayhanoi/blog/danh-muc/",
+      "width": 768,
+      "faults": {},
+      "screenshot": ""
+    },
+    {
+      "url": "https://motoopen.github.io/chothuexemayhanoi/blog/danh-muc/",
+      "width": 1024,
+      "faults": {},
+      "screenshot": ""
+    },
+    {
+      "url": "https://motoopen.github.io/chothuexemayhanoi/blog/danh-muc/",
+      "width": 1366,
+      "faults": {},
+      "screenshot": ""
+    },
+    {
+      "url": "https://motoopen.github.io/chothuexemayhanoi/blog/danh-muc/",
+      "width": 1920,
+      "faults": {},
+      "screenshot": ""
+    },
+    {
+      "url": "https://motoopen.github.io/chothuexemayhanoi/blog/air-blade-va-vision-khi-thue/",
+      "width": 320,
+      "faults": {},
+      "screenshot": ""
+    },
+    {
+      "url": "https://motoopen.github.io/chothuexemayhanoi/blog/air-blade-va-vision-khi-thue/",
+      "width": 375,
+      "faults": {},
+      "screenshot": ""
+    },
+    {
+      "url": "https://motoopen.github.io/chothuexemayhanoi/blog/air-blade-va-vision-khi-thue/",
+      "width": 390,
+      "faults": {},
+      "screenshot": ""
+    },
+    {
+      "url": "https://motoopen.github.io/chothuexemayhanoi/blog/air-blade-va-vision-khi-thue/",
+      "width": 430,
+      "faults": {},
+      "screenshot": ""
+    },
+    {
+      "url": "https://motoopen.github.io/chothuexemayhanoi/blog/air-blade-va-vision-khi-thue/",
+      "width": 768,
+      "faults": {},
+      "screenshot": ""
+    },
+    {
+      "url": "https://motoopen.github.io/chothuexemayhanoi/blog/air-blade-va-vision-khi-thue/",
+      "width": 1024,
+      "faults": {},
+      "screenshot": ""
+    },
+    {
+      "url": "https://motoopen.github.io/chothuexemayhanoi/blog/air-blade-va-vision-khi-thue/",
+      "width": 1366,
+      "faults": {},
+      "screenshot": ""
+    },
+    {
+      "url": "https://motoopen.github.io/chothuexemayhanoi/blog/air-blade-va-vision-khi-thue/",
+      "width": 1920,
+      "faults": {},
+      "screenshot": ""
+    }
+  ]
+}

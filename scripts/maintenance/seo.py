@@ -257,6 +257,8 @@ def indexing(site, report):
         )
         return
     counts = Counter(locs)
+    for u, p in pages.items():
+        p["in_sitemap"] = counts[u] > 0
     for u in sorted(valid | set(locs)):
         if counts[u] != 1 or u not in valid:
             report.add(
