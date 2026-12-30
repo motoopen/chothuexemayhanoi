@@ -1,0 +1,18 @@
+{% assign guide_hub = site.data.seo_hubs.hubs | where: "key", page.seo_hub | first %}
+{% if guide_hub %}
+<nav class="blog-component hub-box" aria-label="{% if page.lang == 'en' %}Related reading in Vietnamese{% else %}Đọc thêm theo chủ đề{% endif %}">
+  {% if page.lang == 'en' %}
+  <p class="blog-component-kicker">More on this topic in Vietnamese</p>
+  {% else %}
+  <p class="blog-component-kicker">Đọc thêm về {{ guide_hub.label | downcase }}</p>
+  {% endif %}
+  <div class="hub-box-links" lang="vi">
+    <a class="hub-box-pillar" href="{{ guide_hub.pillar_url | relative_url }}" hreflang="vi">
+      <span><small>Trang chính</small>{{ guide_hub.pillar_label | escape }}</span>
+    </a>
+    <a class="hub-box-silo" href="{{ guide_hub.silo_url | relative_url }}" hreflang="vi">
+      <span><small>Danh mục</small>{{ guide_hub.silo_label | escape }}</span>
+    </a>
+  </div>
+</nav>
+{% endif %}

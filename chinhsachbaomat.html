@@ -53,7 +53,7 @@ css_in_head: true
   
   <button class="toc-fab" id="tocFab" data-toc="body" type="button" title="Mục lục (H2)" aria-label="Mở mục lục" aria-controls="tocDrawer" aria-expanded="false">≡</button>
   <nav class="toc-drawer" id="tocDrawer" aria-label="Mục lục (H2)">
-    <h4>📚 Mục lục</h4>
+    <strong style="display:block;margin:0 0 8px;color:var(--accent)">📚 Mục lục</strong>
     <div id="tocList"></div>
   </nav>
 
@@ -62,14 +62,21 @@ css_in_head: true
     {% include rental-cover.html heading="Chính sách bảo mật thông tin khách thuê" %}
     
     <nav class="breadcrumb-nav" aria-label="breadcrumb">
-      <a href="/chothuexemayhanoi/">Trang chủ</a> › Giới thiệu
+      <a href="/chothuexemayhanoi/">Trang chủ</a> › Chính sách bảo mật
     </nav>
-    <section id="gioithieu" class="mapp-wrap" aria-label="Giới thiệu về Motoopen">
+    <section id="gioithieu" class="mapp-wrap" aria-label="Chính sách bảo mật thông tin khách thuê">
       <div class="mapp-card">
         
         <h2 class="mapp-h2">Cam Kết Về Chính Sách Bảo Mật</h2>
         <p class="mapp-text">Chúng tôi hiểu rằng sự tin tưởng của khách hàng không chỉ đến từ chất lượng xe mà còn từ sự tôn trọng thông tin cá nhân. Tại Motoopen, <strong>chính sách bảo mật thuê xe máy Hà Nội</strong> của chúng tôi được xây dựng với ưu tiên hàng đầu là bảo vệ dữ liệu của bạn. Mọi thông tin cá nhân (như CCCD, Bằng lái, số điện thoại) bạn cung cấp trong quá trình làm <a href="/chothuexemayhanoi/thutuc.html" style="color: var(--accent); font-weight: bold; text-decoration: underline;">thủ tục thuê xe</a> đều được cam kết bảo mật tuyệt đối, chỉ sử dụng cho mục đích xác minh và làm hợp đồng. Chúng tôi không chia sẻ thông tin của bạn cho bất kỳ bên thứ ba nào không liên quan.</p>
 
+        <p class="mapp-text"><strong>Kiểm tra thông tin khi làm hợp đồng</strong></p>
+        <p class="mapp-text">Trước khi ký, hãy đối chiếu họ tên, số giấy tờ và số điện thoại trên hợp đồng với thông tin bạn đã cung cấp. Nếu phát hiện sai sót, hãy báo cho người làm hợp đồng để kiểm tra lại cùng bạn.</p>
+        <p class="mapp-text">Nếu cần hỏi về việc sử dụng thông tin cá nhân, bạn có thể xem <a href="{{ '/lienhe.html' | relative_url }}">cách liên hệ Motoopen</a>. Khi đặt câu hỏi công khai, đừng đăng ảnh giấy tờ, số căn cước, giấy phép lái xe hoặc bản chụp hợp đồng.</p>
+        <p class="mapp-text">Bạn có thể tìm hiểu thêm về đơn vị cho thuê tại <a href="{{ '/gioithieu.html' | relative_url }}">trang giới thiệu Motoopen</a>.</p>
+
+        <details>
+          <summary>Thông tin thêm về đơn vị cho thuê và các dịch vụ</summary>
         <h2 class="mapp-h2" style="font-size: 1.5rem; margin-top: 0;">Giới Thiệu Motoopen: Dịch Vụ Thuê Xe Máy Hà Nội Tận Tâm</h2>
         
         <p class="mapp-text">Chào mừng bạn đến với Motoopen! Chúng tôi tự hào là một trong những đơn vị hàng đầu cung cấp dịch vụ <b>thuê xe máy Hà Nội</b>, mang đến giải pháp di chuyển linh hoạt, an toàn và tiết kiệm cho mọi khách hàng. Giữa lòng thủ đô nhộn nhịp, việc sở hữu một phương tiện cơ động để len lỏi qua từng con phố, khám phá từng ngóc ngách ẩm thực (xem <a href="/chothuexemayhanoi/kinhnghiem.html" style="color: var(--accent); font-weight: bold; text-decoration: underline;">kinh nghiệm du lịch</a>) hay đơn giản là chủ động trong công việc hàng ngày là một nhu cầu thiết yếu. Thấu hiểu điều đó, Motoopen ra đời với sứ mệnh "Giải phóng hành trình của bạn", cam kết mang đến trải nghiệm thuê xe đơn giản, nhanh chóng và đáng tin cậy nhất.</p>
@@ -134,6 +141,7 @@ css_in_head: true
 
         <p class="mapp-text">Hãy để Motoopen đồng hành cùng bạn trên mọi hành trình khám phá Hà Nội. Sự tự do, an toàn và tiện lợi là những gì chúng tôi mang đến trong từng dịch vụ. Đừng ngần ngại, hãy <a href="lienhe.html" style="color: var(--accent); font-weight: bold; text-decoration: underline;">liên hệ</a> với chúng tôi ngay hôm nay để được tư vấn và đặt xe nhanh nhất!</p>
         
+        </details>
       </div>
     </section>
     </main>
@@ -142,7 +150,7 @@ css_in_head: true
     <button id="miniAppToggle" type="button" class="contact-fab" title="Liên hệ nhanh" aria-label="Mở liên hệ nhanh" aria-controls="miniAppSheet"><i class="fa-solid fa-phone"></i></button>
     <div id="miniAppSheet" style="display:none; position:absolute; right:0; bottom:68px; width:300px; max-width:88vw;
          background:var(--surface); border:1px solid var(--glass-border); border-radius:12px; padding:12px; box-shadow:0 16px 40px rgba(0,0,0,.18);">
-      <h4 style="margin:0 0 8px 0;color:var(--accent)">Liên hệ nhanh</h4>
+      <strong style="display:block;margin:0 0 8px;color:var(--accent)">Liên hệ nhanh</strong>
       <a href="tel:0857255868" style="display:flex;align-items:center;gap:10px;padding:10px;border-radius:10px;background:var(--glass);margin-bottom:8px;"><i class="fa-solid fa-phone"></i> Gọi 0857 255 868</a>
       <a href="https://zalo.me/0857255868" target="_blank" style="display:flex;align-items:center;gap:10px;padding:10px;border-radius:10px;background:var(--glass);margin-bottom:8px;"><i class="fa-solid fa-comment-dots"></i> Chat Zalo</a>
       <a href="https://maps.app.goo.gl/2icTBTxAToyvKTE78" target="_blank" style="display:flex;align-items:center;gap:10px;padding:10px;border-radius:10px;background:var(--glass)"><i class="fa-solid fa-location-dot"></i> Bản đồ</a>

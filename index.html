@@ -17,6 +17,8 @@ css_in_head: true
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1C1C1E">
 
+  <link rel="preload" as="image" media="(max-width: 559px)" fetchpriority="high"
+        imagesrcset="{% include mobile-cover-srcset.html %}" imagesizes="100vw">
   <link rel="manifest" href="/chothuexemayhanoi/manifest.json">
 
   <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
@@ -138,7 +140,7 @@ css_in_head: true
     <button id="miniAppToggle" type="button" class="contact-fab" title="Liên hệ nhanh" aria-label="Mở liên hệ nhanh" aria-controls="miniAppSheet" aria-expanded="false"><i class="fa-solid fa-phone"></i></button>
     <div id="miniAppSheet" style="display:none; position:absolute; right:0; bottom:68px; width:300px; max-width:88vw;
          background:var(--surface); border:1px solid var(--glass-border); border-radius:12px; padding:12px; box-shadow:0 16px 40px rgba(0,0,0,.18);">
-      <h4 style="margin:0 0 8px 0;color:var(--accent)">Liên hệ nhanh</h4>
+      <strong style="display:block;margin:0 0 8px;color:var(--accent)">Liên hệ nhanh</strong>
       <a href="tel:0857255868" style="display:flex;align-items:center;gap:10px;padding:10px;border-radius:10px;background:var(--glass);margin-bottom:8px;"><i class="fa-solid fa-phone"></i> Gọi 0857 255 868</a>
       <a href="https://zalo.me/0857255868" target="_blank" style="display:flex;align-items:center;gap:10px;padding:10px;border-radius:10px;background:var(--glass);margin-bottom:8px;"><i class="fa-solid fa-comment-dots"></i> Chat Zalo</a>
       <a href="https://maps.app.goo.gl/2icTBTxAToyvKTE78" target="_blank" style="display:flex;align-items:center;gap:10px;padding:10px;border-radius:10px;background:var(--glass)"><i class="fa-solid fa-location-dot"></i> Bản đồ</a>

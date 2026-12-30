@@ -7,7 +7,13 @@ added once here without editing individual posts.
 {% endif %}
 {% assign article_cover = site.data.article_covers[page.url] %}
 {% if article_cover %}
-<img src="{{ article_cover.src | relative_url }}" alt="{{ article_cover.alt | escape }}"
+{% assign cover_file = article_cover.src | split: '/' | last %}
+<img src="{{ article_cover.src | relative_url }}"
+     srcset="{{ '/assets/images/responsive/480/' | append: cover_file | relative_url }} 480w,
+             {{ '/assets/images/responsive/768/' | append: cover_file | relative_url }} 768w,
+             {{ article_cover.src | relative_url }} 1200w"
+     sizes="auto, (max-width: 640px) calc(100vw - 28px), (max-width: 1040px) calc(100vw - 40px), 1000px"
+     alt="{{ article_cover.alt | escape }}"
      width="1200" height="600" decoding="async" loading="lazy"
      style="display:block;width:100%;height:auto;border-radius:16px;margin:0 0 1.5rem">
 {% endif %}

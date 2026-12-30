@@ -56,9 +56,12 @@ layout: default
     {% else %}
     <div class="blog-list">{% for post in category_posts %}<article class="blog-item">
       <h3><a class="blog-title-link" href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+      {% comment %}For a single child the parent is a compact index. The full list with excerpts remains on the child page.{% endcomment %}
+      {% unless parent.children.size == 1 and page.child_slug == nil %}
       <p class="blog-meta">{{ post.date | date: "%d/%m/%Y" }} • {{ post.author | default: site.author }}</p>
       <p class="blog-excerpt">{{ post.excerpt | strip_html | truncate:180 }}</p>
       <a class="mapp-btn ghost" href="{{ post.url | relative_url }}"><i class="fa-solid fa-arrow-right"></i> Đọc tiếp</a>
+      {% endunless %}
     </article>{% endfor %}</div>
     {% endif %}
   </section>

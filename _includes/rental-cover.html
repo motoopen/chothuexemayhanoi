@@ -3,7 +3,7 @@
   <div class="lb-cover">
     <picture class="lb-photo">
       <source media="(max-width: 559px)" sizes="100vw"
-              srcset="{{ '/assets/images/brand/long-bien-560.webp' | relative_url }} 560w, {{ '/assets/images/brand/long-bien-900.webp' | relative_url }} 900w">
+              srcset="{% include mobile-cover-srcset.html %}">
       <img src="{{ '/assets/images/brand/long-bien-1280.webp' | relative_url }}"
            srcset="{{ '/assets/images/brand/long-bien-1280.webp' | relative_url }} 1280w, {{ '/assets/images/brand/long-bien-1880.webp' | relative_url }} 1881w"
            sizes="100vw" width="1881" height="836" fetchpriority="high"
