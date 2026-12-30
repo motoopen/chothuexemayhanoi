@@ -30,12 +30,9 @@
     });
   });
 
-  // Both views are readable if scripting is unavailable. On narrow screens
-  // start with the vertical list, retaining an explicit path to all vehicles.
-  const compare = document.querySelector('.lb-compare');
-  if (compare) {
-    // Derive small-screen row labels from the real headers, including merged cells.
-    const ledger = document.querySelector('#lb-ledger table');
+  // Stack rental rates using the real column headers on both price tables.
+  const ledger = document.querySelector('#lb-ledger table');
+  if (ledger?.tHead?.rows[0]) {
     const labels = [...ledger.tHead.rows[0].cells].map(cell => cell.textContent);
     ledger.setAttribute('role', 'table');
     ledger.querySelectorAll('thead, tbody').forEach(group => group.setAttribute('role','rowgroup'));
@@ -51,6 +48,10 @@
       }
     }
     ledger.classList.add('lb-stacked');
+  }
+  // Only the homepage offers a second, condensed view.
+  const compare = document.querySelector('.lb-compare');
+  if (compare) {
     const buttons = [...compare.querySelectorAll('button')];
     function showPrices(selected) {
       buttons.forEach(button => {
