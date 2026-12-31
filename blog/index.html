@@ -43,7 +43,7 @@ permalink: /blog/
     <h2>Cẩm nang thuê xe theo tình huống</h2>
     {% assign guides = site.guides | sort: "guide_id" %}
     {% for guide in guides %}
-    <article class="blog-item">
+    <article class="blog-item">{% include blog/thumbnail.html item=guide %}
       <h3><a class="blog-title-link" href="{{ guide.url | relative_url }}">{{ guide.title | escape }}</a></h3>
       <p class="blog-excerpt">{{ guide.description | escape }}</p>
     </article>
@@ -55,7 +55,7 @@ permalink: /blog/
       <p>Chưa có bài viết nào.</p>
     {% else %}
       {% for post in site.posts %}
-      <article class="blog-item">
+      <article class="blog-item">{% include blog/thumbnail.html item=post %}
         <h2><a class="blog-title-link" href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
         {% if forloop.index <= 12 %}
         <p class="blog-meta">{{ post.date | date: "%d/%m/%Y" }} • {{ post.author | default: site.author }}

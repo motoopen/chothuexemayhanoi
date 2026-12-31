@@ -1,0 +1,9 @@
+{% assign thumb = site.data.article_covers[include.item.url] %}
+{% if thumb %}
+  {% assign filename = thumb.src | split: '/' | last %}
+  {% assign small = '/assets/images/responsive/480/' | append: filename | relative_url %}
+  <img class="blog-thumb" src="{{ small }}"
+       srcset="{{ small }} 480w, {{ '/assets/images/responsive/768/' | append: filename | relative_url }} 768w"
+       sizes="(max-width: 580px) min(100vw - 68px, 320px), 220px"
+       alt="{{ thumb.alt | escape }}" width="480" height="240" loading="lazy" decoding="async">
+{% endif %}

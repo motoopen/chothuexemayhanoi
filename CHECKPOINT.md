@@ -36,3 +36,10 @@
 ```bash
 git checkout checkpoint-pre-seo-autopilot-2026-11-25 -- .   # restore all files to the pre-campaign state
 ```
+
+## Blog images — 2026-12-31
+
+- 301 bài và 20 cẩm nang có infographic WebP 1440×1160 và 720×580. Các thẻ bài dùng lại ảnh bìa 480×240, có thêm lựa chọn 768×384 cho màn hình mật độ cao. Trang tổng hợp danh mục dùng bìa bài đầu mỗi nhóm.
+- [Matrix ảnh theo URL](qa/blog-images.csv) ghi dung lượng theo byte, ALT, số ảnh được kiểm tra, số lỗi và độ tràn ngang. Các cột tốc độ đo bằng Chromium trên localhost, chặn nguồn ngoài, 4 tab đồng thời. Trung vị ở 375 px là 529 ms và ở 1440 px là 515,5 ms. Đây là kết quả thử cục bộ.
+- 338 URL × 2 kích thước. Ghi nhận số ảnh tải ban đầu trước khi bắt buộc giải mã toàn bộ. Không lỗi ảnh hoặc tràn ngang. Đối chiếu với bản dựng trước thay đổi về tiêu đề, mô tả, H1, liên kết và nội dung bài. Jekyll 3.10, 367 URL đạt QA, 631 khối schema giữ nguyên.
+- Đánh giá mẫu 8/10. Nội dung bám theo đề mục từng bài, chữ tương phản cao, không bị cắt. Điểm hạn chế là bố cục 3 mục dùng chung và dòng nhận diện nhỏ trên điện thoại. Đã kiểm tra tính duy nhất của cả 321 tệp ở mỗi độ phân giải và 321 bộ ý chính. Biểu tượng Lucide có giấy phép trong assets/images/minh-hoa/LICENSE.txt.

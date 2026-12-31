@@ -48,7 +48,7 @@ layout: default
 {% endif %}
 
     {% include blog/slot-before-content.html %}
-    <div class="mapp-text blog-content article-body">{{ content }}</div>
+    <div class="mapp-text blog-content article-body">{% include blog/illustrated-content.html %}</div>
     
 {% if page.qa and page.qa.size > 0 %}
 <section class="faq-block" id="cau-hoi-thuong-gap" aria-labelledby="cau-hoi-thuong-gap-title">
