@@ -54,7 +54,7 @@ layout: default
     {% if category_posts.size == 0 %}
     <div class="taxonomy-empty"><i class="fa-regular fa-folder-open"></i><p>Chưa có bài viết trong danh mục này. Bài mới sẽ xuất hiện tại đây khi được đăng.</p></div>
     {% else %}
-    <div class="blog-list">{% for post in category_posts %}<article class="blog-item">
+    <div class="blog-list">{% for post in category_posts %}<article class="blog-item">{% include blog/thumbnail.html item=post %}
       <h3><a class="blog-title-link" href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
       {% comment %}For a single child the parent is a compact index. The full list with excerpts remains on the child page.{% endcomment %}
       {% unless parent.children.size == 1 and page.child_slug == nil %}

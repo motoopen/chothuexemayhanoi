@@ -1,0 +1,21 @@
+{%- assign illustration = site.data.blog_figures[page.url] -%}
+{%- if illustration -%}
+  {%- assign full = '/assets/images/minh-hoa/' | append: illustration.file | relative_url -%}
+  {%- capture figure -%}
+    <img class="blog-figure" src="{{ full }}"
+         srcset="{{ '/assets/images/minh-hoa/720/' | append: illustration.file | relative_url }} 720w, {{ full }} 1440w"
+         sizes="auto, (max-width: 784px) calc(100vw - 48px), 736px"
+         alt="{{ illustration.alt | escape }}" width="1440" height="1160" loading="lazy" decoding="async">
+  {%- endcapture -%}
+  {%- assign sections = content | split: '<h2 ' -%}
+  {%- if sections.size > 2 -%}
+    {%- for section in sections -%}
+      {%- if forloop.index == 3 -%}{{ figure }}{%- endif -%}
+      {%- unless forloop.first -%}<h2 {% endunless -%}{{ section }}
+    {%- endfor -%}
+  {%- else -%}
+    {{ content }}{{ figure }}
+  {%- endif -%}
+{%- else -%}
+  {{ content }}
+{%- endif -%}

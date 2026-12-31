@@ -52,7 +52,7 @@ layout: default
 
     {% include blog/toc.html %}
     {% include blog/slot-before-content.html %}
-    <div class="mapp-text blog-content article-body">{{ content }}</div>
+    <div class="mapp-text blog-content article-body">{% include blog/illustrated-content.html %}</div>
     {% include blog/faq.html %}
     {% include blog/slot-after-content.html %}
     <p class="blog-back"><a href="{{ '/blog/' | relative_url }}" class="mapp-btn ghost"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Quay lại Blog</a></p>

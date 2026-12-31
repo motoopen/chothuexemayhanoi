@@ -50,7 +50,7 @@ layout: default
 
     {% include blog/toc.html %}
     {% include blog/slot-before-content.html %}
-    <div class="mapp-text blog-content article-body">{{ content }}</div>
+    <div class="mapp-text blog-content article-body">{% include blog/illustrated-content.html %}</div>
     {% include blog/faq.html %}
     {% include blog/guide-links.html %}
     {% include blog/author-box.html %}
